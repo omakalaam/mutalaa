@@ -43,8 +43,8 @@
   --inspector-flex: 60;
 
   /* Fonts */
-  --font-quran: 'Amiri Quran', 'Scheherazade New', 'Amiri', 'Traditional Arabic', serif;
-  --font-urdu: 'Noto Naskh Arabic', 'Amiri', 'Tahoma', serif;
+  --font-quran: 'Amiri Quran', 'Amiri', 'Noto Naskh Arabic', 'Geeza Pro', 'Traditional Arabic', serif;
+  --font-urdu: 'Noto Naskh Arabic', 'Geeza Pro', 'Amiri', 'Tahoma', serif;
   --font-ui: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif;
 
   --header-h: 60px;
@@ -1821,4 +1821,15 @@ body.pos-colors .word-token.selected {
 .toast-banner.show {
   opacity: 1;
   transform: translateX(-50%) translateY(0);
+}
+
+/* v2.0.1 iPadOS Arabic Naskh / Uthmani Font Lock (prevents Urdu Nastaliq fallback) */
+.word-token,
+.word-hero-arabic,
+.segment-ar,
+.bismillah-header,
+.saved-word-ar {
+  font-family: var(--font-quran);
+  font-weight: 400;
+  font-synthesis: none;
 }

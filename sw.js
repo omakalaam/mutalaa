@@ -1,6 +1,6 @@
 // Mutala'a (Ver.Kalam) — Phase 5 Offline PWA Service Worker (v2.0.0)
 // Safe for GitHub Pages subpaths (uses relative paths) & iPadOS Safari PWA.
-const SHELL_CACHE = "mutalaa-shell-v2-0-0";
+const SHELL_CACHE = "mutalaa-shell-v2-0-1";
 const DATA_CACHE = "mutalaa-data-v1";
 const AUDIO_CACHE = "mutalaa-audio-v1";
 
@@ -60,6 +60,22 @@ self.addEventListener("fetch", event => {
         } catch (err) {
           throw err;
         }
+      })
+    );
+    return;
+  }
+
+  // 1b. Google Fonts (Amiri Quran & Noto Naskh Arabic): Cache-First for offline iPad typography
+  if (url.hostname === "fonts.googleapis.com" || url.hostname === "fonts.gstatic.com") {
+    event.respondWith(
+      caches.open(SHELL_CACHE).then(async cache => {
+        const cached = await cache.match(req);
+        if (cached) return cached;
+        const resp = await fetch(req);
+        if (resp && (resp.ok || resp.type === "opaque")) {
+          cache.put(req, resp.clone()).catch(() => {});
+        }
+        return resp;
       })
     );
     return;
