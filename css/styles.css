@@ -1861,3 +1861,267 @@ body.pos-colors .word-token.selected {
   font-weight: 400;
   font-synthesis: none;
 }
+
+/* ==========================================================================
+   v2.2.0 — Clickable Root Box & Offline Root Concordance Directory Overlay
+   ========================================================================== */
+.root-box-btn {
+  cursor: pointer;
+  transition: background 0.14s ease, border-color 0.14s ease, transform 0.08s ease, box-shadow 0.14s ease;
+  font-family: inherit;
+  border: 1.5px solid #D5B582;
+}
+
+.root-box-btn:hover {
+  background: #F1E3C8;
+  border-color: var(--accent-ochre);
+  box-shadow: 0 3px 12px rgba(168, 111, 36, 0.16);
+}
+
+.root-box-btn:active {
+  transform: scale(0.98);
+}
+
+.root-open-hint {
+  margin-top: 2px;
+  font-family: var(--font-urdu);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--accent-ochre);
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid #DFC69C;
+  border-radius: 999px;
+  padding: 1px 10px;
+}
+
+/* Closable Centered Overlay Window (PWA-safe on iPadOS & Desktop) */
+.root-modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -48%) scale(0.97);
+  width: min(760px, 94vw);
+  height: min(86dvh, 840px);
+  max-height: calc(100dvh - 28px);
+  background: var(--bg-paper);
+  border: 1.5px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 20px 60px rgba(20, 25, 22, 0.28);
+  z-index: 80;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.18s ease, transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.root-modal.open {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translate(-50%, -50%) scale(1);
+}
+
+.root-modal-header {
+  padding: 14px 18px;
+  background: var(--accent-ochre-soft);
+  border-bottom: 1px solid #DFC69C;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.root-modal-title-group {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  direction: rtl;
+  min-width: 0;
+}
+
+.root-modal-title-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.root-modal-badge {
+  font-family: var(--font-urdu);
+  font-size: 15px;
+  font-weight: 700;
+  background: var(--accent-ochre);
+  color: #FFFFFF;
+  padding: 2px 10px;
+  border-radius: 999px;
+}
+
+.root-modal-letters {
+  font-family: var(--font-urdu);
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--ink-primary);
+  letter-spacing: 4px;
+}
+
+.root-modal-summary {
+  font-family: var(--font-urdu);
+  font-size: 16px;
+  font-weight: 600;
+  color: #6B4310;
+}
+
+.root-modal-controls {
+  padding: 12px 16px;
+  background: var(--bg-canvas);
+  border-bottom: 1px solid var(--border-soft);
+  flex-shrink: 0;
+}
+
+.root-modal-body {
+  flex: 1 1 0%;
+  overflow-y: auto;
+  padding: 14px 16px 26px;
+  -webkit-overflow-scrolling: touch;
+  direction: rtl;
+}
+
+/* Derived Word Card inside Root Directory */
+.root-form-card {
+  background: var(--bg-canvas);
+  border: 1px solid var(--border-soft);
+  border-right: 5px solid var(--accent-sage);
+  border-radius: var(--radius-md);
+  padding: 12px 16px;
+  margin-bottom: 12px;
+}
+
+.root-form-card.pos-ism     { border-right-color: var(--pos-ism); }
+.root-form-card.pos-fil     { border-right-color: var(--pos-fil); }
+.root-form-card.pos-harf    { border-right-color: var(--pos-harf); }
+.root-form-card.pos-pronoun { border-right-color: var(--pos-pronoun); }
+
+.root-form-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.root-form-main {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.root-form-ar {
+  font-family: var(--font-quran);
+  font-size: calc(var(--arabic-size) * 0.94);
+  line-height: 1.95;
+  font-weight: 400;
+  font-synthesis: none;
+  color: var(--ink-primary);
+}
+
+.root-form-meanings {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.root-form-ur {
+  font-family: var(--font-urdu);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--accent-sage-dark);
+}
+
+.root-form-en {
+  font-size: 13px;
+  color: var(--ink-secondary);
+}
+
+.root-form-meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.root-count-pill {
+  font-family: var(--font-urdu);
+  font-size: 14px;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--bg-sand);
+  color: var(--ink-primary);
+}
+
+.root-pos-pill {
+  font-family: var(--font-urdu);
+  font-size: 13px;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: var(--bg-paper);
+  border: 1px solid var(--border-soft);
+  color: var(--ink-secondary);
+}
+
+.root-refs-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 10px;
+  padding-top: 9px;
+  border-top: 1px solid var(--border-soft);
+}
+
+.root-ref-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 11px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-paper);
+  color: var(--ink-primary);
+  font-family: var(--font-urdu);
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.12s ease, border-color 0.12s ease;
+}
+
+.root-ref-pill:hover {
+  background: var(--accent-sage-soft);
+  border-color: var(--accent-sage);
+  color: var(--accent-sage-dark);
+}
+
+.root-ref-pill.is-current-word {
+  background: var(--accent-ochre-soft);
+  border-color: var(--accent-ochre);
+  color: #6B4310;
+}
+
+.root-more-btn {
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px dashed var(--accent-sage);
+  background: var(--accent-sage-soft);
+  color: var(--accent-sage-dark);
+  font-family: var(--font-urdu);
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.root-more-btn:hover {
+  background: #DCE8E1;
+}

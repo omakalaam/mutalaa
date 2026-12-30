@@ -1,9 +1,9 @@
 // Mutala'a (Ver.Kalam) — Installed Local Grammar Packs Registry
-// Updated by v2.1.0 Full IndoPak Script Migration.
+// Updated by v2.2.0 Offline Root Concordance Builder.
 window.MUTALAA_MANIFEST = {
   "project": "Mutala'a (Ver.Kalam)",
-  "version": "2.1.0",
-  "phase": "v2.1.0 — Full IndoPak Script (114 / 114 Surahs)",
+  "version": "2.2.0",
+  "phase": "v2.2.0 — IndoPak Script + Root Concordance (114 / 114 Surahs)",
   "script": "IndoPak (Qudratullah / 15-Line Subcontinent Style)",
   "deviceTarget": "iPad 9th Gen (iPadOS 27 Safari PWA) & Windows Desktop",
   "defaultQari": "Sheikh Mahmoud Khalil Al-Husary (128kbps Murattal)",

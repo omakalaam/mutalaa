@@ -1,4 +1,4 @@
-// Mutala'a (Ver.Kalam) — Phase 5 v2.1.0 Clean Unified Tablet Engine (Full IndoPak Script)
+// Mutala'a (Ver.Kalam) — Phase 5 v2.2.0 Clean Unified Tablet Engine (IndoPak + Root Concordance Directory)
 // Adds: Personal Bookmarks, Hard Words Review List, 54-Rule Glossary Tab, Offline Audio Cache Helper
 (function () {
   const STORAGE_KEY = "mutalaa_verkalam_prefs_v1_2";
@@ -34,6 +34,12 @@
   let activeStudyTab = "bookmarks";
   let glossaryQuery = "";
   let toastTimer = null;
+  let rootIndexPromise = null;
+  let activeRootKey = "";
+  let activeRootDisplay = "";
+  let rootPosFilter = "all";
+  let rootSearchQuery = "";
+  let expandedRootForms = new Set();
 
   const el = {};
 
@@ -193,6 +199,15 @@
     el.toggleAutoContinue = document.getElementById("toggleAutoContinue");
     el.toggleForceStacked = document.getElementById("toggleForceStacked");
     el.installedPacksCount = document.getElementById("installedPacksCount");
+
+    // Root Concordance Modal (v2.2.0)
+    el.rootModal = document.getElementById("rootModal");
+    el.btnCloseRootModal = document.getElementById("btnCloseRootModal");
+    el.rootModalLetters = document.getElementById("rootModalLetters");
+    el.rootModalSummary = document.getElementById("rootModalSummary");
+    el.rootModalSearch = document.getElementById("rootModalSearch");
+    el.rootPosFilters = document.getElementById("rootPosFilters");
+    el.rootModalBody = document.getElementById("rootModalBody");
   }
 
   function openDrawer(drawerEl) {
@@ -205,6 +220,7 @@
     el.backdrop.classList.remove("open");
     el.navDrawer.classList.remove("open");
     if (el.studyDrawer) el.studyDrawer.classList.remove("open");
+    if (el.rootModal) el.rootModal.classList.remove("open");
     el.settingsDrawer.classList.remove("open");
   }
 
@@ -855,10 +871,18 @@
         </div>
         <div class="segments-row">
           ${segmentsHtml}
-          <div class="root-box">
-            <span class="root-label">مادہ (Root)</span>
-            <span class="root-letters">${word.root || "—"}</span>
-          </div>
+          ${word.root && word.root !== "—" && word.root !== "-" ? `
+            <button type="button" class="root-box root-box-btn" data-open-root="${escapeHtml(word.root)}" title="اس مادے کے تمام قرآنی الفاظ دیکھیں">
+              <span class="root-label">مادہ (Root)</span>
+              <span class="root-letters">${escapeHtml(word.root)}</span>
+              <span class="root-open-hint">قرآنی الفاظ ↗</span>
+            </button>
+          ` : `
+            <div class="root-box">
+              <span class="root-label">مادہ (Root)</span>
+              <span class="root-letters">—</span>
+            </div>
+          `}
         </div>
 
         <!-- 4. Grammar Properties Summary -->
@@ -985,6 +1009,163 @@
   }
 
   // ==========================================
+  // v2.2.0: Offline Root Concordance Directory (Lazy-Loaded)
+  // ==========================================
+  function normalizeRootKey(rootStr) {
+    return String(rootStr || "")
+      .replace(/[\s\-ـ\u064B-\u065F\u0670]/g, "")
+      .replace(/[أإآٱء]/g, "ا");
+  }
+
+  function loadRootIndex() {
+    if (window.MUTALAA_ROOT_INDEX) {
+      return Promise.resolve(window.MUTALAA_ROOT_INDEX);
+    }
+    if (rootIndexPromise) return rootIndexPromise;
+
+    rootIndexPromise = new Promise((resolve, reject) => {
+      const script = document.createElement("script");
+      script.src = "data/root_index.js";
+      script.onload = () => {
+        if (window.MUTALAA_ROOT_INDEX) {
+          resolve(window.MUTALAA_ROOT_INDEX);
+        } else {
+          rootIndexPromise = null;
+          reject(new Error("Root index loaded without registry."));
+        }
+      };
+      script.onerror = () => {
+        rootIndexPromise = null;
+        reject(new Error("data/root_index.js not found."));
+      };
+      document.body.appendChild(script);
+    });
+    return rootIndexPromise;
+  }
+
+  async function openRootDirectory(rootStr) {
+    if (!el.rootModal || !rootStr) return;
+    activeRootDisplay = rootStr;
+    activeRootKey = normalizeRootKey(rootStr);
+    rootPosFilter = "all";
+    rootSearchQuery = "";
+    expandedRootForms = new Set();
+
+    closeAllDrawers();
+    el.backdrop.classList.add("open");
+    el.rootModal.classList.add("open");
+
+    el.rootModalLetters.textContent = rootStr;
+    el.rootModalSummary.textContent = "مادہ کا اشاریہ لوڈ ہو رہا ہے…";
+    if (el.rootModalSearch) el.rootModalSearch.value = "";
+    if (el.rootPosFilters) {
+      el.rootPosFilters.querySelectorAll(".filter-pill").forEach(p => {
+        p.classList.toggle("active", p.dataset.rootPos === "all");
+      });
+    }
+    el.rootModalBody.innerHTML = `<div class="loading-state">اس مادے کے قرآنی الفاظ تلاش کیے جا رہے ہیں…</div>`;
+
+    try {
+      await loadRootIndex();
+      renderRootDirectoryBody();
+    } catch {
+      el.rootModalSummary.textContent = "اشاریہ فائل (data/root_index.js) موجود نہیں";
+      el.rootModalBody.innerHTML = `
+        <div class="study-empty-state">
+          مادہ اشاریہ ابھی تیار نہیں ہوا۔<br>
+          اپنے فولڈر میں <code>python build_root_index.py</code> چلائیں تاکہ پورے قرآن کے مادوں کی آف لائن فہرست بن جائے۔
+          <span class="en-helper">Run <strong>python build_root_index.py</strong> inside Mutalaa_VerKalam/ to generate data/root_index.js.</span>
+        </div>`;
+    }
+  }
+
+  function renderRootDirectoryBody() {
+    if (!el.rootModalBody || !window.MUTALAA_ROOT_INDEX) return;
+    const entry = window.MUTALAA_ROOT_INDEX[activeRootKey];
+    if (!entry || !entry.f || !entry.f.length) {
+      el.rootModalSummary.textContent = "کوئی اندراج نہیں ملا";
+      el.rootModalBody.innerHTML = `<div class="study-empty-state">اس مادے کے لیے کوئی اور لفظ نہیں ملا۔</div>`;
+      return;
+    }
+
+    el.rootModalLetters.textContent = entry.r || activeRootDisplay;
+    el.rootModalSummary.textContent =
+      `قرآنِ کریم میں کل ${toArabicDigits(entry.t)} مرتبہ • ${toArabicDigits(entry.f.length)} مختلف شکلیں`;
+
+    const surahMap = {};
+    (window.MUTALAA_SURAH_INDEX || []).forEach(s => { surahMap[s.n] = s.ur; });
+    const glossaryPos = (window.MUTALAA_GLOSSARY && window.MUTALAA_GLOSSARY.pos) || {};
+    const currentWordId = (flatWords[selectedFlatIdx] && flatWords[selectedFlatIdx].word)
+      ? flatWords[selectedFlatIdx].word.id : "";
+
+    const q = rootSearchQuery.trim().toLowerCase();
+    const forms = entry.f.filter(item => {
+      if (rootPosFilter !== "all" && item.p !== rootPosFilter) return false;
+      if (!q) return true;
+      return (
+        (item.ar && item.ar.includes(q)) ||
+        (item.u && item.u.includes(q)) ||
+        (item.e && item.e.toLowerCase().includes(q))
+      );
+    });
+
+    if (!forms.length) {
+      el.rootModalBody.innerHTML = `<div class="loading-state">اس فلٹر کے تحت کوئی لفظ نہیں ملا</div>`;
+      return;
+    }
+
+    el.rootModalBody.innerHTML = forms.map((item, idx) => {
+      const formKey = `${activeRootKey}_${idx}_${item.ar}`;
+      const isExpanded = expandedRootForms.has(formKey);
+      const maxInitial = 8;
+      const refs = item.l || [];
+      const shownRefs = isExpanded ? refs : refs.slice(0, maxInitial);
+      const remaining = refs.length - shownRefs.length;
+      const posLabel = (glossaryPos[item.p] && glossaryPos[item.p].ur) ? glossaryPos[item.p].ur : (item.p || "");
+
+      const pillsHtml = shownRefs.map(wid => {
+        const parts = wid.split(":");
+        const sNum = Number(parts[0]);
+        const aNum = Number(parts[1]);
+        const sName = surahMap[sNum] || String(sNum);
+        const isCurrent = wid === currentWordId;
+        return `
+          <button type="button" class="root-ref-pill ${isCurrent ? "is-current-word" : ""}"
+                  data-root-jump-surah="${sNum}" data-root-jump-word="${escapeHtml(wid)}">
+            <span>${escapeHtml(sName)}</span>
+            <span>${toArabicDigits(sNum)}:${toArabicDigits(aNum)}</span>
+            ${isCurrent ? `<span>(موجودہ)</span>` : ""}
+          </button>`;
+      }).join("");
+
+      const moreHtml = remaining > 0
+        ? `<button type="button" class="root-more-btn" data-expand-root-form="${escapeHtml(formKey)}">+${toArabicDigits(remaining)} مزید آیات</button>`
+        : "";
+
+      return `
+        <div class="root-form-card pos-${escapeHtml(item.p || "ism")}">
+          <div class="root-form-top">
+            <div class="root-form-main">
+              <span class="root-form-ar" lang="ar">${escapeHtml(item.ar)}</span>
+              <div class="root-form-meanings">
+                <span class="root-form-ur">${escapeHtml(item.u || "—")}</span>
+                ${item.e ? `<span class="root-form-en en-helper">${escapeHtml(item.e)}</span>` : ""}
+              </div>
+            </div>
+            <div class="root-form-meta">
+              ${posLabel ? `<span class="root-pos-pill">${escapeHtml(posLabel)}</span>` : ""}
+              <span class="root-count-pill">${toArabicDigits(item.c)} مرتبہ</span>
+            </div>
+          </div>
+          <div class="root-refs-row">
+            ${pillsHtml}
+            ${moreHtml}
+          </div>
+        </div>`;
+    }).join("");
+  }
+
+  // ==========================================
   // Event Binding
   // ==========================================
   function bindEvents() {
@@ -995,6 +1176,48 @@
     });
     el.btnCloseNav.addEventListener("click", closeAllDrawers);
     el.backdrop.addEventListener("click", closeAllDrawers);
+
+    // v2.2.0: Root Concordance Modal events
+    if (el.btnCloseRootModal) {
+      el.btnCloseRootModal.addEventListener("click", closeAllDrawers);
+    }
+    if (el.rootModalSearch) {
+      el.rootModalSearch.addEventListener("input", () => {
+        rootSearchQuery = el.rootModalSearch.value || "";
+        renderRootDirectoryBody();
+      });
+    }
+    if (el.rootPosFilters) {
+      el.rootPosFilters.addEventListener("click", e => {
+        const pill = e.target.closest("[data-root-pos]");
+        if (!pill) return;
+        rootPosFilter = pill.dataset.rootPos;
+        el.rootPosFilters.querySelectorAll(".filter-pill").forEach(p => {
+          p.classList.toggle("active", p === pill);
+        });
+        renderRootDirectoryBody();
+      });
+    }
+    if (el.rootModalBody) {
+      el.rootModalBody.addEventListener("click", e => {
+        const expandBtn = e.target.closest("[data-expand-root-form]");
+        if (expandBtn) {
+          expandedRootForms.add(expandBtn.dataset.expandRootForm);
+          renderRootDirectoryBody();
+          return;
+        }
+        const jumpBtn = e.target.closest("[data-root-jump-surah]");
+        if (jumpBtn) {
+          const sNum = Number(jumpBtn.dataset.rootJumpSurah);
+          const wId = jumpBtn.dataset.rootJumpWord;
+          closeAllDrawers();
+          openSurah(sNum, wId);
+        }
+      });
+    }
+    document.addEventListener("keydown", e => {
+      if (e.key === "Escape") closeAllDrawers();
+    });
 
     // Phase 5: Study Notebook Drawer
     if (el.btnStudyHub) {
@@ -1184,6 +1407,11 @@
 
     // Inspector clicks
     el.inspectorScroll.addEventListener("click", e => {
+      const rootBtn = e.target.closest("[data-open-root]");
+      if (rootBtn) {
+        openRootDirectory(rootBtn.dataset.openRoot);
+        return;
+      }
       if (e.target.closest("[data-toggle-hardword]")) {
         toggleHardWordCurrent();
         return;

@@ -124,6 +124,31 @@
   <!-- Backdrop -->
   <div id="drawerBackdrop" class="drawer-backdrop"></div>
 
+  <!-- Root Concordance Directory Overlay (v2.2.0 — Closable Modal) -->
+  <div id="rootModal" class="root-modal" role="dialog" aria-modal="true" aria-label="Quranic Root Directory">
+    <div class="root-modal-header">
+      <div class="root-modal-title-group">
+        <div class="root-modal-title-row">
+          <span class="root-modal-badge">مادہ</span>
+          <span id="rootModalLetters" class="root-modal-letters">ح - م - د</span>
+        </div>
+        <div id="rootModalSummary" class="root-modal-summary">قرآنِ کریم میں اس مادے کے تمام الفاظ</div>
+      </div>
+      <button id="btnCloseRootModal" class="btn btn-icon" title="Close & Return to Study">✕</button>
+    </div>
+
+    <div class="root-modal-controls">
+      <input id="rootModalSearch" type="search" class="search-input" placeholder="اس مادے کے الفاظ یا اردو معنی تلاش کریں..." autocomplete="off" />
+      <div class="filter-pills" id="rootPosFilters">
+        <button class="filter-pill active" data-root-pos="all">سب</button>
+        <button class="filter-pill" data-root-pos="ism">اسم</button>
+        <button class="filter-pill" data-root-pos="fil">فعل</button>
+      </div>
+    </div>
+
+    <div id="rootModalBody" class="root-modal-body"></div>
+  </div>
+
   <!-- Slide-Out 114-Surah Navigator Drawer -->
   <aside id="navDrawer" class="drawer" aria-label="Surah Index">
     <div class="drawer-header">
@@ -284,7 +309,7 @@
       <div class="setting-group">
         <div class="setting-title" style="margin-bottom:6px;">Mutala'a (Ver.Kalam)</div>
         <div style="font-size:13px;color:#4D5751;line-height:1.6;">
-          <strong>Build:</strong> Phase 5 Tablet Polish (v2.1.0 — Full IndoPak Script + Study Notebook)<br />
+          <strong>Build:</strong> Phase 5 Tablet Polish (v2.2.0 — IndoPak Script + Root Concordance Directory)<br />
           <strong>Offline Grammar Packs:</strong> <span id="installedPacksCount">114 / 114 Surahs</span><br />
           <strong>Script:</strong> IndoPak • <strong>Notes:</strong> Urdu Naskh<br />
           <strong>Reciter:</strong> Sheikh Mahmoud Khalil Al-Husary

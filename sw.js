@@ -1,6 +1,6 @@
-// Mutala'a (Ver.Kalam) — Phase 5 Offline PWA Service Worker (v2.1.0)
+// Mutala'a (Ver.Kalam) — Phase 5 Offline PWA Service Worker (v2.2.0)
 // Safe for GitHub Pages subpaths (uses relative paths) & iPadOS Safari PWA.
-const SHELL_CACHE = "mutalaa-shell-v2-1-0";
+const SHELL_CACHE = "mutalaa-shell-v2-2-0";
 const DATA_CACHE = "mutalaa-data-v2-indopak";
 const AUDIO_CACHE = "mutalaa-audio-v1";
 
@@ -83,7 +83,7 @@ self.addEventListener("fetch", event => {
   }
 
   // 2. Local Surah JS Packs (data/surahs/surah_XXX.js): Cache-First + Network Update
-  if (url.origin === self.location.origin && url.pathname.includes("/data/surahs/")) {
+  if (url.origin === self.location.origin && (url.pathname.includes("/data/surahs/") || url.pathname.endsWith("/data/root_index.js"))) {
     event.respondWith(
       caches.open(DATA_CACHE).then(async cache => {
         const cached = await cache.match(req);
