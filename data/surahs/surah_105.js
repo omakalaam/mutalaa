@@ -16,7 +16,7 @@ window.MUTALAA.registerSurah(105, {
       "words": [
         {
           "id": "105:1:1",
-          "ar": "أَلَمْ",
+          "ar": "اَلَمۡ",
           "translit": "a-lam",
           "meaningUr": "کیا نہیں",
           "meaningEn": "Have not",
@@ -71,7 +71,7 @@ window.MUTALAA.registerSurah(105, {
         },
         {
           "id": "105:1:3",
-          "ar": "كَيْفَ",
+          "ar": "كَيۡفَ",
           "translit": "kayfa",
           "meaningUr": "کیسا / کس طرح",
           "meaningEn": "how",
@@ -115,7 +115,7 @@ window.MUTALAA.registerSurah(105, {
         },
         {
           "id": "105:1:5",
-          "ar": "رَبُّكَ",
+          "ar": "رَبُّكَ",
           "translit": "rabbuka",
           "meaningUr": "آپ کے رب نے",
           "meaningEn": "your Lord",
@@ -146,7 +146,7 @@ window.MUTALAA.registerSurah(105, {
         },
         {
           "id": "105:1:6",
-          "ar": "بِأَصْحَابِ",
+          "ar": "بِاَصۡحٰبِ",
           "translit": "bi-as-habi",
           "meaningUr": "والوں کے ساتھ",
           "meaningEn": "with the companions of",
@@ -177,7 +177,7 @@ window.MUTALAA.registerSurah(105, {
         },
         {
           "id": "105:1:7",
-          "ar": "الْفِيلِ",
+          "ar": "الۡفِيۡلِؕ‏",
           "translit": "al-fili",
           "meaningUr": "ہاتھی",
           "meaningEn": "the elephant",
@@ -215,7 +215,7 @@ window.MUTALAA.registerSurah(105, {
       "words": [
         {
           "id": "105:2:1",
-          "ar": "أَلَمْ",
+          "ar": "اَلَمۡ",
           "translit": "a-lam",
           "meaningUr": "کیا نہیں",
           "meaningEn": "Did not",
@@ -246,7 +246,7 @@ window.MUTALAA.registerSurah(105, {
         },
         {
           "id": "105:2:2",
-          "ar": "يَجْعَلْ",
+          "ar": "يَجۡعَلۡ",
           "translit": "yaj'al",
           "meaningUr": "اس نے بنا دیا / کر دیا",
           "meaningEn": "He make",
@@ -270,7 +270,7 @@ window.MUTALAA.registerSurah(105, {
         },
         {
           "id": "105:2:3",
-          "ar": "كَيْدَهُمْ",
+          "ar": "كَيۡدَهُمۡ",
           "translit": "kaydahum",
           "meaningUr": "ان کی چال کو",
           "meaningEn": "their plan / plot",
@@ -300,7 +300,7 @@ window.MUTALAA.registerSurah(105, {
         },
         {
           "id": "105:2:4",
-          "ar": "فِي",
+          "ar": "فِىۡ",
           "translit": "fi",
           "meaningUr": "میں",
           "meaningEn": "into / in",
@@ -324,7 +324,7 @@ window.MUTALAA.registerSurah(105, {
         },
         {
           "id": "105:2:5",
-          "ar": "تَضْلِيلٍ",
+          "ar": "تَضۡلِيۡلٍۙ‏",
           "translit": "tadlilin",
           "meaningUr": "اکارت / بربادی",
           "meaningEn": "misguidance / ruin",
@@ -356,7 +356,7 @@ window.MUTALAA.registerSurah(105, {
       "words": [
         {
           "id": "105:3:1",
-          "ar": "وَأَرْسَلَ",
+          "ar": "وَّاَرۡسَلَ",
           "translit": "wa-arsala",
           "meaningUr": "اور اس نے بھیجا",
           "meaningEn": "And He sent",
@@ -384,7 +384,7 @@ window.MUTALAA.registerSurah(105, {
         },
         {
           "id": "105:3:2",
-          "ar": "عَلَيْهِمْ",
+          "ar": "عَلَيۡهِمۡ",
           "translit": "'alayhim",
           "meaningUr": "ان پر",
           "meaningEn": "against them",
@@ -414,7 +414,7 @@ window.MUTALAA.registerSurah(105, {
         },
         {
           "id": "105:3:3",
-          "ar": "طَيْرًا",
+          "ar": "طَيۡرًا",
           "translit": "tayran",
           "meaningUr": "پرندے",
           "meaningEn": "birds",
@@ -439,7 +439,7 @@ window.MUTALAA.registerSurah(105, {
         },
         {
           "id": "105:3:4",
-          "ar": "أَبَابِيلَ",
+          "ar": "اَبَابِيۡلَۙ‏",
           "translit": "ababila",
           "meaningUr": "جھنڈ کے جھنڈ",
           "meaningEn": "in flocks",
@@ -471,7 +471,7 @@ window.MUTALAA.registerSurah(105, {
       "words": [
         {
           "id": "105:4:1",
-          "ar": "تَرْمِيهِم",
+          "ar": "تَرۡمِيۡهِمۡ",
           "translit": "tarmihim",
           "meaningUr": "وہ ان پر پھینکتے تھے",
           "meaningEn": "striking them",
@@ -530,7 +530,7 @@ window.MUTALAA.registerSurah(105, {
         },
         {
           "id": "105:4:3",
-          "ar": "مِّن",
+          "ar": "مِّنۡ",
           "translit": "min",
           "meaningUr": "سے / کی بنی ہوئی",
           "meaningEn": "of / from",
@@ -554,7 +554,7 @@ window.MUTALAA.registerSurah(105, {
         },
         {
           "id": "105:4:4",
-          "ar": "سِجِّيلٍ",
+          "ar": "سِجِّيۡلٍۙ‏",
           "translit": "sijjilin",
           "meaningUr": "پکی ہوئی مٹی / کھنگر",
           "meaningEn": "hard baked clay",
@@ -586,7 +586,7 @@ window.MUTALAA.registerSurah(105, {
       "words": [
         {
           "id": "105:5:1",
-          "ar": "فَجَعَلَهُمْ",
+          "ar": "فَجَعَلَهُمۡ",
           "translit": "fa-ja'alahum",
           "meaningUr": "پس اس نے انہیں کر دیا",
           "meaningEn": "And He made them",
@@ -620,7 +620,7 @@ window.MUTALAA.registerSurah(105, {
         },
         {
           "id": "105:5:2",
-          "ar": "كَعَصْفٍ",
+          "ar": "كَعَصۡفٍ",
           "translit": "ka-'asfin",
           "meaningUr": "بھوسے کی طرح",
           "meaningEn": "like straw",
@@ -651,7 +651,7 @@ window.MUTALAA.registerSurah(105, {
         },
         {
           "id": "105:5:3",
-          "ar": "مَّأْكُولٍ",
+          "ar": "مَّاۡكُوۡلٍ‏",
           "translit": "ma'kulin",
           "meaningUr": "کھایا ہوا",
           "meaningEn": "eaten",
@@ -676,5 +676,6 @@ window.MUTALAA.registerSurah(105, {
         }
       ]
     }
-  ]
+  ],
+  "script": "IndoPak"
 });

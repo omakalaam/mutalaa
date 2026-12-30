@@ -1,13 +1,14 @@
 // Mutala'a (Ver.Kalam) — Installed Local Grammar Packs Registry
-// Updated by Phase 4 Automated Baseline Generator.
+// Updated by v2.1.0 Full IndoPak Script Migration.
 window.MUTALAA_MANIFEST = {
   "project": "Mutala'a (Ver.Kalam)",
-  "version": "1.4.0",
-  "phase": "Phase 4 — Baseline Packs (114 / 114 Surahs Installed)",
-  "deviceTarget": "iPad 9th Gen (iPadOS 26/27 Safari PWA) & Windows Desktop",
+  "version": "2.1.0",
+  "phase": "v2.1.0 — Full IndoPak Script (114 / 114 Surahs)",
+  "script": "IndoPak (Qudratullah / 15-Line Subcontinent Style)",
+  "deviceTarget": "iPad 9th Gen (iPadOS 27 Safari PWA) & Windows Desktop",
   "defaultQari": "Sheikh Mahmoud Khalil Al-Husary (128kbps Murattal)",
   "urduAudio": "On-Device OS Neural TTS (Zero separate audio files)",
-  "lastUpdated": "2026-12-30",
+  "lastUpdated": "2026-12-31",
   "installedSurahs": [
     1,
     2,

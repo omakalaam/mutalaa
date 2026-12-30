@@ -16,7 +16,7 @@ window.MUTALAA.registerSurah(106, {
       "words": [
         {
           "id": "106:1:1",
-          "ar": "لِإِيلَافِ",
+          "ar": "لِاِيۡلٰفِ",
           "translit": "li-ilafi",
           "meaningUr": "مانوس ہونے / الفت کی وجہ سے",
           "meaningEn": "For the familiarity / security of",
@@ -47,7 +47,7 @@ window.MUTALAA.registerSurah(106, {
         },
         {
           "id": "106:1:2",
-          "ar": "قُرَيْشٍ",
+          "ar": "قُرَيۡشٍۙ‏",
           "translit": "qurayshin",
           "meaningUr": "قریش کے",
           "meaningEn": "Quraysh",
@@ -78,7 +78,7 @@ window.MUTALAA.registerSurah(106, {
       "words": [
         {
           "id": "106:2:1",
-          "ar": "إِيلَافِهِمْ",
+          "ar": "اٖلٰفِهِمۡ",
           "translit": "ilafihim",
           "meaningUr": "ان کے مانوس ہونے",
           "meaningEn": "Their familiarity",
@@ -108,7 +108,7 @@ window.MUTALAA.registerSurah(106, {
         },
         {
           "id": "106:2:2",
-          "ar": "رِحْلَةَ",
+          "ar": "رِحۡلَةَ",
           "translit": "rihlata",
           "meaningUr": "سفر سے",
           "meaningEn": "the journey / caravan",
@@ -132,7 +132,7 @@ window.MUTALAA.registerSurah(106, {
         },
         {
           "id": "106:2:3",
-          "ar": "الشِّتَاءِ",
+          "ar": "الشِّتَآءِ",
           "translit": "ash-shita'i",
           "meaningUr": "سردی (جاڑے) کے",
           "meaningEn": "of winter",
@@ -163,7 +163,7 @@ window.MUTALAA.registerSurah(106, {
         },
         {
           "id": "106:2:4",
-          "ar": "وَالصَّيْفِ",
+          "ar": "وَالصَّيۡفِ​ۚ‏",
           "translit": "was-sayfi",
           "meaningUr": "اور گرمی کے",
           "meaningEn": "and summer",
@@ -206,7 +206,7 @@ window.MUTALAA.registerSurah(106, {
       "words": [
         {
           "id": "106:3:1",
-          "ar": "فَلْيَعْبُدُوا",
+          "ar": "فَلۡيَـعۡبُدُوۡا",
           "translit": "fal-ya'budu",
           "meaningUr": "پس انہیں چاہیے کہ عبادت کریں",
           "meaningEn": "Let them worship",
@@ -242,7 +242,7 @@ window.MUTALAA.registerSurah(106, {
         },
         {
           "id": "106:3:2",
-          "ar": "رَبَّ",
+          "ar": "رَبَّ",
           "translit": "rabba",
           "meaningUr": "رب کی",
           "meaningEn": "the Lord of",
@@ -266,7 +266,7 @@ window.MUTALAA.registerSurah(106, {
         },
         {
           "id": "106:3:3",
-          "ar": "هَٰذَا",
+          "ar": "هٰذَا",
           "translit": "hadha",
           "meaningUr": "اس",
           "meaningEn": "this",
@@ -291,7 +291,7 @@ window.MUTALAA.registerSurah(106, {
         },
         {
           "id": "106:3:4",
-          "ar": "الْبَيْتِ",
+          "ar": "الۡبَيۡتِۙ‏",
           "translit": "al-bayti",
           "meaningUr": "گھر (کعبہ) کے",
           "meaningEn": "House",
@@ -329,7 +329,7 @@ window.MUTALAA.registerSurah(106, {
       "words": [
         {
           "id": "106:4:1",
-          "ar": "الَّذِي",
+          "ar": "الَّذِىۡۤ",
           "translit": "alladhi",
           "meaningUr": "وہ جس نے",
           "meaningEn": "Who",
@@ -353,7 +353,7 @@ window.MUTALAA.registerSurah(106, {
         },
         {
           "id": "106:4:2",
-          "ar": "أَطْعَمَهُم",
+          "ar": "اَطۡعَمَهُمۡ",
           "translit": "at'amahum",
           "meaningUr": "انہیں کھانا کھلایا",
           "meaningEn": "fed them",
@@ -381,7 +381,7 @@ window.MUTALAA.registerSurah(106, {
         },
         {
           "id": "106:4:3",
-          "ar": "مِّن",
+          "ar": "مِّنۡ",
           "translit": "min",
           "meaningUr": "سے (بچا کر)",
           "meaningEn": "from",
@@ -405,7 +405,7 @@ window.MUTALAA.registerSurah(106, {
         },
         {
           "id": "106:4:4",
-          "ar": "جُوعٍ",
+          "ar": "جُوۡعٍ   ۙ",
           "translit": "ju'in",
           "meaningUr": "بھوک",
           "meaningEn": "hunger",
@@ -430,7 +430,7 @@ window.MUTALAA.registerSurah(106, {
         },
         {
           "id": "106:4:5",
-          "ar": "وَآمَنَهُم",
+          "ar": "وَّاٰمَنَهُمۡ",
           "translit": "wa-amanahum",
           "meaningUr": "اور انہیں امن دیا",
           "meaningEn": "and made them safe",
@@ -464,7 +464,7 @@ window.MUTALAA.registerSurah(106, {
         },
         {
           "id": "106:4:6",
-          "ar": "مِّنْ",
+          "ar": "مِّنۡ",
           "translit": "min",
           "meaningUr": "سے",
           "meaningEn": "from",
@@ -488,7 +488,7 @@ window.MUTALAA.registerSurah(106, {
         },
         {
           "id": "106:4:7",
-          "ar": "خَوْفٍ",
+          "ar": "خَوۡفٍ‏",
           "translit": "khawfin",
           "meaningUr": "خوف / ڈر",
           "meaningEn": "fear",
@@ -513,5 +513,6 @@ window.MUTALAA.registerSurah(106, {
         }
       ]
     }
-  ]
+  ],
+  "script": "IndoPak"
 });

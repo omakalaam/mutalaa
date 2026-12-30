@@ -1,4 +1,3 @@
-// Mutala'a (Ver.Kalam) — Surah 112: Al-Ikhlas Grammar Pack (Batch 2A)
 window.MUTALAA.registerSurah(112, {
   "surahNumber": 112,
   "nameAr": "الإخلاص",
@@ -17,7 +16,7 @@ window.MUTALAA.registerSurah(112, {
       "words": [
         {
           "id": "112:1:1",
-          "ar": "قُلْ",
+          "ar": "قُلۡ",
           "translit": "qul",
           "meaningUr": "آپ کہہ دیجیے",
           "meaningEn": "Say",
@@ -65,7 +64,7 @@ window.MUTALAA.registerSurah(112, {
         },
         {
           "id": "112:1:3",
-          "ar": "اللَّهُ",
+          "ar": "اللّٰهُ",
           "translit": "Allāhu",
           "meaningUr": "اللہ",
           "meaningEn": "Allah",
@@ -89,7 +88,7 @@ window.MUTALAA.registerSurah(112, {
         },
         {
           "id": "112:1:4",
-          "ar": "أَحَدٌ",
+          "ar": "اَحَدٌ​ ۚ‏",
           "translit": "aḥadun",
           "meaningUr": "ایک / یکتا و بے مثال",
           "meaningEn": "One (Unique)",
@@ -121,7 +120,7 @@ window.MUTALAA.registerSurah(112, {
       "words": [
         {
           "id": "112:2:1",
-          "ar": "اللَّهُ",
+          "ar": "اَللّٰهُ",
           "translit": "Allāhu",
           "meaningUr": "اللہ",
           "meaningEn": "Allah",
@@ -145,7 +144,7 @@ window.MUTALAA.registerSurah(112, {
         },
         {
           "id": "112:2:2",
-          "ar": "الصَّمَدُ",
+          "ar": "الصَّمَدُ​ ۚ‏",
           "translit": "aṣ-ṣamadu",
           "meaningUr": "بے نیاز / وہ ذات جس کے سب محتاج ہیں",
           "meaningEn": "The Eternal, Self-Sufficient Refuge",
@@ -183,7 +182,7 @@ window.MUTALAA.registerSurah(112, {
       "words": [
         {
           "id": "112:3:1",
-          "ar": "لَمْ",
+          "ar": "لَمۡ",
           "translit": "lam",
           "meaningUr": "نہیں (ماضی میں)",
           "meaningEn": "Not (past negation)",
@@ -207,7 +206,7 @@ window.MUTALAA.registerSurah(112, {
         },
         {
           "id": "112:3:2",
-          "ar": "يَلِدْ",
+          "ar": "يَلِدۡ   ۙ",
           "translit": "yalid",
           "meaningUr": "اس نے کسی کو جنا",
           "meaningEn": "He begets / begot",
@@ -237,7 +236,7 @@ window.MUTALAA.registerSurah(112, {
         },
         {
           "id": "112:3:3",
-          "ar": "وَلَمْ",
+          "ar": "وَلَمۡ",
           "translit": "wa-lam",
           "meaningUr": "اور نہ",
           "meaningEn": "and not",
@@ -267,7 +266,7 @@ window.MUTALAA.registerSurah(112, {
         },
         {
           "id": "112:3:4",
-          "ar": "يُولَدْ",
+          "ar": "يُوۡلَدۡ ۙ‏",
           "translit": "yūlad",
           "meaningUr": "وہ جنا گیا (کسی سے پیدا ہوا)",
           "meaningEn": "He is/was born",
@@ -305,7 +304,7 @@ window.MUTALAA.registerSurah(112, {
       "words": [
         {
           "id": "112:4:1",
-          "ar": "وَلَمْ",
+          "ar": "وَلَمۡ",
           "translit": "wa-lam",
           "meaningUr": "اور نہیں",
           "meaningEn": "And not",
@@ -335,7 +334,7 @@ window.MUTALAA.registerSurah(112, {
         },
         {
           "id": "112:4:2",
-          "ar": "يَكُنْ",
+          "ar": "يَكُنۡ",
           "translit": "yakun",
           "meaningUr": "ہوا / ہے",
           "meaningEn": "is / was there",
@@ -366,7 +365,7 @@ window.MUTALAA.registerSurah(112, {
         },
         {
           "id": "112:4:3",
-          "ar": "لَهُ",
+          "ar": "لَّهٗ",
           "translit": "lahu",
           "meaningUr": "اس کا / اس کے لیے",
           "meaningEn": "to Him",
@@ -422,7 +421,7 @@ window.MUTALAA.registerSurah(112, {
         },
         {
           "id": "112:4:5",
-          "ar": "أَحَدٌ",
+          "ar": "اَحَدٌ‏",
           "translit": "aḥadun",
           "meaningUr": "کوئی ایک بھی",
           "meaningEn": "anyone / any one",
@@ -447,5 +446,6 @@ window.MUTALAA.registerSurah(112, {
         }
       ]
     }
-  ]
+  ],
+  "script": "IndoPak"
 });

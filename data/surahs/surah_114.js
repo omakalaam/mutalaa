@@ -1,4 +1,3 @@
-// Mutala'a (Ver.Kalam) — Surah 114: An-Nas Grammar Pack (Batch 2A)
 window.MUTALAA.registerSurah(114, {
   "surahNumber": 114,
   "nameAr": "الناس",
@@ -17,7 +16,7 @@ window.MUTALAA.registerSurah(114, {
       "words": [
         {
           "id": "114:1:1",
-          "ar": "قُلْ",
+          "ar": "قُلۡ",
           "translit": "qul",
           "meaningUr": "آپ کہہ دیجیے",
           "meaningEn": "Say",
@@ -41,7 +40,7 @@ window.MUTALAA.registerSurah(114, {
         },
         {
           "id": "114:1:2",
-          "ar": "أَعُوذُ",
+          "ar": "اَعُوۡذُ",
           "translit": "aʿūdhu",
           "meaningUr": "میں پناہ مانگتا ہوں",
           "meaningEn": "I seek refuge",
@@ -71,7 +70,7 @@ window.MUTALAA.registerSurah(114, {
         },
         {
           "id": "114:1:3",
-          "ar": "بِرَبِّ",
+          "ar": "بِرَبِّ",
           "translit": "bi-rabbi",
           "meaningUr": "پروردگار کی (پناہ میں)",
           "meaningEn": "in the Lord of",
@@ -102,7 +101,7 @@ window.MUTALAA.registerSurah(114, {
         },
         {
           "id": "114:1:4",
-          "ar": "النَّاسِ",
+          "ar": "النَّاسِۙ‏",
           "translit": "an-nāsi",
           "meaningUr": "لوگوں کے / انسانوں کے",
           "meaningEn": "of mankind",
@@ -165,7 +164,7 @@ window.MUTALAA.registerSurah(114, {
         },
         {
           "id": "114:2:2",
-          "ar": "النَّاسِ",
+          "ar": "النَّاسِۙ‏",
           "translit": "an-nāsi",
           "meaningUr": "لوگوں کے",
           "meaningEn": "of mankind",
@@ -203,7 +202,7 @@ window.MUTALAA.registerSurah(114, {
       "words": [
         {
           "id": "114:3:1",
-          "ar": "إِلَٰهِ",
+          "ar": "اِلٰهِ",
           "translit": "ilāhi",
           "meaningUr": "معبود (جس کی عبادت کی جائے)",
           "meaningEn": "The God / Deity of",
@@ -228,7 +227,7 @@ window.MUTALAA.registerSurah(114, {
         },
         {
           "id": "114:3:2",
-          "ar": "النَّاسِ",
+          "ar": "النَّاسِۙ‏",
           "translit": "an-nāsi",
           "meaningUr": "لوگوں کے",
           "meaningEn": "of mankind",
@@ -266,7 +265,7 @@ window.MUTALAA.registerSurah(114, {
       "words": [
         {
           "id": "114:4:1",
-          "ar": "مِن",
+          "ar": "مِنۡ",
           "translit": "min",
           "meaningUr": "سے",
           "meaningEn": "From",
@@ -290,7 +289,7 @@ window.MUTALAA.registerSurah(114, {
         },
         {
           "id": "114:4:2",
-          "ar": "شَرِّ",
+          "ar": "شَرِّ",
           "translit": "sharri",
           "meaningUr": "شر / برائی (سے)",
           "meaningEn": "the evil of",
@@ -315,7 +314,7 @@ window.MUTALAA.registerSurah(114, {
         },
         {
           "id": "114:4:3",
-          "ar": "الْوَسْوَاسِ",
+          "ar": "الۡوَسۡوَاسِ  ۙ",
           "translit": "al-waswāsi",
           "meaningUr": "بار بار وسوسہ ڈالنے والے کے",
           "meaningEn": "of the whisperer",
@@ -346,7 +345,7 @@ window.MUTALAA.registerSurah(114, {
         },
         {
           "id": "114:4:4",
-          "ar": "الْخَنَّاسِ",
+          "ar": "الۡخَـنَّاسِ ۙ‏",
           "translit": "al-khannāsi",
           "meaningUr": "پیچھے ہٹ کر چھپ جانے والے کے",
           "meaningEn": "the one who withdraws / retreats",
@@ -384,7 +383,7 @@ window.MUTALAA.registerSurah(114, {
       "words": [
         {
           "id": "114:5:1",
-          "ar": "الَّذِي",
+          "ar": "الَّذِىۡ",
           "translit": "alladhī",
           "meaningUr": "وہ جو",
           "meaningEn": "Who",
@@ -409,7 +408,7 @@ window.MUTALAA.registerSurah(114, {
         },
         {
           "id": "114:5:2",
-          "ar": "يُوَسْوِسُ",
+          "ar": "يُوَسۡوِسُ",
           "translit": "yuwaswisu",
           "meaningUr": "وسوسے ڈالتا رہتا ہے",
           "meaningEn": "whispers",
@@ -439,7 +438,7 @@ window.MUTALAA.registerSurah(114, {
         },
         {
           "id": "114:5:3",
-          "ar": "فِي",
+          "ar": "فِىۡ",
           "translit": "fī",
           "meaningUr": "میں",
           "meaningEn": "into / in",
@@ -463,7 +462,7 @@ window.MUTALAA.registerSurah(114, {
         },
         {
           "id": "114:5:4",
-          "ar": "صُدُورِ",
+          "ar": "صُدُوۡرِ",
           "translit": "ṣudūri",
           "meaningUr": "سینوں (میں)",
           "meaningEn": "the breasts / chests of",
@@ -488,7 +487,7 @@ window.MUTALAA.registerSurah(114, {
         },
         {
           "id": "114:5:5",
-          "ar": "النَّاسِ",
+          "ar": "النَّاسِۙ‏",
           "translit": "an-nāsi",
           "meaningUr": "لوگوں کے",
           "meaningEn": "of mankind",
@@ -551,7 +550,7 @@ window.MUTALAA.registerSurah(114, {
         },
         {
           "id": "114:6:2",
-          "ar": "الْجِنَّةِ",
+          "ar": "الۡجِنَّةِ",
           "translit": "al-jinnati",
           "meaningUr": "جنات (میں سے)",
           "meaningEn": "the jinn",
@@ -582,7 +581,7 @@ window.MUTALAA.registerSurah(114, {
         },
         {
           "id": "114:6:3",
-          "ar": "وَالنَّاسِ",
+          "ar": "وَالنَّاسِ‏",
           "translit": "wa-n-nāsi",
           "meaningUr": "اور انسانوں (میں سے)",
           "meaningEn": "and mankind",
@@ -618,5 +617,6 @@ window.MUTALAA.registerSurah(114, {
         }
       ]
     }
-  ]
+  ],
+  "script": "IndoPak"
 });

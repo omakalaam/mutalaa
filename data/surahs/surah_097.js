@@ -16,7 +16,7 @@ window.MUTALAA.registerSurah(97, {
       "words": [
         {
           "id": "97:1:1",
-          "ar": "إِنَّا",
+          "ar": "اِنَّاۤ",
           "translit": "inna",
           "meaningUr": "بے شک ہم نے",
           "meaningEn": "Indeed, We",
@@ -46,7 +46,7 @@ window.MUTALAA.registerSurah(97, {
         },
         {
           "id": "97:1:2",
-          "ar": "أَنزَلْنَاهُ",
+          "ar": "اَنۡزَلۡنٰهُ",
           "translit": "anzalnahu",
           "meaningUr": "ہم نے اسے نازل کیا",
           "meaningEn": "We sent it down",
@@ -80,7 +80,7 @@ window.MUTALAA.registerSurah(97, {
         },
         {
           "id": "97:1:3",
-          "ar": "فِي",
+          "ar": "فِىۡ",
           "translit": "fi",
           "meaningUr": "میں",
           "meaningEn": "during / in",
@@ -104,7 +104,7 @@ window.MUTALAA.registerSurah(97, {
         },
         {
           "id": "97:1:4",
-          "ar": "لَيْلَةِ",
+          "ar": "لَيۡلَةِ",
           "translit": "laylati",
           "meaningUr": "رات",
           "meaningEn": "the Night of",
@@ -129,7 +129,7 @@ window.MUTALAA.registerSurah(97, {
         },
         {
           "id": "97:1:5",
-          "ar": "الْقَدْرِ",
+          "ar": "الۡقَدۡرِ ۖ ۚ‏",
           "translit": "al-qadri",
           "meaningUr": "قدر و عظمت / تقدیر کی",
           "meaningEn": "Decree / Power",
@@ -167,7 +167,7 @@ window.MUTALAA.registerSurah(97, {
       "words": [
         {
           "id": "97:2:1",
-          "ar": "وَمَا",
+          "ar": "وَمَاۤ",
           "translit": "wa-ma",
           "meaningUr": "اور کس چیز نے",
           "meaningEn": "And what",
@@ -197,7 +197,7 @@ window.MUTALAA.registerSurah(97, {
         },
         {
           "id": "97:2:2",
-          "ar": "أَدْرَاكَ",
+          "ar": "اَدۡرٰٮكَ",
           "translit": "adraka",
           "meaningUr": "آپ کو معلوم کرایا",
           "meaningEn": "can make you know",
@@ -249,7 +249,7 @@ window.MUTALAA.registerSurah(97, {
         },
         {
           "id": "97:2:4",
-          "ar": "لَيْلَةُ",
+          "ar": "لَيۡلَةُ",
           "translit": "laylatu",
           "meaningUr": "رات",
           "meaningEn": "the Night of",
@@ -274,7 +274,7 @@ window.MUTALAA.registerSurah(97, {
         },
         {
           "id": "97:2:5",
-          "ar": "الْقَدْرِ",
+          "ar": "الۡقَدۡرِؕ‏",
           "translit": "al-qadri",
           "meaningUr": "قدر کی",
           "meaningEn": "Decree",
@@ -312,7 +312,7 @@ window.MUTALAA.registerSurah(97, {
       "words": [
         {
           "id": "97:3:1",
-          "ar": "لَيْلَةُ",
+          "ar": "لَيۡلَةُ",
           "translit": "laylatu",
           "meaningUr": "رات",
           "meaningEn": "The Night of",
@@ -337,7 +337,7 @@ window.MUTALAA.registerSurah(97, {
         },
         {
           "id": "97:3:2",
-          "ar": "الْقَدْرِ",
+          "ar": "الۡقَدۡرِ  ۙ",
           "translit": "al-qadri",
           "meaningUr": "قدر کی",
           "meaningEn": "Decree",
@@ -368,7 +368,7 @@ window.MUTALAA.registerSurah(97, {
         },
         {
           "id": "97:3:3",
-          "ar": "خَيْرٌ",
+          "ar": "خَيۡرٌ",
           "translit": "khayrun",
           "meaningUr": "زیادہ بہتر ہے",
           "meaningEn": "is better",
@@ -393,7 +393,7 @@ window.MUTALAA.registerSurah(97, {
         },
         {
           "id": "97:3:4",
-          "ar": "مِّنْ",
+          "ar": "مِّنۡ",
           "translit": "min",
           "meaningUr": "سے",
           "meaningEn": "than",
@@ -418,7 +418,7 @@ window.MUTALAA.registerSurah(97, {
         },
         {
           "id": "97:3:5",
-          "ar": "أَلْفِ",
+          "ar": "اَلۡفِ",
           "translit": "alfi",
           "meaningUr": "ہزار",
           "meaningEn": "a thousand",
@@ -443,7 +443,7 @@ window.MUTALAA.registerSurah(97, {
         },
         {
           "id": "97:3:6",
-          "ar": "شَهْرٍ",
+          "ar": "شَهۡرٍؕ‏",
           "translit": "shahrin",
           "meaningUr": "مہینوں / مہینے",
           "meaningEn": "months",
@@ -475,7 +475,7 @@ window.MUTALAA.registerSurah(97, {
       "words": [
         {
           "id": "97:4:1",
-          "ar": "تَنَزَّلُ",
+          "ar": "تَنَزَّلُ",
           "translit": "tanazzalu",
           "meaningUr": "اتر آتے ہیں (لگاتار)",
           "meaningEn": "descend",
@@ -497,7 +497,7 @@ window.MUTALAA.registerSurah(97, {
         },
         {
           "id": "97:4:2",
-          "ar": "الْمَلَائِكَةُ",
+          "ar": "الۡمَلٰٓٮِٕكَةُ",
           "translit": "al-mala'ikatu",
           "meaningUr": "فرشتے",
           "meaningEn": "the angels",
@@ -528,7 +528,7 @@ window.MUTALAA.registerSurah(97, {
         },
         {
           "id": "97:4:3",
-          "ar": "وَالرُّوحُ",
+          "ar": "وَالرُّوۡحُ",
           "translit": "war-ruhu",
           "meaningUr": "اور روح (حضرت جبرائیلؑ)",
           "meaningEn": "and the Spirit (Gabriel)",
@@ -565,7 +565,7 @@ window.MUTALAA.registerSurah(97, {
         },
         {
           "id": "97:4:4",
-          "ar": "فِيهَا",
+          "ar": "فِيۡهَا",
           "translit": "fiha",
           "meaningUr": "اس (رات) میں",
           "meaningEn": "therein",
@@ -595,7 +595,7 @@ window.MUTALAA.registerSurah(97, {
         },
         {
           "id": "97:4:5",
-          "ar": "بِإِذْنِ",
+          "ar": "بِاِذۡنِ",
           "translit": "bi-idhni",
           "meaningUr": "حکم / اجازت سے",
           "meaningEn": "by permission of",
@@ -626,7 +626,7 @@ window.MUTALAA.registerSurah(97, {
         },
         {
           "id": "97:4:6",
-          "ar": "رَبِّهِم",
+          "ar": "رَبِّهِمۡ​ۚ",
           "translit": "rabbihim",
           "meaningUr": "اپنے رب کے",
           "meaningEn": "their Lord",
@@ -656,7 +656,7 @@ window.MUTALAA.registerSurah(97, {
         },
         {
           "id": "97:4:7",
-          "ar": "مِّن",
+          "ar": "مِّنۡ",
           "translit": "min",
           "meaningUr": "سے / کے لیے",
           "meaningEn": "for / from",
@@ -680,7 +680,7 @@ window.MUTALAA.registerSurah(97, {
         },
         {
           "id": "97:4:8",
-          "ar": "كُلِّ",
+          "ar": "كُلِّ",
           "translit": "kulli",
           "meaningUr": "ہر ایک",
           "meaningEn": "every",
@@ -705,7 +705,7 @@ window.MUTALAA.registerSurah(97, {
         },
         {
           "id": "97:4:9",
-          "ar": "أَمْرٍ",
+          "ar": "اَمۡرٍ ۛۙ‏",
           "translit": "amrin",
           "meaningUr": "حکم / کام کے",
           "meaningEn": "matter / decree",
@@ -737,7 +737,7 @@ window.MUTALAA.registerSurah(97, {
       "words": [
         {
           "id": "97:5:1",
-          "ar": "سَلَامٌ",
+          "ar": "سَلٰمٌ",
           "translit": "salamun",
           "meaningUr": "سراپا سلامتی ہے",
           "meaningEn": "Peace",
@@ -762,7 +762,7 @@ window.MUTALAA.registerSurah(97, {
         },
         {
           "id": "97:5:2",
-          "ar": "هِيَ",
+          "ar": " ۛهِىَ",
           "translit": "hiya",
           "meaningUr": "وہ (رات)",
           "meaningEn": "it is",
@@ -786,7 +786,7 @@ window.MUTALAA.registerSurah(97, {
         },
         {
           "id": "97:5:3",
-          "ar": "حَتَّىٰ",
+          "ar": "حَتّٰى",
           "translit": "hatta",
           "meaningUr": "یہاں تک کہ / تک",
           "meaningEn": "until",
@@ -810,7 +810,7 @@ window.MUTALAA.registerSurah(97, {
         },
         {
           "id": "97:5:4",
-          "ar": "مَطْلَعِ",
+          "ar": "مَطۡلَعِ",
           "translit": "matla'i",
           "meaningUr": "طلوع ہونے (کے وقت)",
           "meaningEn": "the emergence / rising of",
@@ -835,7 +835,7 @@ window.MUTALAA.registerSurah(97, {
         },
         {
           "id": "97:5:5",
-          "ar": "الْفَجْرِ",
+          "ar": "الۡفَجۡرِ‏",
           "translit": "al-fajri",
           "meaningUr": "فجر (صبحِ صادق) کے",
           "meaningEn": "dawn",
@@ -866,5 +866,6 @@ window.MUTALAA.registerSurah(97, {
         }
       ]
     }
-  ]
+  ],
+  "script": "IndoPak"
 });

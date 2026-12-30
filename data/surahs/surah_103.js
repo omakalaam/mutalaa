@@ -16,7 +16,7 @@ window.MUTALAA.registerSurah(103, {
       "words": [
         {
           "id": "103:1:1",
-          "ar": "وَالْعَصْرِ",
+          "ar": "وَالۡعَصۡرِۙ‏",
           "translit": "wal-'asri",
           "meaningUr": "زمانے (یا عصر کے وقت) کی قسم",
           "meaningEn": "By time",
@@ -61,7 +61,7 @@ window.MUTALAA.registerSurah(103, {
       "words": [
         {
           "id": "103:2:1",
-          "ar": "إِنَّ",
+          "ar": "اِنَّ",
           "translit": "inna",
           "meaningUr": "بے شک / یقیناً",
           "meaningEn": "Indeed",
@@ -85,7 +85,7 @@ window.MUTALAA.registerSurah(103, {
         },
         {
           "id": "103:2:2",
-          "ar": "الْإِنسَانَ",
+          "ar": "الۡاِنۡسَانَ",
           "translit": "al-insana",
           "meaningUr": "انسان",
           "meaningEn": "mankind / the human",
@@ -116,7 +116,7 @@ window.MUTALAA.registerSurah(103, {
         },
         {
           "id": "103:2:3",
-          "ar": "لَفِي",
+          "ar": "لَفِىۡ",
           "translit": "la-fi",
           "meaningUr": "البتہ / یقیناً میں ہے",
           "meaningEn": "is surely in",
@@ -147,7 +147,7 @@ window.MUTALAA.registerSurah(103, {
         },
         {
           "id": "103:2:4",
-          "ar": "خُسْرٍ",
+          "ar": "خُسۡرٍۙ‏",
           "translit": "khusrin",
           "meaningUr": "بڑے خسارے / نقصان",
           "meaningEn": "loss",
@@ -179,7 +179,7 @@ window.MUTALAA.registerSurah(103, {
       "words": [
         {
           "id": "103:3:1",
-          "ar": "إِلَّا",
+          "ar": "اِلَّا",
           "translit": "illa",
           "meaningUr": "سوائے / مگر",
           "meaningEn": "Except",
@@ -203,7 +203,7 @@ window.MUTALAA.registerSurah(103, {
         },
         {
           "id": "103:3:2",
-          "ar": "الَّذِينَ",
+          "ar": "الَّذِيۡنَ",
           "translit": "alladhina",
           "meaningUr": "وہ لوگ جو",
           "meaningEn": "those who",
@@ -228,7 +228,7 @@ window.MUTALAA.registerSurah(103, {
         },
         {
           "id": "103:3:3",
-          "ar": "آمَنُوا",
+          "ar": "اٰمَنُوۡا",
           "translit": "amanu",
           "meaningUr": "ایمان لائے",
           "meaningEn": "have believed",
@@ -256,7 +256,7 @@ window.MUTALAA.registerSurah(103, {
         },
         {
           "id": "103:3:4",
-          "ar": "وَعَمِلُوا",
+          "ar": "وَ",
           "translit": "wa-'amilu",
           "meaningUr": "اور انہوں نے عمل کیے",
           "meaningEn": "and done",
@@ -290,7 +290,7 @@ window.MUTALAA.registerSurah(103, {
         },
         {
           "id": "103:3:5",
-          "ar": "الصَّالِحَاتِ",
+          "ar": "عَمِلُوا",
           "translit": "as-salihati",
           "meaningUr": "نیک اعمال",
           "meaningEn": "righteous deeds",
@@ -321,7 +321,7 @@ window.MUTALAA.registerSurah(103, {
         },
         {
           "id": "103:3:6",
-          "ar": "وَتَوَاصَوْا",
+          "ar": "الصّٰلِحٰتِ",
           "translit": "wa-tawasaw",
           "meaningUr": "اور ایک دوسرے کو وصیت/تلقین کی",
           "meaningEn": "and advised each other",
@@ -355,7 +355,7 @@ window.MUTALAA.registerSurah(103, {
         },
         {
           "id": "103:3:7",
-          "ar": "بِالْحَقِّ",
+          "ar": "وَتَوَاصَوۡا",
           "translit": "bil-haqqi",
           "meaningUr": "حق کی",
           "meaningEn": "to truth",
@@ -392,7 +392,7 @@ window.MUTALAA.registerSurah(103, {
         },
         {
           "id": "103:3:8",
-          "ar": "وَتَوَاصَوْا",
+          "ar": "بِالۡحَقِّ   ۙ",
           "translit": "wa-tawasaw",
           "meaningUr": "اور ایک دوسرے کو تاکید کی",
           "meaningEn": "and advised each other",
@@ -426,7 +426,7 @@ window.MUTALAA.registerSurah(103, {
         },
         {
           "id": "103:3:9",
-          "ar": "بِالصَّبْرِ",
+          "ar": "وَتَوَاصَوۡا بِالصَّبۡرِ‏",
           "translit": "bis-sabri",
           "meaningUr": "صبر کی",
           "meaningEn": "to patience",
@@ -463,5 +463,6 @@ window.MUTALAA.registerSurah(103, {
         }
       ]
     }
-  ]
+  ],
+  "script": "IndoPak"
 });

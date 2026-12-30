@@ -16,7 +16,7 @@ window.MUTALAA.registerSurah(91, {
       "words": [
         {
           "id": "91:1:1",
-          "ar": "وَٱلشَّمْسِ",
+          "ar": "وَالشَّمۡسِ",
           "translit": "wal-shamsi",
           "meaningUr": "قسم ہے سورج کی",
           "meaningEn": "By the sun",
@@ -53,7 +53,7 @@ window.MUTALAA.registerSurah(91, {
         },
         {
           "id": "91:1:2",
-          "ar": "وَضُحَىٰهَا",
+          "ar": "وَضُحٰٮهَا  ۙ‏",
           "translit": "waḍuḥāhā",
           "meaningUr": "اور قسم ہے اس کی دھوپ کی",
           "meaningEn": "and its brightness",
@@ -96,7 +96,7 @@ window.MUTALAA.registerSurah(91, {
       "words": [
         {
           "id": "91:2:1",
-          "ar": "وَٱلْقَمَرِ",
+          "ar": "وَالۡقَمَرِ",
           "translit": "wal-qamari",
           "meaningUr": "اور قسم ہے چاند کی",
           "meaningEn": "And the moon",
@@ -133,7 +133,7 @@ window.MUTALAA.registerSurah(91, {
         },
         {
           "id": "91:2:2",
-          "ar": "إِذَا",
+          "ar": "اِذَا",
           "translit": "idhā",
           "meaningUr": "جبکہ",
           "meaningEn": "when",
@@ -157,7 +157,7 @@ window.MUTALAA.registerSurah(91, {
         },
         {
           "id": "91:2:3",
-          "ar": "تَلَىٰهَا",
+          "ar": "تَلٰٮهَا  ۙ‏",
           "translit": "talāhā",
           "meaningUr": "وہ اس کے پیچھے آئے",
           "meaningEn": "it follows it",
@@ -192,7 +192,7 @@ window.MUTALAA.registerSurah(91, {
       "words": [
         {
           "id": "91:3:1",
-          "ar": "وَٱلنَّهَارِ",
+          "ar": "وَالنَّهَارِ",
           "translit": "wal-nahāri",
           "meaningUr": "اور قسم ہے دن کی",
           "meaningEn": "And the day",
@@ -229,7 +229,7 @@ window.MUTALAA.registerSurah(91, {
         },
         {
           "id": "91:3:2",
-          "ar": "إِذَا",
+          "ar": "اِذَا",
           "translit": "idhā",
           "meaningUr": "جبکہ",
           "meaningEn": "when",
@@ -253,7 +253,7 @@ window.MUTALAA.registerSurah(91, {
         },
         {
           "id": "91:3:3",
-          "ar": "جَلَّىٰهَا",
+          "ar": "جَلّٰٮهَا ۙ‏",
           "translit": "jallāhā",
           "meaningUr": "وہ اس کو ظاہر کرے",
           "meaningEn": "it displays it",
@@ -288,7 +288,7 @@ window.MUTALAA.registerSurah(91, {
       "words": [
         {
           "id": "91:4:1",
-          "ar": "وَٱلَّيْلِ",
+          "ar": "وَالَّيۡلِ",
           "translit": "wa-al-layli",
           "meaningUr": "اور قسم ہے رات کی",
           "meaningEn": "And the night",
@@ -325,7 +325,7 @@ window.MUTALAA.registerSurah(91, {
         },
         {
           "id": "91:4:2",
-          "ar": "إِذَا",
+          "ar": "اِذَا",
           "translit": "idhā",
           "meaningUr": "جب",
           "meaningEn": "when",
@@ -349,7 +349,7 @@ window.MUTALAA.registerSurah(91, {
         },
         {
           "id": "91:4:3",
-          "ar": "يَغْشَىٰهَا",
+          "ar": "يَغۡشٰٮهَا ۙ‏",
           "translit": "yaghshāhā",
           "meaningUr": "وہ چھا جائے اس پر",
           "meaningEn": "it covers it",
@@ -384,7 +384,7 @@ window.MUTALAA.registerSurah(91, {
       "words": [
         {
           "id": "91:5:1",
-          "ar": "وَٱلسَّمَآءِ",
+          "ar": "وَالسَّمَآءِ",
           "translit": "wal-samāi",
           "meaningUr": "اور قسم ہے آسمان کی",
           "meaningEn": "And the heaven",
@@ -451,7 +451,7 @@ window.MUTALAA.registerSurah(91, {
         },
         {
           "id": "91:5:3",
-          "ar": "بَنَىٰهَا",
+          "ar": "بَنٰٮهَا ۙ‏",
           "translit": "banāhā",
           "meaningUr": "جس نے بنایا اس کو",
           "meaningEn": "constructed it",
@@ -486,7 +486,7 @@ window.MUTALAA.registerSurah(91, {
       "words": [
         {
           "id": "91:6:1",
-          "ar": "وَٱلْأَرْضِ",
+          "ar": "وَالۡاَرۡضِ",
           "translit": "wal-arḍi",
           "meaningUr": "اور قسم ہے زمین کی",
           "meaningEn": "And the earth",
@@ -553,7 +553,7 @@ window.MUTALAA.registerSurah(91, {
         },
         {
           "id": "91:6:3",
-          "ar": "طَحَىٰهَا",
+          "ar": "طَحٰٮهَا ۙ‏",
           "translit": "ṭaḥāhā",
           "meaningUr": "جس نے بچھایا اس کو",
           "meaningEn": "spread it",
@@ -588,7 +588,7 @@ window.MUTALAA.registerSurah(91, {
       "words": [
         {
           "id": "91:7:1",
-          "ar": "وَنَفْسٍۢ",
+          "ar": "وَنَفۡسٍ",
           "translit": "wanafsin",
           "meaningUr": "اور قسم ہے نفس انسانی کی",
           "meaningEn": "And (the) soul",
@@ -619,7 +619,7 @@ window.MUTALAA.registerSurah(91, {
         },
         {
           "id": "91:7:2",
-          "ar": "وَمَا",
+          "ar": "وَّمَا",
           "translit": "wamā",
           "meaningUr": "اور اس کی",
           "meaningEn": "and (He) Who",
@@ -649,7 +649,7 @@ window.MUTALAA.registerSurah(91, {
         },
         {
           "id": "91:7:3",
-          "ar": "سَوَّىٰهَا",
+          "ar": "سَوّٰٮهَا ۙ‏",
           "translit": "sawwāhā",
           "meaningUr": "جس نے درست کیا اس کو/ ہموار کیا اس کو",
           "meaningEn": "proportioned it",
@@ -684,7 +684,7 @@ window.MUTALAA.registerSurah(91, {
       "words": [
         {
           "id": "91:8:1",
-          "ar": "فَأَلْهَمَهَا",
+          "ar": "فَاَلۡهَمَهَا",
           "translit": "fa-alhamahā",
           "meaningUr": "پس اس نے الہام کیا اس کو",
           "meaningEn": "And He inspired it",
@@ -718,7 +718,7 @@ window.MUTALAA.registerSurah(91, {
         },
         {
           "id": "91:8:2",
-          "ar": "فُجُورَهَا",
+          "ar": "فُجُوۡرَهَا",
           "translit": "fujūrahā",
           "meaningUr": "اور اس کی بدی کو",
           "meaningEn": "(to distinguish) its wickedness",
@@ -748,7 +748,7 @@ window.MUTALAA.registerSurah(91, {
         },
         {
           "id": "91:8:3",
-          "ar": "وَتَقْوَىٰهَا",
+          "ar": "وَتَقۡوٰٮهَا ۙ‏",
           "translit": "wataqwāhā",
           "meaningUr": "اور اس کے تقویٰ کو",
           "meaningEn": "and its righteousness",
@@ -791,7 +791,7 @@ window.MUTALAA.registerSurah(91, {
       "words": [
         {
           "id": "91:9:1",
-          "ar": "قَدْ",
+          "ar": "قَدۡ",
           "translit": "qad",
           "meaningUr": "یقیناً",
           "meaningEn": "Indeed",
@@ -813,7 +813,7 @@ window.MUTALAA.registerSurah(91, {
         },
         {
           "id": "91:9:2",
-          "ar": "أَفْلَحَ",
+          "ar": "اَفۡلَحَ",
           "translit": "aflaḥa",
           "meaningUr": "فلاح پا گیا",
           "meaningEn": "he succeeds",
@@ -835,7 +835,7 @@ window.MUTALAA.registerSurah(91, {
         },
         {
           "id": "91:9:3",
-          "ar": "مَن",
+          "ar": "مَنۡ",
           "translit": "man",
           "meaningUr": "جس نے",
           "meaningEn": "who",
@@ -859,7 +859,7 @@ window.MUTALAA.registerSurah(91, {
         },
         {
           "id": "91:9:4",
-          "ar": "زَكَّىٰهَا",
+          "ar": "زَكّٰٮهَا ۙ‏",
           "translit": "zakkāhā",
           "meaningUr": "پاک کیا اس کو",
           "meaningEn": "purifies it",
@@ -894,7 +894,7 @@ window.MUTALAA.registerSurah(91, {
       "words": [
         {
           "id": "91:10:1",
-          "ar": "وَقَدْ",
+          "ar": "وَقَدۡ",
           "translit": "waqad",
           "meaningUr": "اور یقیناً",
           "meaningEn": "And indeed",
@@ -944,7 +944,7 @@ window.MUTALAA.registerSurah(91, {
         },
         {
           "id": "91:10:3",
-          "ar": "مَن",
+          "ar": "مَنۡ",
           "translit": "man",
           "meaningUr": "جس نے",
           "meaningEn": "who",
@@ -968,7 +968,7 @@ window.MUTALAA.registerSurah(91, {
         },
         {
           "id": "91:10:4",
-          "ar": "دَسَّىٰهَا",
+          "ar": "دَسّٰٮهَا ؕ‏",
           "translit": "dassāhā",
           "meaningUr": "دبا دیا اس کو",
           "meaningEn": "buries it",
@@ -1003,7 +1003,7 @@ window.MUTALAA.registerSurah(91, {
       "words": [
         {
           "id": "91:11:1",
-          "ar": "كَذَّبَتْ",
+          "ar": "كَذَّبَتۡ",
           "translit": "kadhabat",
           "meaningUr": "جھٹلایا",
           "meaningEn": "Denied",
@@ -1025,7 +1025,7 @@ window.MUTALAA.registerSurah(91, {
         },
         {
           "id": "91:11:2",
-          "ar": "ثَمُودُ",
+          "ar": "ثَمُوۡدُ",
           "translit": "thamūdu",
           "meaningUr": "ثمود نے",
           "meaningEn": "Thamud",
@@ -1049,7 +1049,7 @@ window.MUTALAA.registerSurah(91, {
         },
         {
           "id": "91:11:3",
-          "ar": "بِطَغْوَىٰهَآ",
+          "ar": "بِطَغۡوٰٮهَآ  ۙ‏",
           "translit": "biṭaghwāhā",
           "meaningUr": "اپنی سرکشی کے ساتھ",
           "meaningEn": "by their transgression",
@@ -1093,7 +1093,7 @@ window.MUTALAA.registerSurah(91, {
       "words": [
         {
           "id": "91:12:1",
-          "ar": "إِذِ",
+          "ar": "اِذِ",
           "translit": "idhi",
           "meaningUr": "جب",
           "meaningEn": "When",
@@ -1117,7 +1117,7 @@ window.MUTALAA.registerSurah(91, {
         },
         {
           "id": "91:12:2",
-          "ar": "ٱنۢبَعَثَ",
+          "ar": "انۡۢبَعَثَ",
           "translit": "inbaʿatha",
           "meaningUr": "اٹھا",
           "meaningEn": "(was) sent forth",
@@ -1139,7 +1139,7 @@ window.MUTALAA.registerSurah(91, {
         },
         {
           "id": "91:12:3",
-          "ar": "أَشْقَىٰهَا",
+          "ar": "اَشۡقٰٮهَا  ۙ‏",
           "translit": "ashqāhā",
           "meaningUr": "سب سے بڑا بدبخت اس کا",
           "meaningEn": "(the) most wicked of them",
@@ -1205,7 +1205,7 @@ window.MUTALAA.registerSurah(91, {
         },
         {
           "id": "91:13:2",
-          "ar": "لَهُمْ",
+          "ar": "لَهُمۡ",
           "translit": "lahum",
           "meaningUr": "ان کو",
           "meaningEn": "to them",
@@ -1235,7 +1235,7 @@ window.MUTALAA.registerSurah(91, {
         },
         {
           "id": "91:13:3",
-          "ar": "رَسُولُ",
+          "ar": "رَسُوۡلُ",
           "translit": "rasūlu",
           "meaningUr": "رسول نے",
           "meaningEn": "(the) Messenger",
@@ -1259,7 +1259,7 @@ window.MUTALAA.registerSurah(91, {
         },
         {
           "id": "91:13:4",
-          "ar": "ٱللَّهِ",
+          "ar": "اللّٰهِ",
           "translit": "l-lahi",
           "meaningUr": "اللہ کے",
           "meaningEn": "(of) Allah",
@@ -1305,7 +1305,7 @@ window.MUTALAA.registerSurah(91, {
         },
         {
           "id": "91:13:6",
-          "ar": "ٱللَّهِ",
+          "ar": "اللّٰهِ",
           "translit": "l-lahi",
           "meaningUr": "اللہ کی",
           "meaningEn": "(of) Allah",
@@ -1329,7 +1329,7 @@ window.MUTALAA.registerSurah(91, {
         },
         {
           "id": "91:13:7",
-          "ar": "وَسُقْيَـٰهَا",
+          "ar": "وَسُقۡيٰهَا ؕ‏",
           "translit": "wasuq'yāhā",
           "meaningUr": "اور پانی پلانا اس کو",
           "meaningEn": "and her drink",
@@ -1372,7 +1372,7 @@ window.MUTALAA.registerSurah(91, {
       "words": [
         {
           "id": "91:14:1",
-          "ar": "فَكَذَّبُوهُ",
+          "ar": "فَكَذَّبُوۡهُ",
           "translit": "fakadhabūhu",
           "meaningUr": "تو انہوں نے جھٹلایا اس کو",
           "meaningEn": "But they denied him",
@@ -1412,7 +1412,7 @@ window.MUTALAA.registerSurah(91, {
         },
         {
           "id": "91:14:2",
-          "ar": "فَعَقَرُوهَا",
+          "ar": "فَعَقَرُوۡهَا ",
           "translit": "faʿaqarūhā",
           "meaningUr": "پھر کاٹ ڈالا اس کو",
           "meaningEn": "and they hamstrung her",
@@ -1452,7 +1452,7 @@ window.MUTALAA.registerSurah(91, {
         },
         {
           "id": "91:14:3",
-          "ar": "فَدَمْدَمَ",
+          "ar": "ۙفَدَمۡدَمَ",
           "translit": "fadamdama",
           "meaningUr": "تو ہلاکت ڈالی",
           "meaningEn": "So destroyed",
@@ -1480,7 +1480,7 @@ window.MUTALAA.registerSurah(91, {
         },
         {
           "id": "91:14:4",
-          "ar": "عَلَيْهِمْ",
+          "ar": "عَلَيۡهِمۡ",
           "translit": "ʿalayhim",
           "meaningUr": "ان پر",
           "meaningEn": "them",
@@ -1510,7 +1510,7 @@ window.MUTALAA.registerSurah(91, {
         },
         {
           "id": "91:14:5",
-          "ar": "رَبُّهُم",
+          "ar": "رَبُّهُمۡ",
           "translit": "rabbuhum",
           "meaningUr": "ان کے رب نے",
           "meaningEn": "their Lord",
@@ -1541,7 +1541,7 @@ window.MUTALAA.registerSurah(91, {
         },
         {
           "id": "91:14:6",
-          "ar": "بِذَنۢبِهِمْ",
+          "ar": "بِذَنۡۢبِهِمۡ",
           "translit": "bidhanbihim",
           "meaningUr": "ان کے گناہوں کی وجہ سے",
           "meaningEn": "for their sin",
@@ -1578,7 +1578,7 @@ window.MUTALAA.registerSurah(91, {
         },
         {
           "id": "91:14:7",
-          "ar": "فَسَوَّىٰهَا",
+          "ar": "فَسَوّٰٮهَا  ۙ‏",
           "translit": "fasawwāhā",
           "meaningUr": "پھر برابر کردیا اس کو",
           "meaningEn": "and leveled them",
@@ -1669,7 +1669,7 @@ window.MUTALAA.registerSurah(91, {
         },
         {
           "id": "91:15:3",
-          "ar": "عُقْبَـٰهَا",
+          "ar": "عُقۡبٰهَا‏",
           "translit": "ʿuq'bāhā",
           "meaningUr": "اس کے انجام سے",
           "meaningEn": "its consequences",
@@ -1699,5 +1699,6 @@ window.MUTALAA.registerSurah(91, {
         }
       ]
     }
-  ]
+  ],
+  "script": "IndoPak"
 });

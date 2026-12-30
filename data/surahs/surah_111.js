@@ -1,4 +1,3 @@
-// Mutala'a (Ver.Kalam) — Surah 111: Al-Masad Grammar Pack (Batch 2B)
 window.MUTALAA.registerSurah(111, {
   "surahNumber": 111,
   "nameAr": "المسد",
@@ -17,7 +16,7 @@ window.MUTALAA.registerSurah(111, {
       "words": [
         {
           "id": "111:1:1",
-          "ar": "تَبَّتْ",
+          "ar": "تَبَّتۡ",
           "translit": "tabbat",
           "meaningUr": "ٹوٹ جائیں / برباد ہو گئے",
           "meaningEn": "May they perish / be ruined",
@@ -47,7 +46,7 @@ window.MUTALAA.registerSurah(111, {
         },
         {
           "id": "111:1:2",
-          "ar": "يَدَا",
+          "ar": "يَدَاۤ",
           "translit": "yadā",
           "meaningUr": "دونوں ہاتھ",
           "meaningEn": "the two hands of",
@@ -79,7 +78,7 @@ window.MUTALAA.registerSurah(111, {
         },
         {
           "id": "111:1:3",
-          "ar": "أَبِي",
+          "ar": "اَبِىۡ",
           "translit": "abī",
           "meaningUr": "ابو (والد / شعلہ والا — کنیت)",
           "meaningEn": "of Abu (father of)",
@@ -135,7 +134,7 @@ window.MUTALAA.registerSurah(111, {
         },
         {
           "id": "111:1:5",
-          "ar": "وَتَبَّ",
+          "ar": "وَّتَبَّؕ‏",
           "translit": "wa-tabba",
           "meaningUr": "اور وہ خود بھی ہلاک ہو گیا",
           "meaningEn": "and ruined is he",
@@ -172,7 +171,7 @@ window.MUTALAA.registerSurah(111, {
       "words": [
         {
           "id": "111:2:1",
-          "ar": "مَا",
+          "ar": "مَاۤ",
           "translit": "mā",
           "meaningUr": "نہیں",
           "meaningEn": "Not",
@@ -194,7 +193,7 @@ window.MUTALAA.registerSurah(111, {
         },
         {
           "id": "111:2:2",
-          "ar": "أَغْنَىٰ",
+          "ar": "اَغۡنٰى",
           "translit": "aghnā",
           "meaningUr": "کام آیا / بے نیاز کیا",
           "meaningEn": "availed / benefitted",
@@ -216,7 +215,7 @@ window.MUTALAA.registerSurah(111, {
         },
         {
           "id": "111:2:3",
-          "ar": "عَنْهُ",
+          "ar": "عَنۡهُ",
           "translit": "ʿanhu",
           "meaningUr": "اس کے (اس سے عذاب ہٹانے میں)",
           "meaningEn": "him (from him)",
@@ -246,7 +245,7 @@ window.MUTALAA.registerSurah(111, {
         },
         {
           "id": "111:2:4",
-          "ar": "مَالُهُ",
+          "ar": "مَالُهٗ",
           "translit": "māluhu",
           "meaningUr": "اس کا مال",
           "meaningEn": "his wealth",
@@ -307,7 +306,7 @@ window.MUTALAA.registerSurah(111, {
         },
         {
           "id": "111:2:6",
-          "ar": "كَسَبَ",
+          "ar": "كَسَبَؕ‏",
           "translit": "kasaba",
           "meaningUr": "اس نے کمایا",
           "meaningEn": "he earned / gained",
@@ -338,7 +337,7 @@ window.MUTALAA.registerSurah(111, {
       "words": [
         {
           "id": "111:3:1",
-          "ar": "سَيَصْلَىٰ",
+          "ar": "سَيَصۡلٰى",
           "translit": "sa-yaṣlā",
           "meaningUr": "وہ عنقریب داخل ہو گا / جھلسے گا",
           "meaningEn": "He will burn in / enter",
@@ -424,7 +423,7 @@ window.MUTALAA.registerSurah(111, {
         },
         {
           "id": "111:3:4",
-          "ar": "لَهَبٍ",
+          "ar": "لَهَبٍ ۖۚ‏",
           "translit": "lahabin",
           "meaningUr": "شعلے (والی)",
           "meaningEn": "of blazing flame",
@@ -456,7 +455,7 @@ window.MUTALAA.registerSurah(111, {
       "words": [
         {
           "id": "111:4:1",
-          "ar": "وَامْرَأَتُهُ",
+          "ar": "وَّامۡرَاَ تُهٗ ؕ",
           "translit": "wa-mraʾatuhu",
           "meaningUr": "اور اس کی بیوی بھی",
           "meaningEn": "And his wife",
@@ -493,7 +492,7 @@ window.MUTALAA.registerSurah(111, {
         },
         {
           "id": "111:4:2",
-          "ar": "حَمَّالَةَ",
+          "ar": "حَمَّالَةَ",
           "translit": "ḥammālata",
           "meaningUr": "ایندھن (یا کانٹے/چغلیاں) اٹھانے والی",
           "meaningEn": "the carrier of",
@@ -518,7 +517,7 @@ window.MUTALAA.registerSurah(111, {
         },
         {
           "id": "111:4:3",
-          "ar": "الْحَطَبِ",
+          "ar": "الۡحَطَبِ​ۚ‏",
           "translit": "al-ḥaṭabi",
           "meaningUr": "لکڑیاں / کانٹے دار ایندھن (اٹھانے والی)",
           "meaningEn": "of firewood",
@@ -556,7 +555,7 @@ window.MUTALAA.registerSurah(111, {
       "words": [
         {
           "id": "111:5:1",
-          "ar": "فِي",
+          "ar": "فِىۡ",
           "translit": "fī",
           "meaningUr": "میں",
           "meaningEn": "In / Around",
@@ -580,7 +579,7 @@ window.MUTALAA.registerSurah(111, {
         },
         {
           "id": "111:5:2",
-          "ar": "جِيدِهَا",
+          "ar": "جِيۡدِهَا",
           "translit": "jīdihā",
           "meaningUr": "اس کی گردن (میں)",
           "meaningEn": "her neck",
@@ -611,7 +610,7 @@ window.MUTALAA.registerSurah(111, {
         },
         {
           "id": "111:5:3",
-          "ar": "حَبْلٌ",
+          "ar": "حَبۡلٌ",
           "translit": "ḥablun",
           "meaningUr": "ایک رسی (ہو گی)",
           "meaningEn": "a rope",
@@ -636,7 +635,7 @@ window.MUTALAA.registerSurah(111, {
         },
         {
           "id": "111:5:4",
-          "ar": "مِّن",
+          "ar": "مِّنۡ",
           "translit": "min",
           "meaningUr": "سے بنی ہوئی / کی",
           "meaningEn": "of / made from",
@@ -660,7 +659,7 @@ window.MUTALAA.registerSurah(111, {
         },
         {
           "id": "111:5:5",
-          "ar": "مَّسَدٍ",
+          "ar": "مَّسَدٍ‏",
           "translit": "masadin",
           "meaningUr": "بٹی ہوئی کھجور کی چھال / مونجھ کی",
           "meaningEn": "twisted palm fiber",
@@ -685,5 +684,6 @@ window.MUTALAA.registerSurah(111, {
         }
       ]
     }
-  ]
+  ],
+  "script": "IndoPak"
 });

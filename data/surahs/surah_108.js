@@ -1,4 +1,3 @@
-// Mutala'a (Ver.Kalam) — Surah 108: Al-Kawthar Grammar Pack (Batch 2B)
 window.MUTALAA.registerSurah(108, {
   "surahNumber": 108,
   "nameAr": "الكوثر",
@@ -17,7 +16,7 @@ window.MUTALAA.registerSurah(108, {
       "words": [
         {
           "id": "108:1:1",
-          "ar": "إِنَّا",
+          "ar": "اِنَّاۤ",
           "translit": "innā",
           "meaningUr": "بے شک ہم نے",
           "meaningEn": "Indeed, We",
@@ -47,7 +46,7 @@ window.MUTALAA.registerSurah(108, {
         },
         {
           "id": "108:1:2",
-          "ar": "أَعْطَيْنَاكَ",
+          "ar": "اَعۡطَيۡنٰكَ",
           "translit": "aʿṭaynāka",
           "meaningUr": "ہم نے آپ کو عطا فرما دیا",
           "meaningEn": "We have granted you",
@@ -83,7 +82,7 @@ window.MUTALAA.registerSurah(108, {
         },
         {
           "id": "108:1:3",
-          "ar": "الْكَوْثَرَ",
+          "ar": "الۡكَوۡثَرَؕ‏",
           "translit": "al-kawthara",
           "meaningUr": "خیرِ کثیر / حوضِ کوثر",
           "meaningEn": "Al-Kawthar (Abundance)",
@@ -120,7 +119,7 @@ window.MUTALAA.registerSurah(108, {
       "words": [
         {
           "id": "108:2:1",
-          "ar": "فَصَلِّ",
+          "ar": "فَصَلِّ",
           "translit": "fa-ṣalli",
           "meaningUr": "پس آپ نماز پڑھیے",
           "meaningEn": "So pray",
@@ -150,7 +149,7 @@ window.MUTALAA.registerSurah(108, {
         },
         {
           "id": "108:2:2",
-          "ar": "لِرَبِّكَ",
+          "ar": "لِرَبِّكَ",
           "translit": "li-rabbika",
           "meaningUr": "اپنے رب ہی کے لیے",
           "meaningEn": "to / for your Lord",
@@ -187,7 +186,7 @@ window.MUTALAA.registerSurah(108, {
         },
         {
           "id": "108:2:3",
-          "ar": "وَانْحَرْ",
+          "ar": "وَانۡحَرۡ ؕ‏",
           "translit": "wa-nḥar",
           "meaningUr": "اور قربانی کیجیے",
           "meaningEn": "and sacrifice",
@@ -222,7 +221,7 @@ window.MUTALAA.registerSurah(108, {
       "words": [
         {
           "id": "108:3:1",
-          "ar": "إِنَّ",
+          "ar": "اِنَّ",
           "translit": "inna",
           "meaningUr": "بے شک / یقیناً",
           "meaningEn": "Indeed",
@@ -301,7 +300,7 @@ window.MUTALAA.registerSurah(108, {
         },
         {
           "id": "108:3:4",
-          "ar": "الْأَبْتَرُ",
+          "ar": "الۡاَبۡتَرُ‏",
           "translit": "al-abtaru",
           "meaningUr": "جڑ کٹا / نام و نشان سے محروم",
           "meaningEn": "the one cut off",
@@ -332,5 +331,6 @@ window.MUTALAA.registerSurah(108, {
         }
       ]
     }
-  ]
+  ],
+  "script": "IndoPak"
 });

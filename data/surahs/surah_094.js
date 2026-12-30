@@ -16,7 +16,7 @@ window.MUTALAA.registerSurah(94, {
       "words": [
         {
           "id": "94:1:1",
-          "ar": "أَلَمْ",
+          "ar": "اَلَمۡ",
           "translit": "a-lam",
           "meaningUr": "کیا نہیں",
           "meaningEn": "Did not",
@@ -47,7 +47,7 @@ window.MUTALAA.registerSurah(94, {
         },
         {
           "id": "94:1:2",
-          "ar": "نَشْرَحْ",
+          "ar": "نَشۡرَحۡ",
           "translit": "nashrah",
           "meaningUr": "ہم نے کشادہ کیا / کھولا",
           "meaningEn": "We expand",
@@ -72,7 +72,7 @@ window.MUTALAA.registerSurah(94, {
         },
         {
           "id": "94:1:3",
-          "ar": "لَكَ",
+          "ar": "لَـكَ",
           "translit": "laka",
           "meaningUr": "آپ کے لیے",
           "meaningEn": "for you",
@@ -102,7 +102,7 @@ window.MUTALAA.registerSurah(94, {
         },
         {
           "id": "94:1:4",
-          "ar": "صَدْرَكَ",
+          "ar": "صَدۡرَكَۙ‏",
           "translit": "sadraka",
           "meaningUr": "آپ کا سینہ",
           "meaningEn": "your breast / chest",
@@ -139,7 +139,7 @@ window.MUTALAA.registerSurah(94, {
       "words": [
         {
           "id": "94:2:1",
-          "ar": "وَوَضَعْنَا",
+          "ar": "وَوَضَعۡنَا",
           "translit": "wa-wada'na",
           "meaningUr": "اور ہم نے اتار دیا",
           "meaningEn": "And We removed / laid down",
@@ -173,7 +173,7 @@ window.MUTALAA.registerSurah(94, {
         },
         {
           "id": "94:2:2",
-          "ar": "عَنكَ",
+          "ar": "عَنۡكَ",
           "translit": "'anka",
           "meaningUr": "آپ (کے کندھوں) سے",
           "meaningEn": "from you",
@@ -203,7 +203,7 @@ window.MUTALAA.registerSurah(94, {
         },
         {
           "id": "94:2:3",
-          "ar": "وِزْرَكَ",
+          "ar": "وِزۡرَكَۙ‏",
           "translit": "wizraka",
           "meaningUr": "آپ کا بوجھ",
           "meaningEn": "your burden",
@@ -240,7 +240,7 @@ window.MUTALAA.registerSurah(94, {
       "words": [
         {
           "id": "94:3:1",
-          "ar": "الَّذِي",
+          "ar": "الَّذِىۡۤ",
           "translit": "alladhi",
           "meaningUr": "وہ (بوجھ) جس نے",
           "meaningEn": "Which",
@@ -264,7 +264,7 @@ window.MUTALAA.registerSurah(94, {
         },
         {
           "id": "94:3:2",
-          "ar": "أَنقَضَ",
+          "ar": "اَنۡقَضَ",
           "translit": "anqada",
           "meaningUr": "بھاری کر دیا / دبا دیا تھا",
           "meaningEn": "weighed down",
@@ -286,7 +286,7 @@ window.MUTALAA.registerSurah(94, {
         },
         {
           "id": "94:3:3",
-          "ar": "ظَهْرَكَ",
+          "ar": "ظَهۡرَكَۙ‏",
           "translit": "zahraka",
           "meaningUr": "آپ کی پیٹھ (کمر) کو",
           "meaningEn": "your back",
@@ -323,7 +323,7 @@ window.MUTALAA.registerSurah(94, {
       "words": [
         {
           "id": "94:4:1",
-          "ar": "وَرَفَعْنَا",
+          "ar": "وَرَفَعۡنَا",
           "translit": "wa-rafa'na",
           "meaningUr": "اور ہم نے بلند کر دیا",
           "meaningEn": "And We raised high",
@@ -357,7 +357,7 @@ window.MUTALAA.registerSurah(94, {
         },
         {
           "id": "94:4:2",
-          "ar": "لَكَ",
+          "ar": "لَـكَ",
           "translit": "laka",
           "meaningUr": "آپ کے لیے",
           "meaningEn": "for you",
@@ -387,7 +387,7 @@ window.MUTALAA.registerSurah(94, {
         },
         {
           "id": "94:4:3",
-          "ar": "ذِكْرَكَ",
+          "ar": "ذِكۡرَكَؕ‏",
           "translit": "dhikraka",
           "meaningUr": "آپ کا ذکر (اور نام)",
           "meaningEn": "your repute / mention",
@@ -424,7 +424,7 @@ window.MUTALAA.registerSurah(94, {
       "words": [
         {
           "id": "94:5:1",
-          "ar": "فَإِنَّ",
+          "ar": "فَاِنَّ",
           "translit": "fa-inna",
           "meaningUr": "پس بے شک",
           "meaningEn": "For indeed",
@@ -479,7 +479,7 @@ window.MUTALAA.registerSurah(94, {
         },
         {
           "id": "94:5:3",
-          "ar": "الْعُسْرِ",
+          "ar": "الۡعُسۡرِ",
           "translit": "al-'usri",
           "meaningUr": "تنگی / مشکل کے",
           "meaningEn": "hardship",
@@ -510,7 +510,7 @@ window.MUTALAA.registerSurah(94, {
         },
         {
           "id": "94:5:4",
-          "ar": "يُسْرًا",
+          "ar": "يُسۡرًا ۙ‏",
           "translit": "yusran",
           "meaningUr": "(بڑی) آسانی ہے",
           "meaningEn": "ease",
@@ -542,7 +542,7 @@ window.MUTALAA.registerSurah(94, {
       "words": [
         {
           "id": "94:6:1",
-          "ar": "إِنَّ",
+          "ar": "اِنَّ",
           "translit": "inna",
           "meaningUr": "بے شک / یقیناً",
           "meaningEn": "Indeed",
@@ -591,7 +591,7 @@ window.MUTALAA.registerSurah(94, {
         },
         {
           "id": "94:6:3",
-          "ar": "الْعُسْرِ",
+          "ar": "الۡعُسۡرِ",
           "translit": "al-'usri",
           "meaningUr": "مشکل کے",
           "meaningEn": "hardship",
@@ -622,7 +622,7 @@ window.MUTALAA.registerSurah(94, {
         },
         {
           "id": "94:6:4",
-          "ar": "يُسْرًا",
+          "ar": "يُسۡرًا ؕ‏",
           "translit": "yusran",
           "meaningUr": "آسانی ہے",
           "meaningEn": "ease",
@@ -654,7 +654,7 @@ window.MUTALAA.registerSurah(94, {
       "words": [
         {
           "id": "94:7:1",
-          "ar": "فَإِذَا",
+          "ar": "فَاِذَا",
           "translit": "fa-idha",
           "meaningUr": "پس جب",
           "meaningEn": "So when",
@@ -684,7 +684,7 @@ window.MUTALAA.registerSurah(94, {
         },
         {
           "id": "94:7:2",
-          "ar": "فَرَغْتَ",
+          "ar": "فَرَغۡتَ",
           "translit": "faraghta",
           "meaningUr": "آپ فارغ ہوں",
           "meaningEn": "you have finished",
@@ -714,7 +714,7 @@ window.MUTALAA.registerSurah(94, {
         },
         {
           "id": "94:7:3",
-          "ar": "فَانصَبْ",
+          "ar": "فَانۡصَبۡۙ‏",
           "translit": "fansab",
           "meaningUr": "تو محنت کیجیے / عبادت میں لگ جائیے",
           "meaningEn": "then stand up / strive hard",
@@ -749,7 +749,7 @@ window.MUTALAA.registerSurah(94, {
       "words": [
         {
           "id": "94:8:1",
-          "ar": "وَإِلَىٰ",
+          "ar": "وَاِلٰى",
           "translit": "wa-ila",
           "meaningUr": "اور کی طرف",
           "meaningEn": "And to",
@@ -780,7 +780,7 @@ window.MUTALAA.registerSurah(94, {
         },
         {
           "id": "94:8:2",
-          "ar": "رَبِّكَ",
+          "ar": "رَبِّكَ",
           "translit": "rabbika",
           "meaningUr": "اپنے رب",
           "meaningEn": "your Lord",
@@ -811,7 +811,7 @@ window.MUTALAA.registerSurah(94, {
         },
         {
           "id": "94:8:3",
-          "ar": "فَارْغَب",
+          "ar": "فَارۡغَب‏",
           "translit": "farghab",
           "meaningUr": "پس رغبت / توجہ کیجیے",
           "meaningEn": "direct your longing",
@@ -841,5 +841,6 @@ window.MUTALAA.registerSurah(94, {
         }
       ]
     }
-  ]
+  ],
+  "script": "IndoPak"
 });

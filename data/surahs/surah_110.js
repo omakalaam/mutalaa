@@ -1,4 +1,3 @@
-// Mutala'a (Ver.Kalam) — Surah 110: An-Nasr Grammar Pack (Batch 2B)
 window.MUTALAA.registerSurah(110, {
   "surahNumber": 110,
   "nameAr": "النصر",
@@ -17,7 +16,7 @@ window.MUTALAA.registerSurah(110, {
       "words": [
         {
           "id": "110:1:1",
-          "ar": "إِذَا",
+          "ar": "اِذَا",
           "translit": "idhā",
           "meaningUr": "جب",
           "meaningEn": "When",
@@ -41,7 +40,7 @@ window.MUTALAA.registerSurah(110, {
         },
         {
           "id": "110:1:2",
-          "ar": "جَاءَ",
+          "ar": "جَآءَ",
           "translit": "jāʾa",
           "meaningUr": "آ جائے / آ پہنچی",
           "meaningEn": "has come / comes",
@@ -65,7 +64,7 @@ window.MUTALAA.registerSurah(110, {
         },
         {
           "id": "110:1:3",
-          "ar": "نَصْرُ",
+          "ar": "نَصۡرُ",
           "translit": "naṣru",
           "meaningUr": "مدد / نصرت",
           "meaningEn": "the help / victory of",
@@ -90,7 +89,7 @@ window.MUTALAA.registerSurah(110, {
         },
         {
           "id": "110:1:4",
-          "ar": "اللَّهِ",
+          "ar": "اللّٰهِ",
           "translit": "Allāhi",
           "meaningUr": "اللہ کی",
           "meaningEn": "of Allah",
@@ -114,7 +113,7 @@ window.MUTALAA.registerSurah(110, {
         },
         {
           "id": "110:1:5",
-          "ar": "وَالْفَتْحُ",
+          "ar": "وَالۡفَتۡحُۙ‏",
           "translit": "wa-l-fatḥu",
           "meaningUr": "اور فتح (فتحِ مکہ)",
           "meaningEn": "and the conquest",
@@ -158,7 +157,7 @@ window.MUTALAA.registerSurah(110, {
       "words": [
         {
           "id": "110:2:1",
-          "ar": "وَرَأَيْتَ",
+          "ar": "وَرَاَيۡتَ",
           "translit": "wa-raʾayta",
           "meaningUr": "اور آپ دیکھ لیں",
           "meaningEn": "And you see",
@@ -194,7 +193,7 @@ window.MUTALAA.registerSurah(110, {
         },
         {
           "id": "110:2:2",
-          "ar": "النَّاسَ",
+          "ar": "النَّاسَ",
           "translit": "an-nāsa",
           "meaningUr": "لوگوں کو",
           "meaningEn": "the people",
@@ -224,7 +223,7 @@ window.MUTALAA.registerSurah(110, {
         },
         {
           "id": "110:2:3",
-          "ar": "يَدْخُلُونَ",
+          "ar": "يَدۡخُلُوۡنَ",
           "translit": "yadkhulūna",
           "meaningUr": "وہ سب داخل ہو رہے ہیں",
           "meaningEn": "entering",
@@ -266,7 +265,7 @@ window.MUTALAA.registerSurah(110, {
         },
         {
           "id": "110:2:4",
-          "ar": "فِي",
+          "ar": "فِىۡ",
           "translit": "fī",
           "meaningUr": "میں",
           "meaningEn": "into",
@@ -290,7 +289,7 @@ window.MUTALAA.registerSurah(110, {
         },
         {
           "id": "110:2:5",
-          "ar": "دِينِ",
+          "ar": "دِيۡنِ",
           "translit": "dīni",
           "meaningUr": "دین (میں)",
           "meaningEn": "the religion of",
@@ -315,7 +314,7 @@ window.MUTALAA.registerSurah(110, {
         },
         {
           "id": "110:2:6",
-          "ar": "اللَّهِ",
+          "ar": "اللّٰهِ",
           "translit": "Allāhi",
           "meaningUr": "اللہ کے",
           "meaningEn": "of Allah",
@@ -339,7 +338,7 @@ window.MUTALAA.registerSurah(110, {
         },
         {
           "id": "110:2:7",
-          "ar": "أَفْوَاجًا",
+          "ar": "اَفۡوَاجًا ۙ‏",
           "translit": "afwājan",
           "meaningUr": "فوج در فوج / گروہ در گروہ",
           "meaningEn": "in multitudes / crowds",
@@ -371,7 +370,7 @@ window.MUTALAA.registerSurah(110, {
       "words": [
         {
           "id": "110:3:1",
-          "ar": "فَسَبِّحْ",
+          "ar": "فَسَبِّحۡ",
           "translit": "fa-sabbiḥ",
           "meaningUr": "تو پاکی بیان کیجیے (تسبیح کیجیے)",
           "meaningEn": "Then glorify / exalt",
@@ -401,7 +400,7 @@ window.MUTALAA.registerSurah(110, {
         },
         {
           "id": "110:3:2",
-          "ar": "بِحَمْدِ",
+          "ar": "بِحَمۡدِ",
           "translit": "bi-ḥamdi",
           "meaningUr": "تعریف کے ساتھ",
           "meaningEn": "with praise of",
@@ -432,7 +431,7 @@ window.MUTALAA.registerSurah(110, {
         },
         {
           "id": "110:3:3",
-          "ar": "رَبِّكَ",
+          "ar": "رَبِّكَ",
           "translit": "rabbika",
           "meaningUr": "اپنے پروردگار کی",
           "meaningEn": "of your Lord",
@@ -462,7 +461,7 @@ window.MUTALAA.registerSurah(110, {
         },
         {
           "id": "110:3:4",
-          "ar": "وَاسْتَغْفِرْهُ",
+          "ar": "وَاسۡتَغۡفِرۡهُ​ ؕ",
           "translit": "wa-staghfirhu",
           "meaningUr": "اور اس سے بخشش مانگیے",
           "meaningEn": "and ask forgiveness of Him",
@@ -502,7 +501,7 @@ window.MUTALAA.registerSurah(110, {
         },
         {
           "id": "110:3:5",
-          "ar": "إِنَّهُ",
+          "ar": "اِنَّهٗ",
           "translit": "innahu",
           "meaningUr": "بے شک وہ",
           "meaningEn": "Indeed, He",
@@ -556,7 +555,7 @@ window.MUTALAA.registerSurah(110, {
         },
         {
           "id": "110:3:7",
-          "ar": "تَوَّابًا",
+          "ar": "تَوَّابًا‏",
           "translit": "tawwāban",
           "meaningUr": "بہت توبہ قبول کرنے والا",
           "meaningEn": "ever Accepting of repentance",
@@ -581,5 +580,6 @@ window.MUTALAA.registerSurah(110, {
         }
       ]
     }
-  ]
+  ],
+  "script": "IndoPak"
 });

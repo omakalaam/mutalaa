@@ -16,7 +16,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:1:1",
-          "ar": "وَٱلصَّـٰٓفَّـٰتِ",
+          "ar": "وَالصّٰٓفّٰتِ",
           "translit": "wal-ṣāfāti",
           "meaningUr": "قسم ہے صفیں باندھنے والوں کی",
           "meaningEn": "By those lined",
@@ -53,7 +53,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:1:2",
-          "ar": "صَفًّۭا",
+          "ar": "صَفًّا ۙ‏",
           "translit": "ṣaffan",
           "meaningUr": "صف در صف/ قطار در قطار",
           "meaningEn": "(in) rows",
@@ -84,7 +84,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:2:1",
-          "ar": "فَٱلزَّٰجِرَٰتِ",
+          "ar": "فَالزّٰجِرٰتِ",
           "translit": "fal-zājirāti",
           "meaningUr": "پھر ڈانٹ دینے والوں کی",
           "meaningEn": "And those who drive",
@@ -121,7 +121,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:2:2",
-          "ar": "زَجْرًۭا",
+          "ar": "زَجۡرًا ۙ‏",
           "translit": "zajran",
           "meaningUr": "سخت ڈانٹنا",
           "meaningEn": "strongly",
@@ -152,7 +152,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:3:1",
-          "ar": "فَٱلتَّـٰلِيَـٰتِ",
+          "ar": "فَالتّٰلِيٰتِ",
           "translit": "fal-tāliyāti",
           "meaningUr": "پھر تلاوت کرنے والوں کی",
           "meaningEn": "And those who recite",
@@ -189,7 +189,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:3:2",
-          "ar": "ذِكْرًا",
+          "ar": "ذِكۡرًا ۙ‏",
           "translit": "dhik'ran",
           "meaningUr": "ذکر کو/ قرآن کو",
           "meaningEn": "(the) Message",
@@ -220,7 +220,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:4:1",
-          "ar": "إِنَّ",
+          "ar": "اِنَّ",
           "translit": "inna",
           "meaningUr": "بیشک",
           "meaningEn": "Indeed",
@@ -244,7 +244,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:4:2",
-          "ar": "إِلَـٰهَكُمْ",
+          "ar": "اِلٰهَكُمۡ",
           "translit": "ilāhakum",
           "meaningUr": "الٰہ تمہارا",
           "meaningEn": "your Lord",
@@ -274,7 +274,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:4:3",
-          "ar": "لَوَٰحِدٌۭ",
+          "ar": "لَوَاحِدٌ ؕ‏",
           "translit": "lawāḥidun",
           "meaningUr": "یقینا ایک ہی ہے",
           "meaningEn": "(is) surely One",
@@ -313,7 +313,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:5:1",
-          "ar": "رَّبُّ",
+          "ar": "رَبُّ",
           "translit": "rabbu",
           "meaningUr": "جو رب ہے",
           "meaningEn": "Lord",
@@ -337,7 +337,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:5:2",
-          "ar": "ٱلسَّمَـٰوَٰتِ",
+          "ar": "السَّمٰوٰتِ",
           "translit": "l-samāwāti",
           "meaningUr": "آسمانوں کا",
           "meaningEn": "(of) the heavens",
@@ -368,7 +368,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:5:3",
-          "ar": "وَٱلْأَرْضِ",
+          "ar": "وَالۡاَرۡضِ",
           "translit": "wal-arḍi",
           "meaningUr": "اور زمین کا",
           "meaningEn": "and the earth",
@@ -435,7 +435,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:5:5",
-          "ar": "بَيْنَهُمَا",
+          "ar": "بَيۡنَهُمَا",
           "translit": "baynahumā",
           "meaningUr": "ان دونوں کے درمیان ہے",
           "meaningEn": "(is) between both of them",
@@ -496,7 +496,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:5:7",
-          "ar": "ٱلْمَشَـٰرِقِ",
+          "ar": "الۡمَشَارِقِ ؕ‏",
           "translit": "l-mashāriqi",
           "meaningUr": "مشرقوں کا",
           "meaningEn": "(of) each point of sunrise",
@@ -534,7 +534,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:6:1",
-          "ar": "إِنَّا",
+          "ar": "اِنَّا",
           "translit": "innā",
           "meaningUr": "بیشک ہم نے",
           "meaningEn": "Indeed, We",
@@ -592,7 +592,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:6:3",
-          "ar": "ٱلسَّمَآءَ",
+          "ar": "السَّمَآءَ",
           "translit": "l-samāa",
           "meaningUr": "آسمان",
           "meaningEn": "the sky",
@@ -622,7 +622,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:6:4",
-          "ar": "ٱلدُّنْيَا",
+          "ar": "الدُّنۡيَا",
           "translit": "l-dun'yā",
           "meaningUr": "دنیا کو",
           "meaningEn": "[the world]",
@@ -652,7 +652,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:6:5",
-          "ar": "بِزِينَةٍ",
+          "ar": "بِزِيۡنَةِ",
           "translit": "bizīnatin",
           "meaningUr": "زینت دے کر/ زینت سے",
           "meaningEn": "with an adornment",
@@ -683,7 +683,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:6:6",
-          "ar": "ٱلْكَوَاكِبِ",
+          "ar": "اۨلۡكَوَاكِبِۙ‏",
           "translit": "l-kawākibi",
           "meaningUr": "ستاروں سے/ کی",
           "meaningEn": "(of) the stars",
@@ -721,7 +721,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:7:1",
-          "ar": "وَحِفْظًۭا",
+          "ar": "وَحِفۡظًا",
           "translit": "waḥif'ẓan",
           "meaningUr": "اور حفاظت کا ذریعہ",
           "meaningEn": "And (to) guard",
@@ -751,7 +751,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:7:2",
-          "ar": "مِّن",
+          "ar": "مِّنۡ",
           "translit": "min",
           "meaningUr": "سے",
           "meaningEn": "against",
@@ -799,7 +799,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:7:4",
-          "ar": "شَيْطَـٰنٍۢ",
+          "ar": "شَيۡطٰنٍ",
           "translit": "shayṭānin",
           "meaningUr": "شیطان",
           "meaningEn": "devil",
@@ -824,7 +824,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:7:5",
-          "ar": "مَّارِدٍۢ",
+          "ar": "مَّارِدٍ​ۚ‏",
           "translit": "māridin",
           "meaningUr": "جو سرکش ہے",
           "meaningEn": "rebellious",
@@ -878,7 +878,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:8:2",
-          "ar": "يَسَّمَّعُونَ",
+          "ar": "يَسَّمَّعُوۡنَ",
           "translit": "yassammaʿūna",
           "meaningUr": "وہ کان لگا کر سن سکتے",
           "meaningEn": "they may listen",
@@ -906,7 +906,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:8:3",
-          "ar": "إِلَى",
+          "ar": "اِلَى",
           "translit": "ilā",
           "meaningUr": "طرف",
           "meaningEn": "to",
@@ -930,7 +930,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:8:4",
-          "ar": "ٱلْمَلَإِ",
+          "ar": "الۡمَلَاِ",
           "translit": "l-mala-i",
           "meaningUr": "جماعت کے",
           "meaningEn": "the assembly",
@@ -961,7 +961,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:8:5",
-          "ar": "ٱلْأَعْلَىٰ",
+          "ar": "الۡاَعۡلٰى",
           "translit": "l-aʿlā",
           "meaningUr": "بلندیوں والی",
           "meaningEn": "[the] exalted",
@@ -992,7 +992,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:8:6",
-          "ar": "وَيُقْذَفُونَ",
+          "ar": "وَيُقۡذَفُوۡنَ",
           "translit": "wayuq'dhafūna",
           "meaningUr": "اور وہ ہانکے جاتے ہیں/ پھینکے جاتے ہیں",
           "meaningEn": "are pelted",
@@ -1028,7 +1028,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:8:7",
-          "ar": "مِن",
+          "ar": "مِنۡ",
           "translit": "min",
           "meaningUr": "سے",
           "meaningEn": "from",
@@ -1076,7 +1076,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:8:9",
-          "ar": "جَانِبٍۢ",
+          "ar": "جَانِبٍۖ ‏",
           "translit": "jānibin",
           "meaningUr": "طرف (سے)",
           "meaningEn": "side",
@@ -1108,7 +1108,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:9:1",
-          "ar": "دُحُورًۭا ۖ",
+          "ar": "دُحُوۡرًا",
           "translit": "duḥūran",
           "meaningUr": "سخت ذلت کے ساتھ",
           "meaningEn": "Repelled",
@@ -1132,7 +1132,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:9:2",
-          "ar": "وَلَهُمْ",
+          "ar": "وَّلَهُمۡ",
           "translit": "walahum",
           "meaningUr": "اور ان کے لئے",
           "meaningEn": "and for them",
@@ -1168,7 +1168,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:9:3",
-          "ar": "عَذَابٌۭ",
+          "ar": "عَذَابٌ",
           "translit": "ʿadhābun",
           "meaningUr": "عذاب ہے",
           "meaningEn": "(is) a punishment",
@@ -1193,7 +1193,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:9:4",
-          "ar": "وَاصِبٌ",
+          "ar": "وَّاصِبٌ  ۙ‏",
           "translit": "wāṣibun",
           "meaningUr": "مسلسل/ پیہم",
           "meaningEn": "perpetual",
@@ -1225,7 +1225,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:10:1",
-          "ar": "إِلَّا",
+          "ar": "اِلَّا",
           "translit": "illā",
           "meaningUr": "مگر",
           "meaningEn": "Except",
@@ -1247,7 +1247,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:10:2",
-          "ar": "مَنْ",
+          "ar": "مَنۡ",
           "translit": "man",
           "meaningUr": "جو کوئی",
           "meaningEn": "(him) who",
@@ -1293,7 +1293,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:10:4",
-          "ar": "ٱلْخَطْفَةَ",
+          "ar": "الۡخَطۡفَةَ",
           "translit": "l-khaṭfata",
           "meaningUr": "اچک لے جانا",
           "meaningEn": "(by) theft",
@@ -1323,7 +1323,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:10:5",
-          "ar": "فَأَتْبَعَهُۥ",
+          "ar": "فَاَتۡبَعَهٗ",
           "translit": "fa-atbaʿahu",
           "meaningUr": "تو پیچھا کرتا ہے اس کا",
           "meaningEn": "but follows him",
@@ -1357,7 +1357,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:10:6",
-          "ar": "شِهَابٌۭ",
+          "ar": "شِهَابٌ",
           "translit": "shihābun",
           "meaningUr": "انگارہ/ شعلہ",
           "meaningEn": "a burning flame",
@@ -1382,7 +1382,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:10:7",
-          "ar": "ثَاقِبٌۭ",
+          "ar": "ثَاقِبٌ‏",
           "translit": "thāqibun",
           "meaningUr": "چمکتا",
           "meaningEn": "piercing",
@@ -1414,7 +1414,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:11:1",
-          "ar": "فَٱسْتَفْتِهِمْ",
+          "ar": "فَاسۡتَفۡتِهِمۡ",
           "translit": "fa-is'taftihim",
           "meaningUr": "پس پوچھ لیجئے ان سے",
           "meaningEn": "Then ask them",
@@ -1448,7 +1448,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:11:2",
-          "ar": "أَهُمْ",
+          "ar": "اَهُمۡ",
           "translit": "ahum",
           "meaningUr": "کیا وہ",
           "meaningEn": "Are they",
@@ -1478,7 +1478,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:11:3",
-          "ar": "أَشَدُّ",
+          "ar": "اَشَدُّ",
           "translit": "ashaddu",
           "meaningUr": "زیادہ سخت ہیں",
           "meaningEn": "a stronger",
@@ -1502,7 +1502,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:11:4",
-          "ar": "خَلْقًا",
+          "ar": "خَلۡقًا",
           "translit": "khalqan",
           "meaningUr": "پیدائش کے اعتبار سے",
           "meaningEn": "creation",
@@ -1526,7 +1526,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:11:5",
-          "ar": "أَم",
+          "ar": "اَمۡ",
           "translit": "am",
           "meaningUr": "یا",
           "meaningEn": "or",
@@ -1548,7 +1548,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:11:6",
-          "ar": "مَّنْ",
+          "ar": "مَّنۡ",
           "translit": "man",
           "meaningUr": "جس",
           "meaningEn": "(those) whom",
@@ -1572,7 +1572,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:11:7",
-          "ar": "خَلَقْنَآ ۚ",
+          "ar": "خَلَقۡنَاؕ",
           "translit": "khalaqnā",
           "meaningUr": "چیز کو پیدا کیا ہم نے",
           "meaningEn": "We have created",
@@ -1600,7 +1600,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:11:8",
-          "ar": "إِنَّا",
+          "ar": "اِنَّا",
           "translit": "innā",
           "meaningUr": "بیشک ہم نے",
           "meaningEn": "Indeed, We",
@@ -1630,7 +1630,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:11:9",
-          "ar": "خَلَقْنَـٰهُم",
+          "ar": "خَلَقۡنٰهُمۡ",
           "translit": "khalaqnāhum",
           "meaningUr": "پیدا کیا  ان کو",
           "meaningEn": "created them",
@@ -1664,7 +1664,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:11:10",
-          "ar": "مِّن",
+          "ar": "مِّنۡ",
           "translit": "min",
           "meaningUr": "سے",
           "meaningEn": "from",
@@ -1688,7 +1688,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:11:11",
-          "ar": "طِينٍۢ",
+          "ar": "طِيۡنٍ",
           "translit": "ṭīnin",
           "meaningUr": "مٹی",
           "meaningEn": "a clay",
@@ -1713,7 +1713,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:11:12",
-          "ar": "لَّازِبٍۭ",
+          "ar": "لَّازِبٍ‏",
           "translit": "lāzibin",
           "meaningUr": "چپکتی/ لیس دار",
           "meaningEn": "sticky",
@@ -1745,7 +1745,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:12:1",
-          "ar": "بَلْ",
+          "ar": "بَلۡ",
           "translit": "bal",
           "meaningUr": "بلکہ",
           "meaningEn": "Nay",
@@ -1767,7 +1767,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:12:2",
-          "ar": "عَجِبْتَ",
+          "ar": "عَجِبۡتَ",
           "translit": "ʿajib'ta",
           "meaningUr": "تم حیران ہو/ تم تعجب کرتے ہو",
           "meaningEn": "you wonder",
@@ -1795,7 +1795,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:12:3",
-          "ar": "وَيَسْخَرُونَ",
+          "ar": "وَيَسۡخَرُوۡنَ‏",
           "translit": "wayaskharūna",
           "meaningUr": "تو وہ مذاق اڑاتے ہیں",
           "meaningEn": "while they mock",
@@ -1836,7 +1836,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:13:1",
-          "ar": "وَإِذَا",
+          "ar": "وَاِذَا",
           "translit": "wa-idhā",
           "meaningUr": "اور جب",
           "meaningEn": "And when",
@@ -1866,7 +1866,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:13:2",
-          "ar": "ذُكِّرُوا۟",
+          "ar": "ذُكِّرُوۡا",
           "translit": "dhukkirū",
           "meaningUr": "وہ نصیحت کئے جاتے ہیں",
           "meaningEn": "they are reminded",
@@ -1918,7 +1918,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:13:4",
-          "ar": "يَذْكُرُونَ",
+          "ar": "يَذۡكُرُوۡنَ‏",
           "translit": "yadhkurūna",
           "meaningUr": "نصیحت پکڑتے",
           "meaningEn": "they receive admonition",
@@ -1953,7 +1953,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:14:1",
-          "ar": "وَإِذَا",
+          "ar": "وَاِذَا",
           "translit": "wa-idhā",
           "meaningUr": "اور جب",
           "meaningEn": "And when",
@@ -1983,7 +1983,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:14:2",
-          "ar": "رَأَوْا۟",
+          "ar": "رَاَوۡا",
           "translit": "ra-aw",
           "meaningUr": "وہ دیکھتے ہیں",
           "meaningEn": "they see",
@@ -2011,7 +2011,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:14:3",
-          "ar": "ءَايَةًۭ",
+          "ar": "اٰيَةً",
           "translit": "āyatan",
           "meaningUr": "کوئی نشانی",
           "meaningEn": "a Sign",
@@ -2035,7 +2035,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:14:4",
-          "ar": "يَسْتَسْخِرُونَ",
+          "ar": "يَّسۡتَسۡخِرُوۡنَ‏",
           "translit": "yastaskhirūna",
           "meaningUr": "تو وہ مذاق اڑاتے ہیں",
           "meaningEn": "they mock",
@@ -2070,7 +2070,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:15:1",
-          "ar": "وَقَالُوٓا۟",
+          "ar": "وَقَالُوۡۤا",
           "translit": "waqālū",
           "meaningUr": "اور کہتے ہیں",
           "meaningEn": "And they say",
@@ -2104,7 +2104,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:15:2",
-          "ar": "إِنْ",
+          "ar": "اِنۡ",
           "translit": "in",
           "meaningUr": "نہیں",
           "meaningEn": "Not",
@@ -2126,7 +2126,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:15:3",
-          "ar": "هَـٰذَآ",
+          "ar": "هٰذَاۤ",
           "translit": "hādhā",
           "meaningUr": "یہ",
           "meaningEn": "(is) this",
@@ -2150,7 +2150,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:15:4",
-          "ar": "إِلَّا",
+          "ar": "اِلَّا",
           "translit": "illā",
           "meaningUr": "مگر",
           "meaningEn": "except",
@@ -2172,7 +2172,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:15:5",
-          "ar": "سِحْرٌۭ",
+          "ar": "سِحۡرٌ",
           "translit": "siḥ'run",
           "meaningUr": "ایک جادو",
           "meaningEn": "a magic",
@@ -2197,7 +2197,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:15:6",
-          "ar": "مُّبِينٌ",
+          "ar": "مُّبِيۡنٌ​ ۖ​ۚ‏",
           "translit": "mubīnun",
           "meaningUr": "کھلم کھلا",
           "meaningEn": "clear",
@@ -2229,7 +2229,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:16:1",
-          "ar": "أَءِذَا",
+          "ar": "ءَاِذَا",
           "translit": "a-idhā",
           "meaningUr": "کیا جب",
           "meaningEn": "Is it when",
@@ -2260,7 +2260,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:16:2",
-          "ar": "مِتْنَا",
+          "ar": "مِتۡنَا",
           "translit": "mit'nā",
           "meaningUr": "ہم مرجائیں گے",
           "meaningEn": "we are dead",
@@ -2290,7 +2290,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:16:3",
-          "ar": "وَكُنَّا",
+          "ar": "وَكُـنَّا",
           "translit": "wakunnā",
           "meaningUr": "اور ہم ہوجائیں گے",
           "meaningEn": "and have become",
@@ -2324,7 +2324,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:16:4",
-          "ar": "تُرَابًۭا",
+          "ar": "تُرَابًا",
           "translit": "turāban",
           "meaningUr": "مٹی",
           "meaningEn": "dust",
@@ -2348,7 +2348,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:16:5",
-          "ar": "وَعِظَـٰمًا",
+          "ar": "وَّعِظَامًا",
           "translit": "waʿiẓāman",
           "meaningUr": "اور ہڈیاں",
           "meaningEn": "and bones",
@@ -2378,7 +2378,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:16:6",
-          "ar": "أَءِنَّا",
+          "ar": "ءَاِنَّا",
           "translit": "a-innā",
           "meaningUr": "کیا بیشک ہم",
           "meaningEn": "shall we then",
@@ -2415,7 +2415,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:16:7",
-          "ar": "لَمَبْعُوثُونَ",
+          "ar": "لَمَبۡعُوۡثُوۡنَۙ‏ ﻿﻿",
           "translit": "lamabʿūthūna",
           "meaningUr": "البتہ اٹھائے جائیں گے",
           "meaningEn": "be certainly resurrected",
@@ -2454,7 +2454,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:17:1",
-          "ar": "أَوَءَابَآؤُنَا",
+          "ar": "اَوَاٰبَآؤُنَا",
           "translit": "awaābāunā",
           "meaningUr": "کیا بھلا ہمارے آباؤ اجداد",
           "meaningEn": "Or our fathers",
@@ -2498,7 +2498,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:17:2",
-          "ar": "ٱلْأَوَّلُونَ",
+          "ar": "الۡاَوَّلُوۡنَؕ‏",
           "translit": "l-awalūna",
           "meaningUr": "پہلے (بھی)",
           "meaningEn": "former",
@@ -2536,7 +2536,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:18:1",
-          "ar": "قُلْ",
+          "ar": "قُلۡ",
           "translit": "qul",
           "meaningUr": "کہہ دیجئے",
           "meaningEn": "Say",
@@ -2558,7 +2558,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:18:2",
-          "ar": "نَعَمْ",
+          "ar": "نَعَمۡ",
           "translit": "naʿam",
           "meaningUr": "ہاں",
           "meaningEn": "Yes",
@@ -2580,7 +2580,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:18:3",
-          "ar": "وَأَنتُمْ",
+          "ar": "وَاَنۡـتُمۡ",
           "translit": "wa-antum",
           "meaningUr": "اور تم",
           "meaningEn": "and you",
@@ -2608,7 +2608,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:18:4",
-          "ar": "دَٰخِرُونَ",
+          "ar": "دٰخِرُوۡنَ​ۚ‏",
           "translit": "dākhirūna",
           "meaningUr": "ذلیل و خوار ہونے والے ہو",
           "meaningEn": "(will be) humiliated",
@@ -2639,7 +2639,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:19:1",
-          "ar": "فَإِنَّمَا",
+          "ar": "فَاِنَّمَا",
           "translit": "fa-innamā",
           "meaningUr": "تو بیشک",
           "meaningEn": "Then only",
@@ -2689,7 +2689,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:19:3",
-          "ar": "زَجْرَةٌۭ",
+          "ar": "زَجۡرَةٌ",
           "translit": "zajratun",
           "meaningUr": "ڈانٹ ہوگی",
           "meaningEn": "(will be) a cry",
@@ -2714,7 +2714,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:19:4",
-          "ar": "وَٰحِدَةٌۭ",
+          "ar": "وَّاحِدَةٌ",
           "translit": "wāḥidatun",
           "meaningUr": "ایک ہی",
           "meaningEn": "single",
@@ -2739,7 +2739,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:19:5",
-          "ar": "فَإِذَا",
+          "ar": "فَاِذَا",
           "translit": "fa-idhā",
           "meaningUr": "تو دفعتًہ",
           "meaningEn": "then, behold",
@@ -2769,7 +2769,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:19:6",
-          "ar": "هُمْ",
+          "ar": "هُمۡ",
           "translit": "hum",
           "meaningUr": "وہ",
           "meaningEn": "They",
@@ -2791,7 +2791,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:19:7",
-          "ar": "يَنظُرُونَ",
+          "ar": "يَنۡظُرُوۡنَ‏",
           "translit": "yanẓurūna",
           "meaningUr": "دیکھ رہے ہوں گے",
           "meaningEn": "will see",
@@ -2826,7 +2826,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:20:1",
-          "ar": "وَقَالُوا۟",
+          "ar": "وَقَالُوۡا",
           "translit": "waqālū",
           "meaningUr": "اور وہ کہیں گے",
           "meaningEn": "And they will say",
@@ -2860,7 +2860,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:20:2",
-          "ar": "يَـٰوَيْلَنَا",
+          "ar": "يٰوَيۡلَنَا",
           "translit": "yāwaylanā",
           "meaningUr": "ہائے افسوس ہم پر",
           "meaningEn": "O woe to us",
@@ -2897,7 +2897,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:20:3",
-          "ar": "هَـٰذَا",
+          "ar": "هٰذَا",
           "translit": "hādhā",
           "meaningUr": "یہ ہے",
           "meaningEn": "This",
@@ -2921,7 +2921,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:20:4",
-          "ar": "يَوْمُ",
+          "ar": "يَوۡمُ",
           "translit": "yawmu",
           "meaningUr": "دن",
           "meaningEn": "(is the) Day",
@@ -2945,7 +2945,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:20:5",
-          "ar": "ٱلدِّينِ",
+          "ar": "الدِّيۡنِ‏",
           "translit": "l-dīni",
           "meaningUr": "جزا کا",
           "meaningEn": "(of) the Recompense",
@@ -2983,7 +2983,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:21:1",
-          "ar": "هَـٰذَا",
+          "ar": "هٰذَا",
           "translit": "hādhā",
           "meaningUr": "یہ ہے",
           "meaningEn": "This",
@@ -3007,7 +3007,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:21:2",
-          "ar": "يَوْمُ",
+          "ar": "يَوۡمُ",
           "translit": "yawmu",
           "meaningUr": "دن",
           "meaningEn": "(is the) Day",
@@ -3031,7 +3031,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:21:3",
-          "ar": "ٱلْفَصْلِ",
+          "ar": "الۡفَصۡلِ",
           "translit": "l-faṣli",
           "meaningUr": "فیصلے کا",
           "meaningEn": "(of) Judgment",
@@ -3062,7 +3062,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:21:4",
-          "ar": "ٱلَّذِى",
+          "ar": "الَّذِىۡ",
           "translit": "alladhī",
           "meaningUr": "وہ جو",
           "meaningEn": "which",
@@ -3086,7 +3086,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:21:5",
-          "ar": "كُنتُم",
+          "ar": "كُنۡتُمۡ",
           "translit": "kuntum",
           "meaningUr": "تھے تم",
           "meaningEn": "you used to",
@@ -3114,7 +3114,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:21:6",
-          "ar": "بِهِۦ",
+          "ar": "بِهٖ",
           "translit": "bihi",
           "meaningUr": "اس کو",
           "meaningEn": "[of it]",
@@ -3144,7 +3144,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:21:7",
-          "ar": "تُكَذِّبُونَ",
+          "ar": "تُكَذِّبُوۡنَ‏",
           "translit": "tukadhibūna",
           "meaningUr": "تم جھٹلایا کرتے",
           "meaningEn": "deny",
@@ -3179,7 +3179,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:22:1",
-          "ar": "۞ ٱحْشُرُوا۟",
+          "ar": "۞ اُحۡشُرُوا",
           "translit": "uḥ'shurū",
           "meaningUr": "گھیر لاؤ",
           "meaningEn": "Gather",
@@ -3207,7 +3207,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:22:2",
-          "ar": "ٱلَّذِينَ",
+          "ar": "الَّذِيۡنَ",
           "translit": "alladhīna",
           "meaningUr": "ان لوگوں کو",
           "meaningEn": "those who",
@@ -3231,7 +3231,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:22:3",
-          "ar": "ظَلَمُوا۟",
+          "ar": "ظَلَمُوۡا",
           "translit": "ẓalamū",
           "meaningUr": "جنہوں نے ظلم کیا",
           "meaningEn": "wronged",
@@ -3259,7 +3259,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:22:4",
-          "ar": "وَأَزْوَٰجَهُمْ",
+          "ar": "وَاَزۡوَاجَهُمۡ",
           "translit": "wa-azwājahum",
           "meaningUr": "اور ان کی بیویوں کو/ ان کے ساتھیوں کو",
           "meaningEn": "and their kinds",
@@ -3325,7 +3325,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:22:6",
-          "ar": "كَانُوا۟",
+          "ar": "كَانُوۡا",
           "translit": "kānū",
           "meaningUr": "جن کی تھے وہ",
           "meaningEn": "they used (to)",
@@ -3353,7 +3353,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:22:7",
-          "ar": "يَعْبُدُونَ",
+          "ar": "يَعۡبُدُوۡنَۙ‏ ﻿﻿",
           "translit": "yaʿbudūna",
           "meaningUr": "عبادت کرتے",
           "meaningEn": "worship",
@@ -3388,7 +3388,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:23:1",
-          "ar": "مِن",
+          "ar": "مِنۡ",
           "translit": "min",
           "meaningUr": "—",
           "meaningEn": "Besides",
@@ -3412,7 +3412,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:23:2",
-          "ar": "دُونِ",
+          "ar": "دُوۡنِ",
           "translit": "dūni",
           "meaningUr": "سوا",
           "meaningEn": "Besides",
@@ -3436,7 +3436,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:23:3",
-          "ar": "ٱللَّهِ",
+          "ar": "اللّٰهِ",
           "translit": "l-lahi",
           "meaningUr": "اللہ کے",
           "meaningEn": "Allah",
@@ -3460,7 +3460,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:23:4",
-          "ar": "فَٱهْدُوهُمْ",
+          "ar": "فَاهۡدُوۡهُمۡ",
           "translit": "fa-ih'dūhum",
           "meaningUr": "پس راہ دکھاؤ ان کو",
           "meaningEn": "then lead them",
@@ -3500,7 +3500,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:23:5",
-          "ar": "إِلَىٰ",
+          "ar": "اِلٰى",
           "translit": "ilā",
           "meaningUr": "طرف",
           "meaningEn": "to",
@@ -3524,7 +3524,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:23:6",
-          "ar": "صِرَٰطِ",
+          "ar": "صِرَاطِ",
           "translit": "ṣirāṭi",
           "meaningUr": "جانے والے راستے کی",
           "meaningEn": "(the) Path",
@@ -3548,7 +3548,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:23:7",
-          "ar": "ٱلْجَحِيمِ",
+          "ar": "الۡجَحِيۡمِ‏",
           "translit": "l-jaḥīmi",
           "meaningUr": "جہنم کی",
           "meaningEn": "(of) the Hellfire",
@@ -3586,7 +3586,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:24:1",
-          "ar": "وَقِفُوهُمْ ۖ",
+          "ar": "وَقِفُوۡهُمۡ​",
           "translit": "waqifūhum",
           "meaningUr": "اور روکو ان کو",
           "meaningEn": "And stop them",
@@ -3626,7 +3626,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:24:2",
-          "ar": "إِنَّهُم",
+          "ar": "اِنَّهُمۡ",
           "translit": "innahum",
           "meaningUr": "بیشک وہ",
           "meaningEn": "indeed, they",
@@ -3656,7 +3656,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:24:3",
-          "ar": "مَّسْـُٔولُونَ",
+          "ar": "مَّسْـُٔـوۡلُوۡنَۙ‏",
           "translit": "masūlūna",
           "meaningUr": "سوال کئے جانے والے ہیں",
           "meaningEn": "(are) to be questioned",
@@ -3710,7 +3710,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:25:2",
-          "ar": "لَكُمْ",
+          "ar": "لَـكُمۡ",
           "translit": "lakum",
           "meaningUr": "تم کو",
           "meaningEn": "(is) for you",
@@ -3762,7 +3762,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:25:4",
-          "ar": "تَنَاصَرُونَ",
+          "ar": "تَنَاصَرُوۡنَ‏",
           "translit": "tanāṣarūna",
           "meaningUr": "تم ایک دوسرے کی مدد کرتے ہو",
           "meaningEn": "you help one another",
@@ -3797,7 +3797,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:26:1",
-          "ar": "بَلْ",
+          "ar": "بَلۡ",
           "translit": "bal",
           "meaningUr": "بلکہ",
           "meaningEn": "Nay",
@@ -3841,7 +3841,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:26:3",
-          "ar": "ٱلْيَوْمَ",
+          "ar": "الۡيَوۡمَ",
           "translit": "l-yawma",
           "meaningUr": "آج کے دن",
           "meaningEn": "(on) that Day",
@@ -3871,7 +3871,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:26:4",
-          "ar": "مُسْتَسْلِمُونَ",
+          "ar": "مُسۡتَسۡلِمُوۡنَ‏",
           "translit": "mus'taslimūna",
           "meaningUr": "فرمان بردار ہیں/ہتھیار پھینک چکے ہیں/ ذلیل ہوچکے ہیں",
           "meaningEn": "(will) surrender",
@@ -3902,7 +3902,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:27:1",
-          "ar": "وَأَقْبَلَ",
+          "ar": "وَاَقۡبَلَ",
           "translit": "wa-aqbala",
           "meaningUr": "اور متوجہ ہوں گے",
           "meaningEn": "And will approach",
@@ -3930,7 +3930,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:27:2",
-          "ar": "بَعْضُهُمْ",
+          "ar": "بَعۡضُهُمۡ",
           "translit": "baʿḍuhum",
           "meaningUr": "ان میں سے بعض",
           "meaningEn": "some of them",
@@ -3961,7 +3961,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:27:3",
-          "ar": "عَلَىٰ",
+          "ar": "عَلٰى",
           "translit": "ʿalā",
           "meaningUr": "پر",
           "meaningEn": "to",
@@ -3985,7 +3985,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:27:4",
-          "ar": "بَعْضٍۢ",
+          "ar": "بَعۡضٍ",
           "translit": "baʿḍin",
           "meaningUr": "بعض",
           "meaningEn": "others",
@@ -4010,7 +4010,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:27:5",
-          "ar": "يَتَسَآءَلُونَ",
+          "ar": "يَّتَسَآءَلُوۡنَ‏",
           "translit": "yatasāalūna",
           "meaningUr": "ایک دوسرے سے سوال کرتے ہوں گے",
           "meaningEn": "questioning one another",
@@ -4045,7 +4045,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:28:1",
-          "ar": "قَالُوٓا۟",
+          "ar": "قَالُوۡۤا",
           "translit": "qālū",
           "meaningUr": "کہیں گے",
           "meaningEn": "They will say",
@@ -4073,7 +4073,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:28:2",
-          "ar": "إِنَّكُمْ",
+          "ar": "اِنَّكُمۡ",
           "translit": "innakum",
           "meaningUr": "بیشک تم",
           "meaningEn": "Indeed, you",
@@ -4103,7 +4103,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:28:3",
-          "ar": "كُنتُمْ",
+          "ar": "كُنۡتُمۡ",
           "translit": "kuntum",
           "meaningUr": "تھے تم",
           "meaningEn": "[you] used (to)",
@@ -4131,7 +4131,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:28:4",
-          "ar": "تَأْتُونَنَا",
+          "ar": "تَاۡتُوۡنَنَا",
           "translit": "tatūnanā",
           "meaningUr": "آتے تم ہمارے پاس",
           "meaningEn": "come (to) us",
@@ -4189,7 +4189,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:28:6",
-          "ar": "ٱلْيَمِينِ",
+          "ar": "الۡيَمِيۡنِ‏",
           "translit": "l-yamīni",
           "meaningUr": "دائیں جانب",
           "meaningEn": "the right",
@@ -4227,7 +4227,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:29:1",
-          "ar": "قَالُوا۟",
+          "ar": "قَالُوۡا",
           "translit": "qālū",
           "meaningUr": "کہیں گے",
           "meaningEn": "They will say",
@@ -4255,7 +4255,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:29:2",
-          "ar": "بَل",
+          "ar": "بَلْ",
           "translit": "bal",
           "meaningUr": "بلکہ",
           "meaningEn": "Nay",
@@ -4277,7 +4277,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:29:3",
-          "ar": "لَّمْ",
+          "ar": "لَّمۡ",
           "translit": "lam",
           "meaningUr": "نہ",
           "meaningEn": "not",
@@ -4299,7 +4299,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:29:4",
-          "ar": "تَكُونُوا۟",
+          "ar": "تَكُوۡنُوۡا",
           "translit": "takūnū",
           "meaningUr": "تھے تم",
           "meaningEn": "you were",
@@ -4327,7 +4327,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:29:5",
-          "ar": "مُؤْمِنِينَ",
+          "ar": "مُؤۡمِنِيۡنَ​ۚ‏",
           "translit": "mu'minīna",
           "meaningUr": "ایمان لانے والے",
           "meaningEn": "believers",
@@ -4436,7 +4436,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:30:4",
-          "ar": "عَلَيْكُم",
+          "ar": "عَلَيۡكُمۡ",
           "translit": "ʿalaykum",
           "meaningUr": "تم پر",
           "meaningEn": "over you",
@@ -4466,7 +4466,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:30:5",
-          "ar": "مِّن",
+          "ar": "مِّنۡ",
           "translit": "min",
           "meaningUr": "کوئی",
           "meaningEn": "any",
@@ -4490,7 +4490,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:30:6",
-          "ar": "سُلْطَـٰنٍۭ ۖ",
+          "ar": "سُلۡطٰنِ​ۚ",
           "translit": "sul'ṭānin",
           "meaningUr": "زور",
           "meaningEn": "authority",
@@ -4515,7 +4515,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:30:7",
-          "ar": "بَلْ",
+          "ar": "بَلۡ",
           "translit": "bal",
           "meaningUr": "بلکہ",
           "meaningEn": "Nay",
@@ -4537,7 +4537,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:30:8",
-          "ar": "كُنتُمْ",
+          "ar": "كُنۡتُمۡ",
           "translit": "kuntum",
           "meaningUr": "تھے تم",
           "meaningEn": "you were",
@@ -4565,7 +4565,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:30:9",
-          "ar": "قَوْمًۭا",
+          "ar": "قَوۡمًا",
           "translit": "qawman",
           "meaningUr": "قوم",
           "meaningEn": "a people",
@@ -4589,7 +4589,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:30:10",
-          "ar": "طَـٰغِينَ",
+          "ar": "طٰغِيۡنَ‏ ﻿﻿",
           "translit": "ṭāghīna",
           "meaningUr": "ایک سرکش",
           "meaningEn": "transgressing",
@@ -4646,7 +4646,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:31:2",
-          "ar": "عَلَيْنَا",
+          "ar": "عَلَيۡنَا",
           "translit": "ʿalaynā",
           "meaningUr": "ہم پر",
           "meaningEn": "against us",
@@ -4676,7 +4676,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:31:3",
-          "ar": "قَوْلُ",
+          "ar": "قَوۡلُ",
           "translit": "qawlu",
           "meaningUr": "بات",
           "meaningEn": "(the) Word",
@@ -4700,7 +4700,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:31:4",
-          "ar": "رَبِّنَآ ۖ",
+          "ar": "رَبِّنَآ ۖ",
           "translit": "rabbinā",
           "meaningUr": "ہمارے رب کی",
           "meaningEn": "(of) our Lord",
@@ -4730,7 +4730,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:31:5",
-          "ar": "إِنَّا",
+          "ar": "اِنَّا",
           "translit": "innā",
           "meaningUr": "بیشک ہم",
           "meaningEn": "indeed, we",
@@ -4760,7 +4760,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:31:6",
-          "ar": "لَذَآئِقُونَ",
+          "ar": "لَذَآٮِٕقُوۡنَ‏",
           "translit": "ladhāiqūna",
           "meaningUr": "البتہ چکھنے والے ہیں",
           "meaningEn": "(will) certainly taste",
@@ -4798,7 +4798,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:32:1",
-          "ar": "فَأَغْوَيْنَـٰكُمْ",
+          "ar": "فَاَغۡوَيۡنٰكُمۡ",
           "translit": "fa-aghwaynākum",
           "meaningUr": "تو بہکایا ہم نے تم کو",
           "meaningEn": "So we led you astray",
@@ -4838,7 +4838,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:32:2",
-          "ar": "إِنَّا",
+          "ar": "اِنَّا",
           "translit": "innā",
           "meaningUr": "بیشک ہم",
           "meaningEn": "indeed, we",
@@ -4896,7 +4896,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:32:4",
-          "ar": "غَـٰوِينَ",
+          "ar": "غٰوِيۡنَ‏",
           "translit": "ghāwīna",
           "meaningUr": "بہکے ہوئے",
           "meaningEn": "astray",
@@ -4925,7 +4925,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:33:1",
-          "ar": "فَإِنَّهُمْ",
+          "ar": "فَاِنَّهُمۡ",
           "translit": "fa-innahum",
           "meaningUr": "تو بیشک وہ",
           "meaningEn": "Then indeed, they",
@@ -4961,7 +4961,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:33:2",
-          "ar": "يَوْمَئِذٍۢ",
+          "ar": "يَوۡمَٮِٕذٍ",
           "translit": "yawma-idhin",
           "meaningUr": "اس دن",
           "meaningEn": "that Day",
@@ -5009,7 +5009,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:33:4",
-          "ar": "ٱلْعَذَابِ",
+          "ar": "الۡعَذَابِ",
           "translit": "l-ʿadhābi",
           "meaningUr": "عذاب",
           "meaningEn": "the punishment",
@@ -5040,7 +5040,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:33:5",
-          "ar": "مُشْتَرِكُونَ",
+          "ar": "مُشۡتَرِكُوۡنَ‏",
           "translit": "mush'tarikūna",
           "meaningUr": "مشترک ہوں گے",
           "meaningEn": "(will be) sharers",
@@ -5071,7 +5071,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:34:1",
-          "ar": "إِنَّا",
+          "ar": "اِنَّا",
           "translit": "innā",
           "meaningUr": "بیشک ہم",
           "meaningEn": "Indeed, We",
@@ -5101,7 +5101,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:34:2",
-          "ar": "كَذَٰلِكَ",
+          "ar": "كَذٰلِكَ",
           "translit": "kadhālika",
           "meaningUr": "اسی طرح",
           "meaningEn": "thus",
@@ -5132,7 +5132,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:34:3",
-          "ar": "نَفْعَلُ",
+          "ar": "نَفۡعَلُ",
           "translit": "nafʿalu",
           "meaningUr": "ہم کریں گے",
           "meaningEn": "We deal",
@@ -5156,7 +5156,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:34:4",
-          "ar": "بِٱلْمُجْرِمِينَ",
+          "ar": "بِالۡمُجۡرِمِيۡنَ‏",
           "translit": "bil-muj'rimīna",
           "meaningUr": "گناه گاروں کے ساتھ",
           "meaningEn": "with the criminals",
@@ -5200,7 +5200,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:35:1",
-          "ar": "إِنَّهُمْ",
+          "ar": "اِنَّهُمۡ",
           "translit": "innahum",
           "meaningUr": "بیشک وہ",
           "meaningEn": "Indeed, they",
@@ -5230,7 +5230,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:35:2",
-          "ar": "كَانُوٓا۟",
+          "ar": "كَانُوۡۤا",
           "translit": "kānū",
           "meaningUr": "تھے وہ",
           "meaningEn": "were",
@@ -5258,7 +5258,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:35:3",
-          "ar": "إِذَا",
+          "ar": "اِذَا",
           "translit": "idhā",
           "meaningUr": "جب",
           "meaningEn": "when",
@@ -5282,7 +5282,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:35:4",
-          "ar": "قِيلَ",
+          "ar": "قِيۡلَ",
           "translit": "qīla",
           "meaningUr": "کہا جاتا",
           "meaningEn": "it was said",
@@ -5306,7 +5306,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:35:5",
-          "ar": "لَهُمْ",
+          "ar": "لَهُمۡ",
           "translit": "lahum",
           "meaningUr": "ان سے",
           "meaningEn": "to them",
@@ -5336,7 +5336,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:35:6",
-          "ar": "لَآ",
+          "ar": "لَاۤ",
           "translit": "lā",
           "meaningUr": "نہیں",
           "meaningEn": "(There is) no",
@@ -5358,7 +5358,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:35:7",
-          "ar": "إِلَـٰهَ",
+          "ar": "اِلٰهَ",
           "translit": "ilāha",
           "meaningUr": "کوئی الٰہ برحق",
           "meaningEn": "god",
@@ -5380,7 +5380,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:35:8",
-          "ar": "إِلَّا",
+          "ar": "اِلَّا",
           "translit": "illā",
           "meaningUr": "سوا",
           "meaningEn": "except",
@@ -5402,7 +5402,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:35:9",
-          "ar": "ٱللَّهُ",
+          "ar": "اللّٰهُۙ",
           "translit": "l-lahu",
           "meaningUr": "اللہ کے",
           "meaningEn": "Allah",
@@ -5426,7 +5426,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:35:10",
-          "ar": "يَسْتَكْبِرُونَ",
+          "ar": "يَسۡتَكۡبِرُوۡنَۙ‏ ﻿﻿",
           "translit": "yastakbirūna",
           "meaningUr": "وہ تکبر کرتے تھے",
           "meaningEn": "were arrogant",
@@ -5461,7 +5461,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:36:1",
-          "ar": "وَيَقُولُونَ",
+          "ar": "وَيَقُوۡلُوۡنَ",
           "translit": "wayaqūlūna",
           "meaningUr": "اور وہ کہتے",
           "meaningEn": "And they say",
@@ -5495,7 +5495,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:36:2",
-          "ar": "أَئِنَّا",
+          "ar": "اَٮِٕنَّا",
           "translit": "a-innā",
           "meaningUr": "کیا بیشک ہم",
           "meaningEn": "Are we",
@@ -5532,7 +5532,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:36:3",
-          "ar": "لَتَارِكُوٓا۟",
+          "ar": "لَتٰرِكُوۡۤا",
           "translit": "latārikū",
           "meaningUr": "البتہ چھوڑنے والے ہیں",
           "meaningEn": "to leave",
@@ -5563,7 +5563,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:36:4",
-          "ar": "ءَالِهَتِنَا",
+          "ar": "اٰلِهَـتِنَا",
           "translit": "ālihatinā",
           "meaningUr": "اپنے معبودوں کو",
           "meaningEn": "our gods",
@@ -5593,7 +5593,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:36:5",
-          "ar": "لِشَاعِرٍۢ",
+          "ar": "لِشَاعِرٍ",
           "translit": "lishāʿirin",
           "meaningUr": "کے لئے  شاعر",
           "meaningEn": "for a poet",
@@ -5624,7 +5624,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:36:6",
-          "ar": "مَّجْنُونٍۭ",
+          "ar": "مَّجۡـنُوۡنٍ ؕ‏",
           "translit": "majnūnin",
           "meaningUr": "مجنوں",
           "meaningEn": "mad",
@@ -5657,7 +5657,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:37:1",
-          "ar": "بَلْ",
+          "ar": "بَلۡ",
           "translit": "bal",
           "meaningUr": "بلکہ",
           "meaningEn": "Nay",
@@ -5701,7 +5701,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:37:3",
-          "ar": "بِٱلْحَقِّ",
+          "ar": "بِالۡحَقِّ",
           "translit": "bil-ḥaqi",
           "meaningUr": "حق کو",
           "meaningEn": "the truth",
@@ -5766,7 +5766,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:37:5",
-          "ar": "ٱلْمُرْسَلِينَ",
+          "ar": "الۡمُرۡسَلِيۡنَ‏",
           "translit": "l-mur'salīna",
           "meaningUr": "رسولوں کی",
           "meaningEn": "the Messengers",
@@ -5804,7 +5804,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:38:1",
-          "ar": "إِنَّكُمْ",
+          "ar": "اِنَّكُمۡ",
           "translit": "innakum",
           "meaningUr": "بیشک تم",
           "meaningEn": "Indeed, you",
@@ -5834,7 +5834,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:38:2",
-          "ar": "لَذَآئِقُوا۟",
+          "ar": "لَذَآٮِٕقُوا",
           "translit": "ladhāiqū",
           "meaningUr": "البتہ چکھنے والے ہو",
           "meaningEn": "(will) surely taste",
@@ -5865,7 +5865,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:38:3",
-          "ar": "ٱلْعَذَابِ",
+          "ar": "الۡعَذَابِ",
           "translit": "l-ʿadhābi",
           "meaningUr": "عذاب کو",
           "meaningEn": "the punishment",
@@ -5896,7 +5896,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:38:4",
-          "ar": "ٱلْأَلِيمِ",
+          "ar": "الۡاَلِيۡمِ​ۚ‏",
           "translit": "l-alīmi",
           "meaningUr": "درد ناک",
           "meaningEn": "painful",
@@ -5962,7 +5962,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:39:2",
-          "ar": "تُجْزَوْنَ",
+          "ar": "تُجۡزَوۡنَ",
           "translit": "tuj'zawna",
           "meaningUr": "تم بدلہ دیئے جاؤ گے",
           "meaningEn": "you will be recompensed",
@@ -5992,7 +5992,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:39:3",
-          "ar": "إِلَّا",
+          "ar": "اِلَّا",
           "translit": "illā",
           "meaningUr": "مگر",
           "meaningEn": "except",
@@ -6038,7 +6038,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:39:5",
-          "ar": "كُنتُمْ",
+          "ar": "كُنۡتُمۡ",
           "translit": "kuntum",
           "meaningUr": "تھے تم",
           "meaningEn": "you used to",
@@ -6066,7 +6066,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:39:6",
-          "ar": "تَعْمَلُونَ",
+          "ar": "تَعۡمَلُوۡنَۙ‏",
           "translit": "taʿmalūna",
           "meaningUr": "تم عمل کرتے",
           "meaningEn": "do",
@@ -6101,7 +6101,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:40:1",
-          "ar": "إِلَّا",
+          "ar": "اِلَّا",
           "translit": "illā",
           "meaningUr": "مگر/سوائے",
           "meaningEn": "Except",
@@ -6145,7 +6145,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:40:3",
-          "ar": "ٱللَّهِ",
+          "ar": "اللّٰهِ",
           "translit": "l-lahi",
           "meaningUr": "اللہ کے",
           "meaningEn": "(of) Allah",
@@ -6169,7 +6169,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:40:4",
-          "ar": "ٱلْمُخْلَصِينَ",
+          "ar": "الۡمُخۡلَصِيۡنَ‏",
           "translit": "l-mukh'laṣīna",
           "meaningUr": "جو چنے ہوئے ہیں",
           "meaningEn": "the chosen ones",
@@ -6207,7 +6207,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:41:1",
-          "ar": "أُو۟لَـٰٓئِكَ",
+          "ar": "اُولٰٓٮِٕكَ",
           "translit": "ulāika",
           "meaningUr": "یہی لوگ",
           "meaningEn": "Those",
@@ -6231,7 +6231,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:41:2",
-          "ar": "لَهُمْ",
+          "ar": "لَهُمۡ",
           "translit": "lahum",
           "meaningUr": "ان کے لئے",
           "meaningEn": "for them",
@@ -6261,7 +6261,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:41:3",
-          "ar": "رِزْقٌۭ",
+          "ar": "رِزۡقٌ",
           "translit": "riz'qun",
           "meaningUr": "رزق ہے",
           "meaningEn": "(will be) a provision",
@@ -6286,7 +6286,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:41:4",
-          "ar": "مَّعْلُومٌۭ",
+          "ar": "مَّعۡلُوۡمٌۙ‏",
           "translit": "maʿlūmun",
           "meaningUr": "معلوم",
           "meaningEn": "determined",
@@ -6319,7 +6319,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:42:1",
-          "ar": "فَوَٰكِهُ ۖ",
+          "ar": "فَوَاكِهُ​ۚ",
           "translit": "fawākihu",
           "meaningUr": "پھل ہیں",
           "meaningEn": "Fruits",
@@ -6343,7 +6343,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:42:2",
-          "ar": "وَهُم",
+          "ar": "وَهُمۡ",
           "translit": "wahum",
           "meaningUr": "اور وہ",
           "meaningEn": "and they",
@@ -6371,7 +6371,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:42:3",
-          "ar": "مُّكْرَمُونَ",
+          "ar": "مُّكۡرَمُوۡنَۙ‏",
           "translit": "muk'ramūna",
           "meaningUr": "عزت سے رکھے جائیں گے",
           "meaningEn": "(will) be honored",
@@ -6403,7 +6403,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:43:1",
-          "ar": "فِى",
+          "ar": "فِىۡ",
           "translit": "fī",
           "meaningUr": "میں",
           "meaningEn": "In",
@@ -6427,7 +6427,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:43:2",
-          "ar": "جَنَّـٰتِ",
+          "ar": "جَنّٰتِ",
           "translit": "jannāti",
           "meaningUr": "باغات",
           "meaningEn": "Gardens",
@@ -6451,7 +6451,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:43:3",
-          "ar": "ٱلنَّعِيمِ",
+          "ar": "النَّعِيۡمِۙ‏",
           "translit": "l-naʿīmi",
           "meaningUr": "نعمتوں کے",
           "meaningEn": "(of) Delight",
@@ -6489,7 +6489,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:44:1",
-          "ar": "عَلَىٰ",
+          "ar": "عَلٰى",
           "translit": "ʿalā",
           "meaningUr": "پر،",
           "meaningEn": "On",
@@ -6513,7 +6513,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:44:2",
-          "ar": "سُرُرٍۢ",
+          "ar": "سُرُرٍ",
           "translit": "sururin",
           "meaningUr": "تختوں",
           "meaningEn": "thrones",
@@ -6538,7 +6538,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:44:3",
-          "ar": "مُّتَقَـٰبِلِينَ",
+          "ar": "مُّتَقٰبِلِيۡنَ‏",
           "translit": "mutaqābilīna",
           "meaningUr": "آمنے سامنے بیٹھنے والے",
           "meaningEn": "facing each other",
@@ -6591,7 +6591,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:45:2",
-          "ar": "عَلَيْهِم",
+          "ar": "عَلَيۡهِمۡ",
           "translit": "ʿalayhim",
           "meaningUr": "ان پر",
           "meaningEn": "among them",
@@ -6621,7 +6621,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:45:3",
-          "ar": "بِكَأْسٍۢ",
+          "ar": "بِكَاۡسٍ",
           "translit": "bikasin",
           "meaningUr": "ساغر",
           "meaningEn": "a cup",
@@ -6652,7 +6652,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:45:4",
-          "ar": "مِّن",
+          "ar": "مِّنۡ",
           "translit": "min",
           "meaningUr": "سے",
           "meaningEn": "from",
@@ -6676,7 +6676,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:45:5",
-          "ar": "مَّعِينٍۭ",
+          "ar": "مَّعِيۡنٍۢ ۙ‏",
           "translit": "maʿīnin",
           "meaningUr": "شراب کے چشموں",
           "meaningEn": "a flowing spring",
@@ -6708,7 +6708,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:46:1",
-          "ar": "بَيْضَآءَ",
+          "ar": "بَيۡضَآءَ",
           "translit": "bayḍāa",
           "meaningUr": "سفید/ چکمتی ہوئی (شراب)",
           "meaningEn": "White",
@@ -6730,7 +6730,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:46:2",
-          "ar": "لَذَّةٍۢ",
+          "ar": "لَذَّةٍ",
           "translit": "ladhatin",
           "meaningUr": "لذت کا",
           "meaningEn": "delicious",
@@ -6755,7 +6755,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:46:3",
-          "ar": "لِّلشَّـٰرِبِينَ",
+          "ar": "لِّلشّٰرِبِيۡنَ​ ۖ​ۚ‏",
           "translit": "lilshāribīna",
           "meaningUr": "سبب پینے والوں کے لئے",
           "meaningEn": "for the drinkers",
@@ -6821,7 +6821,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:47:2",
-          "ar": "فِيهَا",
+          "ar": "فِيۡهَا",
           "translit": "fīhā",
           "meaningUr": "اس میں",
           "meaningEn": "in it",
@@ -6851,7 +6851,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:47:3",
-          "ar": "غَوْلٌۭ",
+          "ar": "غَوۡلٌ",
           "translit": "ghawlun",
           "meaningUr": "سر درد/ خرابی",
           "meaningEn": "(is) bad effect",
@@ -6876,7 +6876,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:47:4",
-          "ar": "وَلَا",
+          "ar": "وَّلَا",
           "translit": "walā",
           "meaningUr": "اور نہ",
           "meaningEn": "and not",
@@ -6904,7 +6904,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:47:5",
-          "ar": "هُمْ",
+          "ar": "هُمۡ",
           "translit": "hum",
           "meaningUr": "وہ",
           "meaningEn": "they",
@@ -6926,7 +6926,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:47:6",
-          "ar": "عَنْهَا",
+          "ar": "عَنۡهَا",
           "translit": "ʿanhā",
           "meaningUr": "اس سے",
           "meaningEn": "from it",
@@ -6956,7 +6956,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:47:7",
-          "ar": "يُنزَفُونَ",
+          "ar": "يُنۡزَفُوۡنَ‏",
           "translit": "yunzafūna",
           "meaningUr": "عقل زائل کئے جائیں گے",
           "meaningEn": "will be intoxicated",
@@ -6991,7 +6991,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:48:1",
-          "ar": "وَعِندَهُمْ",
+          "ar": "وَعِنۡدَهُمۡ",
           "translit": "waʿindahum",
           "meaningUr": "اور ان کے پاس ہوں گی",
           "meaningEn": "And with them",
@@ -7028,7 +7028,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:48:2",
-          "ar": "قَـٰصِرَٰتُ",
+          "ar": "قٰصِرٰتُ",
           "translit": "qāṣirātu",
           "meaningUr": "نیچی رکھنے والیاں",
           "meaningEn": "(will be) companions of modest gaze",
@@ -7052,7 +7052,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:48:3",
-          "ar": "ٱلطَّرْفِ",
+          "ar": "الطَّرۡفِ",
           "translit": "l-ṭarfi",
           "meaningUr": "خوب صورت آنکھوں والیاں (ہوں گی)",
           "meaningEn": "(will be) companions of modest gaze",
@@ -7083,7 +7083,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:48:4",
-          "ar": "عِينٌۭ",
+          "ar": "عِيۡنٌۙ‏",
           "translit": "ʿīnun",
           "meaningUr": "نگاہوں کو،",
           "meaningEn": "(having) beautiful eyes",
@@ -7115,7 +7115,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:49:1",
-          "ar": "كَأَنَّهُنَّ",
+          "ar": "كَاَنَّهُنَّ",
           "translit": "ka-annahunna",
           "meaningUr": "گویا کہ وہ",
           "meaningEn": "As if they were",
@@ -7145,7 +7145,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:49:2",
-          "ar": "بَيْضٌۭ",
+          "ar": "بَيۡضٌ",
           "translit": "bayḍun",
           "meaningUr": "انڈے ہیں",
           "meaningEn": "eggs",
@@ -7170,7 +7170,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:49:3",
-          "ar": "مَّكْنُونٌۭ",
+          "ar": "مَّكۡنُوۡنٌ‏",
           "translit": "maknūnun",
           "meaningUr": "چھپا کر رکھے گئے",
           "meaningEn": "well protected",
@@ -7203,7 +7203,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:50:1",
-          "ar": "فَأَقْبَلَ",
+          "ar": "فَاَقۡبَلَ",
           "translit": "fa-aqbala",
           "meaningUr": "تو متوجہ ہوگا",
           "meaningEn": "And (will) approach",
@@ -7231,7 +7231,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:50:2",
-          "ar": "بَعْضُهُمْ",
+          "ar": "بَعۡضُهُمۡ",
           "translit": "baʿḍuhum",
           "meaningUr": "ان میں سے بعض",
           "meaningEn": "some of them",
@@ -7262,7 +7262,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:50:3",
-          "ar": "عَلَىٰ",
+          "ar": "عَلٰى",
           "translit": "ʿalā",
           "meaningUr": "پر",
           "meaningEn": "to",
@@ -7286,7 +7286,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:50:4",
-          "ar": "بَعْضٍۢ",
+          "ar": "بَعۡضٍ",
           "translit": "baʿḍin",
           "meaningUr": "بعض",
           "meaningEn": "others",
@@ -7311,7 +7311,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:50:5",
-          "ar": "يَتَسَآءَلُونَ",
+          "ar": "يَّتَسَآءَلُوۡنَ‏",
           "translit": "yatasāalūna",
           "meaningUr": "ایک دوسرے سے سوال کرتے ہوئے",
           "meaningEn": "questioning one another",
@@ -7368,7 +7368,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:51:2",
-          "ar": "قَآئِلٌۭ",
+          "ar": "قَآٮِٕلٌ",
           "translit": "qāilun",
           "meaningUr": "کہنے والا",
           "meaningEn": "a speaker",
@@ -7393,7 +7393,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:51:3",
-          "ar": "مِّنْهُمْ",
+          "ar": "مِّنۡهُمۡ",
           "translit": "min'hum",
           "meaningUr": "ان میں سے",
           "meaningEn": "among them",
@@ -7423,7 +7423,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:51:4",
-          "ar": "إِنِّى",
+          "ar": "اِنِّىۡ",
           "translit": "innī",
           "meaningUr": "بیشک میں",
           "meaningEn": "Indeed, I",
@@ -7475,7 +7475,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:51:6",
-          "ar": "لِى",
+          "ar": "لِىۡ",
           "translit": "lī",
           "meaningUr": "میرا",
           "meaningEn": "for me",
@@ -7505,7 +7505,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:51:7",
-          "ar": "قَرِينٌۭ",
+          "ar": "قَرِيۡنٌۙ‏",
           "translit": "qarīnun",
           "meaningUr": "ایک  ساتھی/ہم نشین/دوست",
           "meaningEn": "a companion",
@@ -7537,7 +7537,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:52:1",
-          "ar": "يَقُولُ",
+          "ar": "يَقُوۡلُ",
           "translit": "yaqūlu",
           "meaningUr": "وہ کہا کرتا تھا",
           "meaningEn": "Who (would) say",
@@ -7559,7 +7559,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:52:2",
-          "ar": "أَءِنَّكَ",
+          "ar": "اَءِ نَّكَ",
           "translit": "a-innaka",
           "meaningUr": "کیا بیشک تم",
           "meaningEn": "Are you indeed",
@@ -7627,7 +7627,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:52:4",
-          "ar": "ٱلْمُصَدِّقِينَ",
+          "ar": "الۡمُصَدِّقِيۡنَ‏",
           "translit": "l-muṣadiqīna",
           "meaningUr": "تصدیق کرنے والوں",
           "meaningEn": "those who believe",
@@ -7665,7 +7665,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:53:1",
-          "ar": "أَءِذَا",
+          "ar": "ءَاِذَا",
           "translit": "a-idhā",
           "meaningUr": "کیا جب",
           "meaningEn": "Is (it) when",
@@ -7696,7 +7696,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:53:2",
-          "ar": "مِتْنَا",
+          "ar": "مِتۡنَا",
           "translit": "mit'nā",
           "meaningUr": "ہم مرجائیں گے",
           "meaningEn": "we have died",
@@ -7760,7 +7760,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:53:4",
-          "ar": "تُرَابًۭا",
+          "ar": "تُرَابًا",
           "translit": "turāban",
           "meaningUr": "مٹی",
           "meaningEn": "dust",
@@ -7784,7 +7784,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:53:5",
-          "ar": "وَعِظَـٰمًا",
+          "ar": "وَّعِظَامًا",
           "translit": "waʿiẓāman",
           "meaningUr": "اور ہڈیاں",
           "meaningEn": "and bones",
@@ -7814,7 +7814,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:53:6",
-          "ar": "أَءِنَّا",
+          "ar": "ءَاِنَّا",
           "translit": "a-innā",
           "meaningUr": "کیا بیشک ہم",
           "meaningEn": "will we",
@@ -7851,7 +7851,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:53:7",
-          "ar": "لَمَدِينُونَ",
+          "ar": "لَمَدِيۡنُوۡنَ‏",
           "translit": "lamadīnūna",
           "meaningUr": "البتہ جزا دئیے جانے والے ہیں",
           "meaningEn": "surely be brought to Judgment",
@@ -7912,7 +7912,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:54:2",
-          "ar": "هَلْ",
+          "ar": "هَلۡ",
           "translit": "hal",
           "meaningUr": "کیا",
           "meaningEn": "Will",
@@ -7934,7 +7934,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:54:3",
-          "ar": "أَنتُم",
+          "ar": "اَنۡتُمۡ",
           "translit": "antum",
           "meaningUr": "تم",
           "meaningEn": "you",
@@ -7956,7 +7956,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:54:4",
-          "ar": "مُّطَّلِعُونَ",
+          "ar": "مُّطَّلِعُوۡنَ‏",
           "translit": "muṭṭaliʿūna",
           "meaningUr": "جھانکنا چاہتے ہو/جاننا چاہتے ہو/اطلاع پانے والے ہو/مطلع ہونے والے ہو",
           "meaningEn": "be looking",
@@ -7987,7 +7987,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:55:1",
-          "ar": "فَٱطَّلَعَ",
+          "ar": "فَاطَّلَعَ",
           "translit": "fa-iṭṭalaʿa",
           "meaningUr": "تو وہ جھانکے گا",
           "meaningEn": "Then he (will) look",
@@ -8015,7 +8015,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:55:2",
-          "ar": "فَرَءَاهُ",
+          "ar": "فَرَاٰهُ",
           "translit": "faraāhu",
           "meaningUr": "تو دیکھے گا اس کو",
           "meaningEn": "and see him",
@@ -8049,7 +8049,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:55:3",
-          "ar": "فِى",
+          "ar": "فِىۡ",
           "translit": "fī",
           "meaningUr": "میں",
           "meaningEn": "in",
@@ -8097,7 +8097,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:55:5",
-          "ar": "ٱلْجَحِيمِ",
+          "ar": "الۡجَحِيۡمِ‏",
           "translit": "l-jaḥīmi",
           "meaningUr": "جہنم کے",
           "meaningEn": "(of) the Hellfire",
@@ -8157,7 +8157,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:56:2",
-          "ar": "تَٱللَّهِ",
+          "ar": "تَاللّٰهِ",
           "translit": "tal-lahi",
           "meaningUr": "قسم اللہ کی",
           "meaningEn": "By Allah",
@@ -8187,7 +8187,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:56:3",
-          "ar": "إِن",
+          "ar": "اِنۡ",
           "translit": "in",
           "meaningUr": "بیشک",
           "meaningEn": "verily",
@@ -8209,7 +8209,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:56:4",
-          "ar": "كِدتَّ",
+          "ar": "كِدْتَّ",
           "translit": "kidtta",
           "meaningUr": "قریب تھا",
           "meaningEn": "you almost",
@@ -8237,7 +8237,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:56:5",
-          "ar": "لَتُرْدِينِ",
+          "ar": "لَـتُرۡدِيۡنِۙ‏",
           "translit": "latur'dīni",
           "meaningUr": "البتہ تو ہلاکت میں ڈالتا مجھ کو/تباہ کردیتا مجھ کو",
           "meaningEn": "ruined me",
@@ -8280,7 +8280,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:57:1",
-          "ar": "وَلَوْلَا",
+          "ar": "وَلَوۡلَا",
           "translit": "walawlā",
           "meaningUr": "اگر نہ ہوتی",
           "meaningEn": "And if not",
@@ -8308,7 +8308,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:57:2",
-          "ar": "نِعْمَةُ",
+          "ar": "نِعۡمَةُ",
           "translit": "niʿ'matu",
           "meaningUr": "نعمت",
           "meaningEn": "(for the) Grace",
@@ -8332,7 +8332,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:57:3",
-          "ar": "رَبِّى",
+          "ar": "رَبِّىۡ",
           "translit": "rabbī",
           "meaningUr": "میرے رب کی",
           "meaningEn": "(of) my Lord",
@@ -8363,7 +8363,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:57:4",
-          "ar": "لَكُنتُ",
+          "ar": "لَـكُنۡتُ",
           "translit": "lakuntu",
           "meaningUr": "البتہ میں ہوتا",
           "meaningEn": "certainly, I (would) have been",
@@ -8423,7 +8423,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:57:6",
-          "ar": "ٱلْمُحْضَرِينَ",
+          "ar": "الۡمُحۡضَرِيۡنَ‏",
           "translit": "l-muḥ'ḍarīna",
           "meaningUr": "حاضر کیے جانے والوں میں (سے)",
           "meaningEn": "those brought",
@@ -8462,7 +8462,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:58:1",
-          "ar": "أَفَمَا",
+          "ar": "اَفَمَا",
           "translit": "afamā",
           "meaningUr": "کیا بھلا نہیں",
           "meaningEn": "Then are not",
@@ -8498,7 +8498,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:58:2",
-          "ar": "نَحْنُ",
+          "ar": "نَحۡنُ",
           "translit": "naḥnu",
           "meaningUr": "ہم ہیں",
           "meaningEn": "we",
@@ -8520,7 +8520,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:58:3",
-          "ar": "بِمَيِّتِينَ",
+          "ar": "بِمَيِّتِيۡنَۙ‏",
           "translit": "bimayyitīna",
           "meaningUr": "مرنے والے",
           "meaningEn": "(to) die",
@@ -8557,7 +8557,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:59:1",
-          "ar": "إِلَّا",
+          "ar": "اِلَّا",
           "translit": "illā",
           "meaningUr": "مگر",
           "meaningEn": "Except",
@@ -8579,7 +8579,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:59:2",
-          "ar": "مَوْتَتَنَا",
+          "ar": "مَوۡتَتَـنَا",
           "translit": "mawtatanā",
           "meaningUr": "ہماری موت",
           "meaningEn": "our death",
@@ -8609,7 +8609,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:59:3",
-          "ar": "ٱلْأُولَىٰ",
+          "ar": "الۡاُوۡلٰى",
           "translit": "l-ūlā",
           "meaningUr": "جو پہلے آچکی",
           "meaningEn": "the first",
@@ -8668,7 +8668,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:59:5",
-          "ar": "نَحْنُ",
+          "ar": "نَحۡنُ",
           "translit": "naḥnu",
           "meaningUr": "ہم",
           "meaningEn": "we",
@@ -8690,7 +8690,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:59:6",
-          "ar": "بِمُعَذَّبِينَ",
+          "ar": "بِمُعَذَّبِيۡنَ‏",
           "translit": "bimuʿadhabīna",
           "meaningUr": "عذاب دئیے جانے والے",
           "meaningEn": "will be punished",
@@ -8728,7 +8728,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:60:1",
-          "ar": "إِنَّ",
+          "ar": "اِنَّ",
           "translit": "inna",
           "meaningUr": "بیشک",
           "meaningEn": "Indeed",
@@ -8752,7 +8752,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:60:2",
-          "ar": "هَـٰذَا",
+          "ar": "هٰذَا",
           "translit": "hādhā",
           "meaningUr": "یہ",
           "meaningEn": "this",
@@ -8806,7 +8806,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:60:4",
-          "ar": "ٱلْفَوْزُ",
+          "ar": "الۡفَوۡزُ",
           "translit": "l-fawzu",
           "meaningUr": "کامیابی ہے",
           "meaningEn": "(is) the attainment",
@@ -8837,7 +8837,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:60:5",
-          "ar": "ٱلْعَظِيمُ",
+          "ar": "الۡعَظِيۡمُ‏",
           "translit": "l-ʿaẓīmu",
           "meaningUr": "بہت بڑی",
           "meaningEn": "great",
@@ -8875,7 +8875,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:61:1",
-          "ar": "لِمِثْلِ",
+          "ar": "لِمِثۡلِ",
           "translit": "limith'li",
           "meaningUr": "کے لئے (ایسی کامیابی کے لیے)",
           "meaningEn": "For (the) like",
@@ -8905,7 +8905,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:61:2",
-          "ar": "هَـٰذَا",
+          "ar": "هٰذَا",
           "translit": "hādhā",
           "meaningUr": "اس جیسی",
           "meaningEn": "(of) this",
@@ -8929,7 +8929,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:61:3",
-          "ar": "فَلْيَعْمَلِ",
+          "ar": "فَلۡيَعۡمَلِ",
           "translit": "falyaʿmali",
           "meaningUr": "پس چاہیے کہ عمل کریں",
           "meaningEn": "let work",
@@ -8965,7 +8965,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:61:4",
-          "ar": "ٱلْعَـٰمِلُونَ",
+          "ar": "الۡعٰمِلُوۡنَ‏",
           "translit": "l-ʿāmilūna",
           "meaningUr": "عمل کرنے والے",
           "meaningEn": "the workers",
@@ -9003,7 +9003,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:62:1",
-          "ar": "أَذَٰلِكَ",
+          "ar": "اَذٰ لِكَ",
           "translit": "adhālika",
           "meaningUr": "کیا یہ",
           "meaningEn": "Is that",
@@ -9034,7 +9034,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:62:2",
-          "ar": "خَيْرٌۭ",
+          "ar": "خَيۡرٌ",
           "translit": "khayrun",
           "meaningUr": "بہتر ہے",
           "meaningEn": "better",
@@ -9083,7 +9083,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:62:4",
-          "ar": "أَمْ",
+          "ar": "اَمۡ",
           "translit": "am",
           "meaningUr": "یا",
           "meaningEn": "or",
@@ -9129,7 +9129,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:62:6",
-          "ar": "ٱلزَّقُّومِ",
+          "ar": "الزَّقُّوۡمِ‏",
           "translit": "l-zaqūmi",
           "meaningUr": "زقوم کا",
           "meaningEn": "(of) Zaqqum",
@@ -9167,7 +9167,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:63:1",
-          "ar": "إِنَّا",
+          "ar": "اِنَّا",
           "translit": "innā",
           "meaningUr": "بیشک ہم نے",
           "meaningEn": "Indeed, We",
@@ -9197,7 +9197,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:63:2",
-          "ar": "جَعَلْنَـٰهَا",
+          "ar": "جَعَلۡنٰهَا",
           "translit": "jaʿalnāhā",
           "meaningUr": "بنایا ہم نے اس کو",
           "meaningEn": "[We] have made it",
@@ -9231,7 +9231,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:63:3",
-          "ar": "فِتْنَةًۭ",
+          "ar": "فِتۡنَةً",
           "translit": "fit'natan",
           "meaningUr": "ایک فتنہ /آزمائش",
           "meaningEn": "a trial",
@@ -9255,7 +9255,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:63:4",
-          "ar": "لِّلظَّـٰلِمِينَ",
+          "ar": "لِّلظّٰلِمِيۡنَ‏",
           "translit": "lilẓẓālimīna",
           "meaningUr": "ظالموں کے لیے",
           "meaningEn": "for the wrongdoers",
@@ -9299,7 +9299,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:64:1",
-          "ar": "إِنَّهَا",
+          "ar": "اِنَّهَا",
           "translit": "innahā",
           "meaningUr": "بیشک وہ",
           "meaningEn": "Indeed, it",
@@ -9329,7 +9329,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:64:2",
-          "ar": "شَجَرَةٌۭ",
+          "ar": "شَجَرَةٌ",
           "translit": "shajaratun",
           "meaningUr": "ایک درخت ہے",
           "meaningEn": "(is) a tree",
@@ -9354,7 +9354,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:64:3",
-          "ar": "تَخْرُجُ",
+          "ar": "تَخۡرُجُ",
           "translit": "takhruju",
           "meaningUr": "جو نکلتا ہے",
           "meaningEn": "that grows",
@@ -9376,7 +9376,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:64:4",
-          "ar": "فِىٓ",
+          "ar": "فِىۡۤ",
           "translit": "fī",
           "meaningUr": "سے",
           "meaningEn": "in",
@@ -9400,7 +9400,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:64:5",
-          "ar": "أَصْلِ",
+          "ar": "اَصۡلِ",
           "translit": "aṣli",
           "meaningUr": "جڑ",
           "meaningEn": "(the) bottom",
@@ -9424,7 +9424,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:64:6",
-          "ar": "ٱلْجَحِيمِ",
+          "ar": "الۡجَحِيۡمِۙ‏",
           "translit": "l-jaḥīmi",
           "meaningUr": "جہنم کی",
           "meaningEn": "(of) the Hellfire",
@@ -9462,7 +9462,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:65:1",
-          "ar": "طَلْعُهَا",
+          "ar": "طَلۡعُهَا",
           "translit": "ṭalʿuhā",
           "meaningUr": "خوشے اس کے",
           "meaningEn": "Its emerging fruit",
@@ -9493,7 +9493,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:65:2",
-          "ar": "كَأَنَّهُۥ",
+          "ar": "كَاَنَّهٗ",
           "translit": "ka-annahu",
           "meaningUr": "گویا کہ وہ",
           "meaningEn": "(is) as if it",
@@ -9523,7 +9523,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:65:3",
-          "ar": "رُءُوسُ",
+          "ar": "رُءُوۡسُ",
           "translit": "ruūsu",
           "meaningUr": "سر ہیں",
           "meaningEn": "(was) heads",
@@ -9547,7 +9547,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:65:4",
-          "ar": "ٱلشَّيَـٰطِينِ",
+          "ar": "الشَّيٰطِيۡنِ‏",
           "translit": "l-shayāṭīni",
           "meaningUr": "شیطانوں کے",
           "meaningEn": "(of) the devils",
@@ -9585,7 +9585,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:66:1",
-          "ar": "فَإِنَّهُمْ",
+          "ar": "فَاِنَّهُمۡ",
           "translit": "fa-innahum",
           "meaningUr": "پس بیشک وہ",
           "meaningEn": "And indeed, they",
@@ -9621,7 +9621,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:66:2",
-          "ar": "لَـَٔاكِلُونَ",
+          "ar": "لَاٰكِلُوۡنَ",
           "translit": "laākilūna",
           "meaningUr": "البتہ کھانے والے ہیں",
           "meaningEn": "(will) surely eat",
@@ -9652,7 +9652,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:66:3",
-          "ar": "مِنْهَا",
+          "ar": "مِنۡهَا",
           "translit": "min'hā",
           "meaningUr": "اس سے",
           "meaningEn": "from it",
@@ -9682,7 +9682,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:66:4",
-          "ar": "فَمَالِـُٔونَ",
+          "ar": "فَمٰلِــُٔــوۡنَ",
           "translit": "famāliūna",
           "meaningUr": "پھر بھرنے والے ہیں",
           "meaningEn": "and fill",
@@ -9712,7 +9712,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:66:5",
-          "ar": "مِنْهَا",
+          "ar": "مِنۡهَا",
           "translit": "min'hā",
           "meaningUr": "اس سے",
           "meaningEn": "with it",
@@ -9742,7 +9742,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:66:6",
-          "ar": "ٱلْبُطُونَ",
+          "ar": "الۡبُطُوۡنَ ؕ‏ ﻿﻿",
           "translit": "l-buṭūna",
           "meaningUr": "پیٹوں کو",
           "meaningEn": "(their) bellies",
@@ -9801,7 +9801,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:67:2",
-          "ar": "إِنَّ",
+          "ar": "اِنَّ",
           "translit": "inna",
           "meaningUr": "بیشک",
           "meaningEn": "indeed",
@@ -9825,7 +9825,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:67:3",
-          "ar": "لَهُمْ",
+          "ar": "لَهُمۡ",
           "translit": "lahum",
           "meaningUr": "ان کے لیے",
           "meaningEn": "for them",
@@ -9855,7 +9855,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:67:4",
-          "ar": "عَلَيْهَا",
+          "ar": "عَلَيۡهَا",
           "translit": "ʿalayhā",
           "meaningUr": "اس کے اوپر/اس کے بعد",
           "meaningEn": "in it",
@@ -9885,7 +9885,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:67:5",
-          "ar": "لَشَوْبًۭا",
+          "ar": "لَشَوۡبًا",
           "translit": "lashawban",
           "meaningUr": "البتہ ملاوٹ ہوگی/ملونی ہوگی",
           "meaningEn": "(is) a mixture",
@@ -9916,7 +9916,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:67:6",
-          "ar": "مِّنْ",
+          "ar": "مِّنۡ",
           "translit": "min",
           "meaningUr": "سے",
           "meaningEn": "of",
@@ -9940,7 +9940,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:67:7",
-          "ar": "حَمِيمٍۢ",
+          "ar": "حَمِيۡمٍ​ۚ‏",
           "translit": "ḥamīmin",
           "meaningUr": "کھولتے پانی",
           "meaningEn": "boiling water",
@@ -9994,7 +9994,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:68:2",
-          "ar": "إِنَّ",
+          "ar": "اِنَّ",
           "translit": "inna",
           "meaningUr": "بیشک",
           "meaningEn": "indeed",
@@ -10018,7 +10018,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:68:3",
-          "ar": "مَرْجِعَهُمْ",
+          "ar": "مَرۡجِعَهُمۡ",
           "translit": "marjiʿahum",
           "meaningUr": "ان کا لوٹنا/ان کی واپسی",
           "meaningEn": "their return",
@@ -10048,7 +10048,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:68:4",
-          "ar": "لَإِلَى",
+          "ar": "لَا۟اِلَى",
           "translit": "la-ilā",
           "meaningUr": "البتہ طرف",
           "meaningEn": "(will) surely be to",
@@ -10079,7 +10079,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:68:5",
-          "ar": "ٱلْجَحِيمِ",
+          "ar": "الۡجَحِيۡمِ‏",
           "translit": "l-jaḥīmi",
           "meaningUr": "جہنم کے ہوگی",
           "meaningEn": "the Hellfire",
@@ -10117,7 +10117,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:69:1",
-          "ar": "إِنَّهُمْ",
+          "ar": "اِنَّهُمۡ",
           "translit": "innahum",
           "meaningUr": "بیشک انہوں نے",
           "meaningEn": "Indeed, they",
@@ -10147,7 +10147,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:69:2",
-          "ar": "أَلْفَوْا۟",
+          "ar": "اَلۡفَوۡا",
           "translit": "alfaw",
           "meaningUr": "پایا",
           "meaningEn": "found",
@@ -10175,7 +10175,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:69:3",
-          "ar": "ءَابَآءَهُمْ",
+          "ar": "اٰبَآءَهُمۡ",
           "translit": "ābāahum",
           "meaningUr": "اپنے آباؤ اجداد کو",
           "meaningEn": "their fathers",
@@ -10205,7 +10205,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:69:4",
-          "ar": "ضَآلِّينَ",
+          "ar": "ضَآلِّيۡنَۙ‏",
           "translit": "ḍāllīna",
           "meaningUr": "بھٹکا ہوا",
           "meaningEn": "astray",
@@ -10234,7 +10234,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:70:1",
-          "ar": "فَهُمْ",
+          "ar": "فَهُمۡ",
           "translit": "fahum",
           "meaningUr": "تو وہ",
           "meaningEn": "So they",
@@ -10262,7 +10262,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:70:2",
-          "ar": "عَلَىٰٓ",
+          "ar": "عَلٰٓى",
           "translit": "ʿalā",
           "meaningUr": "اوپر",
           "meaningEn": "on",
@@ -10286,7 +10286,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:70:3",
-          "ar": "ءَاثَـٰرِهِمْ",
+          "ar": "اٰثٰرِهِمۡ",
           "translit": "āthārihim",
           "meaningUr": "ان کے نقش قدم کے",
           "meaningEn": "their footsteps",
@@ -10316,7 +10316,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:70:4",
-          "ar": "يُهْرَعُونَ",
+          "ar": "يُهۡرَعُوۡنَ‏",
           "translit": "yuh'raʿūna",
           "meaningUr": "دوڑے چلے جاتے تھے",
           "meaningEn": "they hastened",
@@ -10353,7 +10353,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:71:1",
-          "ar": "وَلَقَدْ",
+          "ar": "وَلَـقَدۡ",
           "translit": "walaqad",
           "meaningUr": "اور البتہ تحقیق",
           "meaningEn": "And verily",
@@ -10411,7 +10411,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:71:3",
-          "ar": "قَبْلَهُمْ",
+          "ar": "قَبۡلَهُمۡ",
           "translit": "qablahum",
           "meaningUr": "ان سے قبل",
           "meaningEn": "before them",
@@ -10442,7 +10442,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:71:4",
-          "ar": "أَكْثَرُ",
+          "ar": "اَكۡثَرُ",
           "translit": "aktharu",
           "meaningUr": "بہت سے",
           "meaningEn": "most",
@@ -10466,7 +10466,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:71:5",
-          "ar": "ٱلْأَوَّلِينَ",
+          "ar": "الۡاَوَّلِيۡنَۙ‏",
           "translit": "l-awalīna",
           "meaningUr": "پہلوں میں سے",
           "meaningEn": "(of) the former (people)",
@@ -10504,7 +10504,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:72:1",
-          "ar": "وَلَقَدْ",
+          "ar": "وَلَقَدۡ",
           "translit": "walaqad",
           "meaningUr": "اور البتہ تحقیق",
           "meaningEn": "And verily",
@@ -10540,7 +10540,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:72:2",
-          "ar": "أَرْسَلْنَا",
+          "ar": "اَرۡسَلۡنَا",
           "translit": "arsalnā",
           "meaningUr": "بھیجا ہم نے",
           "meaningEn": "We sent",
@@ -10568,7 +10568,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:72:3",
-          "ar": "فِيهِم",
+          "ar": "فِيۡهِمۡ",
           "translit": "fīhim",
           "meaningUr": "ان میں",
           "meaningEn": "among them",
@@ -10598,7 +10598,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:72:4",
-          "ar": "مُّنذِرِينَ",
+          "ar": "مُّنۡذِرِيۡنَ‏",
           "translit": "mundhirīna",
           "meaningUr": "ڈرانے والوں کو",
           "meaningEn": "warners",
@@ -10627,7 +10627,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:73:1",
-          "ar": "فَٱنظُرْ",
+          "ar": "فَانْظُرۡ",
           "translit": "fa-unẓur",
           "meaningUr": "تو دیکھ",
           "meaningEn": "Then see",
@@ -10655,7 +10655,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:73:2",
-          "ar": "كَيْفَ",
+          "ar": "كَيۡفَ",
           "translit": "kayfa",
           "meaningUr": "کس طرح",
           "meaningEn": "how",
@@ -10699,7 +10699,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:73:4",
-          "ar": "عَـٰقِبَةُ",
+          "ar": "عَاقِبَةُ",
           "translit": "ʿāqibatu",
           "meaningUr": "انجام",
           "meaningEn": "(the) end",
@@ -10723,7 +10723,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:73:5",
-          "ar": "ٱلْمُنذَرِينَ",
+          "ar": "الۡمُنۡذَرِيۡنَۙ‏",
           "translit": "l-mundharīna",
           "meaningUr": "ڈرائے جانے والوں کا",
           "meaningEn": "(of) those who were warned",
@@ -10762,7 +10762,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:74:1",
-          "ar": "إِلَّا",
+          "ar": "اِلَّا",
           "translit": "illā",
           "meaningUr": "سوائے",
           "meaningEn": "Except",
@@ -10806,7 +10806,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:74:3",
-          "ar": "ٱللَّهِ",
+          "ar": "اللّٰهِ",
           "translit": "l-lahi",
           "meaningUr": "اللہ کے",
           "meaningEn": "(of) Allah",
@@ -10830,7 +10830,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:74:4",
-          "ar": "ٱلْمُخْلَصِينَ",
+          "ar": "الۡمُخۡلَصِيۡنَ‏",
           "translit": "l-mukh'laṣīna",
           "meaningUr": "جو چنے ہوئے ہیں",
           "meaningEn": "the chosen ones",
@@ -10868,7 +10868,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:75:1",
-          "ar": "وَلَقَدْ",
+          "ar": "وَلَقَدۡ",
           "translit": "walaqad",
           "meaningUr": "اور البتہ تحقیق",
           "meaningEn": "And verily",
@@ -10904,7 +10904,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:75:2",
-          "ar": "نَادَىٰنَا",
+          "ar": "نَادٰٮنَا",
           "translit": "nādānā",
           "meaningUr": "پکارا ہم کو",
           "meaningEn": "called Us",
@@ -10932,7 +10932,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:75:3",
-          "ar": "نُوحٌۭ",
+          "ar": "نُوۡحٌ",
           "translit": "nūḥun",
           "meaningUr": "نوح نے",
           "meaningEn": "Nuh",
@@ -10956,7 +10956,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:75:4",
-          "ar": "فَلَنِعْمَ",
+          "ar": "فَلَنِعۡمَ",
           "translit": "falaniʿ'ma",
           "meaningUr": "پس البتہ کتنے اچھے ہیں",
           "meaningEn": "and Best",
@@ -10992,7 +10992,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:75:5",
-          "ar": "ٱلْمُجِيبُونَ",
+          "ar": "الۡمُجِيۡبُوۡنَ  ۖ‏",
           "translit": "l-mujībūna",
           "meaningUr": "جواب دینے والوں میں",
           "meaningEn": "(are We as) Responders",
@@ -11030,7 +11030,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:76:1",
-          "ar": "وَنَجَّيْنَـٰهُ",
+          "ar": "وَنَجَّيۡنٰهُ",
           "translit": "wanajjaynāhu",
           "meaningUr": "اور نجات دی ہم نے اس کو",
           "meaningEn": "And We saved him",
@@ -11070,7 +11070,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:76:2",
-          "ar": "وَأَهْلَهُۥ",
+          "ar": "وَاَهۡلَهٗ",
           "translit": "wa-ahlahu",
           "meaningUr": "اور اس کے گھر والوں کو",
           "meaningEn": "and his family",
@@ -11130,7 +11130,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:76:4",
-          "ar": "ٱلْكَرْبِ",
+          "ar": "الۡكَرۡبِ",
           "translit": "l-karbi",
           "meaningUr": "کرب",
           "meaningEn": "the distress",
@@ -11161,7 +11161,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:76:5",
-          "ar": "ٱلْعَظِيمِ",
+          "ar": "الۡعَظِيۡمِ  ۖ‏",
           "translit": "l-ʿaẓīmi",
           "meaningUr": "عظیم",
           "meaningEn": "the great",
@@ -11199,7 +11199,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:77:1",
-          "ar": "وَجَعَلْنَا",
+          "ar": "وَجَعَلۡنَا",
           "translit": "wajaʿalnā",
           "meaningUr": "اور رکھا ہم نے",
           "meaningEn": "And We made",
@@ -11233,7 +11233,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:77:2",
-          "ar": "ذُرِّيَّتَهُۥ",
+          "ar": "ذُرِّيَّتَهٗ",
           "translit": "dhurriyyatahu",
           "meaningUr": "اس کی نسل کو",
           "meaningEn": "his offspring",
@@ -11285,7 +11285,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:77:4",
-          "ar": "ٱلْبَاقِينَ",
+          "ar": "الۡبٰقِيۡنَ  ۖ‏",
           "translit": "l-bāqīna",
           "meaningUr": "باقی رہنے والی",
           "meaningEn": "the survivors",
@@ -11322,7 +11322,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:78:1",
-          "ar": "وَتَرَكْنَا",
+          "ar": "وَتَرَكۡنَا",
           "translit": "wataraknā",
           "meaningUr": "اور چھوڑ دیا ہم نے",
           "meaningEn": "And We left",
@@ -11356,7 +11356,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:78:2",
-          "ar": "عَلَيْهِ",
+          "ar": "عَلَيۡهِ",
           "translit": "ʿalayhi",
           "meaningUr": "اس پر",
           "meaningEn": "for him",
@@ -11410,7 +11410,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:78:4",
-          "ar": "ٱلْـَٔاخِرِينَ",
+          "ar": "الۡاٰخِرِيۡنَ  ۖ‏",
           "translit": "l-ākhirīna",
           "meaningUr": "بعد والوں",
           "meaningEn": "the later generations",
@@ -11448,7 +11448,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:79:1",
-          "ar": "سَلَـٰمٌ",
+          "ar": "سَلٰمٌ",
           "translit": "salāmun",
           "meaningUr": "سلام ہے",
           "meaningEn": "Peace be",
@@ -11473,7 +11473,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:79:2",
-          "ar": "عَلَىٰ",
+          "ar": "عَلٰى",
           "translit": "ʿalā",
           "meaningUr": "پر",
           "meaningEn": "upon",
@@ -11497,7 +11497,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:79:3",
-          "ar": "نُوحٍۢ",
+          "ar": "نُوۡحٍ",
           "translit": "nūḥin",
           "meaningUr": "نوح",
           "meaningEn": "Nuh",
@@ -11545,7 +11545,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:79:5",
-          "ar": "ٱلْعَـٰلَمِينَ",
+          "ar": "الۡعٰلَمِيۡنَ‏",
           "translit": "l-ʿālamīna",
           "meaningUr": "جہان والوں",
           "meaningEn": "the worlds",
@@ -11583,7 +11583,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:80:1",
-          "ar": "إِنَّا",
+          "ar": "اِنَّا",
           "translit": "innā",
           "meaningUr": "بیشک ہم",
           "meaningEn": "Indeed, We",
@@ -11613,7 +11613,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:80:2",
-          "ar": "كَذَٰلِكَ",
+          "ar": "كَذٰلِكَ",
           "translit": "kadhālika",
           "meaningUr": "اس طرح",
           "meaningEn": "thus",
@@ -11644,7 +11644,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:80:3",
-          "ar": "نَجْزِى",
+          "ar": "نَجۡزِى",
           "translit": "najzī",
           "meaningUr": "ہم جزا دیتے ہیں",
           "meaningEn": "[We] reward",
@@ -11668,7 +11668,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:80:4",
-          "ar": "ٱلْمُحْسِنِينَ",
+          "ar": "الۡمُحۡسِنِيۡنَ‏",
           "translit": "l-muḥ'sinīna",
           "meaningUr": "احسان کرنے والوں کو",
           "meaningEn": "the good-doers",
@@ -11705,7 +11705,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:81:1",
-          "ar": "إِنَّهُۥ",
+          "ar": "اِنَّهٗ",
           "translit": "innahu",
           "meaningUr": "بیشک وہ",
           "meaningEn": "Indeed, he",
@@ -11735,7 +11735,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:81:2",
-          "ar": "مِنْ",
+          "ar": "مِنۡ",
           "translit": "min",
           "meaningUr": "میں سے تھا",
           "meaningEn": "(was) of",
@@ -11789,7 +11789,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:81:4",
-          "ar": "ٱلْمُؤْمِنِينَ",
+          "ar": "الۡمُؤۡمِنِيۡنَ‏",
           "translit": "l-mu'minīna",
           "meaningUr": "مومن",
           "meaningEn": "believing",
@@ -11849,7 +11849,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:82:2",
-          "ar": "أَغْرَقْنَا",
+          "ar": "اَغۡرَقۡنَا",
           "translit": "aghraqnā",
           "meaningUr": "غرق کیا ہم نے",
           "meaningEn": "We drowned",
@@ -11877,7 +11877,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:82:3",
-          "ar": "ٱلْـَٔاخَرِينَ",
+          "ar": "الۡاٰخَرِيۡنَ‏",
           "translit": "l-ākharīna",
           "meaningUr": "دوسروں کو",
           "meaningEn": "the others",
@@ -11914,7 +11914,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:83:1",
-          "ar": "۞ وَإِنَّ",
+          "ar": "۞ وَاِنَّ",
           "translit": "wa-inna",
           "meaningUr": "اور بیشک",
           "meaningEn": "And indeed",
@@ -11944,7 +11944,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:83:2",
-          "ar": "مِن",
+          "ar": "مِنۡ",
           "translit": "min",
           "meaningUr": "میں سے",
           "meaningEn": "among",
@@ -11968,7 +11968,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:83:3",
-          "ar": "شِيعَتِهِۦ",
+          "ar": "شِيۡعَتِهٖ",
           "translit": "shīʿatihi",
           "meaningUr": "اس کے گروہ",
           "meaningEn": "his kind",
@@ -11998,7 +11998,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:83:4",
-          "ar": "لَإِبْرَٰهِيمَ",
+          "ar": "لَاِبۡرٰهِيۡمَ​ۘ‏",
           "translit": "la-ib'rāhīma",
           "meaningUr": "البتہ ابراہیم تھے",
           "meaningEn": "(was) surely Ibrahim",
@@ -12035,7 +12035,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:84:1",
-          "ar": "إِذْ",
+          "ar": "اِذۡ",
           "translit": "idh",
           "meaningUr": "جب وہ",
           "meaningEn": "When",
@@ -12081,7 +12081,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:84:3",
-          "ar": "رَبَّهُۥ",
+          "ar": "رَبَّهٗ",
           "translit": "rabbahu",
           "meaningUr": "اپنے رب کے پاس",
           "meaningEn": "(to) his Lord",
@@ -12111,7 +12111,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:84:4",
-          "ar": "بِقَلْبٍۢ",
+          "ar": "بِقَلۡبٍ",
           "translit": "biqalbin",
           "meaningUr": "دل کے ساتھ",
           "meaningEn": "with a heart",
@@ -12142,7 +12142,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:84:5",
-          "ar": "سَلِيمٍ",
+          "ar": "سَلِيۡمٍ‏",
           "translit": "salīmin",
           "meaningUr": "سلامت",
           "meaningEn": "sound",
@@ -12174,7 +12174,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:85:1",
-          "ar": "إِذْ",
+          "ar": "اِذۡ",
           "translit": "idh",
           "meaningUr": "جب",
           "meaningEn": "When",
@@ -12220,7 +12220,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:85:3",
-          "ar": "لِأَبِيهِ",
+          "ar": "لِاَبِيۡهِ",
           "translit": "li-abīhi",
           "meaningUr": "اپنے باپ سے",
           "meaningEn": "to his father",
@@ -12257,7 +12257,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:85:4",
-          "ar": "وَقَوْمِهِۦ",
+          "ar": "وَقَوۡمِهٖ",
           "translit": "waqawmihi",
           "meaningUr": "اور اپنی قوم سے",
           "meaningEn": "and his people",
@@ -12315,7 +12315,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:85:6",
-          "ar": "تَعْبُدُونَ",
+          "ar": "تَعۡبُدُوۡنَ​ۚ‏",
           "translit": "taʿbudūna",
           "meaningUr": "تم عبادت کرتے ہو",
           "meaningEn": "you worship",
@@ -12350,7 +12350,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:86:1",
-          "ar": "أَئِفْكًا",
+          "ar": "اَٮِٕفۡكًا",
           "translit": "a-if'kan",
           "meaningUr": "کیا گھڑے ہوئے",
           "meaningEn": "Is it falsehood ",
@@ -12381,7 +12381,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:86:2",
-          "ar": "ءَالِهَةًۭ",
+          "ar": "اٰلِهَةً",
           "translit": "ālihatan",
           "meaningUr": "معبودوں کو",
           "meaningEn": "gods",
@@ -12405,7 +12405,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:86:3",
-          "ar": "دُونَ",
+          "ar": "دُوۡنَ",
           "translit": "dūna",
           "meaningUr": "سوا",
           "meaningEn": "other than",
@@ -12429,7 +12429,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:86:4",
-          "ar": "ٱللَّهِ",
+          "ar": "اللّٰهِ",
           "translit": "l-lahi",
           "meaningUr": "اللہ کے",
           "meaningEn": "Allah ",
@@ -12453,7 +12453,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:86:5",
-          "ar": "تُرِيدُونَ",
+          "ar": "تُرِيۡدُوۡنَؕ‏",
           "translit": "turīdūna",
           "meaningUr": "تم چاہتے ہو",
           "meaningEn": "(that) you desire",
@@ -12516,7 +12516,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:87:2",
-          "ar": "ظَنُّكُم",
+          "ar": "ظَنُّكُمۡ",
           "translit": "ẓannukum",
           "meaningUr": "گمان تمہارا",
           "meaningEn": "(do) you think",
@@ -12577,7 +12577,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:87:4",
-          "ar": "ٱلْعَـٰلَمِينَ",
+          "ar": "الۡعٰلَمِيۡنَ‏",
           "translit": "l-ʿālamīna",
           "meaningUr": "العالمین",
           "meaningEn": "(of) the worlds",
@@ -12643,7 +12643,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:88:2",
-          "ar": "نَظْرَةًۭ",
+          "ar": "نَظۡرَةً",
           "translit": "naẓratan",
           "meaningUr": "ایک بار دیکھنا",
           "meaningEn": "a glance",
@@ -12691,7 +12691,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:88:4",
-          "ar": "ٱلنُّجُومِ",
+          "ar": "النُّجُوۡمِۙ‏",
           "translit": "l-nujūmi",
           "meaningUr": "ستاروں کی",
           "meaningEn": "the stars",
@@ -12757,7 +12757,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:89:2",
-          "ar": "إِنِّى",
+          "ar": "اِنِّىۡ",
           "translit": "innī",
           "meaningUr": "بیشک میں",
           "meaningEn": "Indeed, I am",
@@ -12787,7 +12787,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:89:3",
-          "ar": "سَقِيمٌۭ",
+          "ar": "سَقِيۡمٌ‏",
           "translit": "saqīmun",
           "meaningUr": "بیمار ہوں",
           "meaningEn": "sick",
@@ -12819,7 +12819,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:90:1",
-          "ar": "فَتَوَلَّوْا۟",
+          "ar": "فَتَوَلَّوۡا",
           "translit": "fatawallaw",
           "meaningUr": "تو وہ چلے گئے",
           "meaningEn": "So they turned away",
@@ -12853,7 +12853,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:90:2",
-          "ar": "عَنْهُ",
+          "ar": "عَنۡهُ",
           "translit": "ʿanhu",
           "meaningUr": "اس سے",
           "meaningEn": "from him",
@@ -12883,7 +12883,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:90:3",
-          "ar": "مُدْبِرِينَ",
+          "ar": "مُدۡبِرِيۡنَ‏",
           "translit": "mud'birīna",
           "meaningUr": "پیٹھ پھیرتے ہوئے",
           "meaningEn": "departing",
@@ -12940,7 +12940,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:91:2",
-          "ar": "إِلَىٰٓ",
+          "ar": "اِلٰٓى",
           "translit": "ilā",
           "meaningUr": "طرف",
           "meaningEn": "to",
@@ -12964,7 +12964,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:91:3",
-          "ar": "ءَالِهَتِهِمْ",
+          "ar": "اٰلِهَتِهِمۡ",
           "translit": "ālihatihim",
           "meaningUr": "ان کے الٰہوں کے",
           "meaningEn": "their gods",
@@ -13022,7 +13022,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:91:5",
-          "ar": "أَلَا",
+          "ar": "اَلَا",
           "translit": "alā",
           "meaningUr": "کیا تم",
           "meaningEn": "Do not",
@@ -13052,7 +13052,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:91:6",
-          "ar": "تَأْكُلُونَ",
+          "ar": "تَاۡكُلُوۡنَ​ۚ‏",
           "translit": "takulūna",
           "meaningUr": "کھاتے نہیں ہو",
           "meaningEn": "you eat",
@@ -13109,7 +13109,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:92:2",
-          "ar": "لَكُمْ",
+          "ar": "لَـكُمۡ",
           "translit": "lakum",
           "meaningUr": "تم کو",
           "meaningEn": "for you",
@@ -13161,7 +13161,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:92:4",
-          "ar": "تَنطِقُونَ",
+          "ar": "تَنۡطِقُوۡنَ‏",
           "translit": "tanṭiqūna",
           "meaningUr": "تم بولتے  ہو",
           "meaningEn": "you speak",
@@ -13224,7 +13224,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:93:2",
-          "ar": "عَلَيْهِمْ",
+          "ar": "عَلَيۡهِمۡ",
           "translit": "ʿalayhim",
           "meaningUr": "ان پر",
           "meaningEn": "upon them",
@@ -13254,7 +13254,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:93:3",
-          "ar": "ضَرْبًۢا",
+          "ar": "ضَرۡبًۢا",
           "translit": "ḍarban",
           "meaningUr": "ضرب لگاتے ہوئے",
           "meaningEn": "striking",
@@ -13278,7 +13278,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:93:4",
-          "ar": "بِٱلْيَمِينِ",
+          "ar": "بِالۡيَمِيۡنِ‏",
           "translit": "bil-yamīni",
           "meaningUr": "دائیں ہاتھ سے",
           "meaningEn": "with the right hand",
@@ -13322,7 +13322,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:94:1",
-          "ar": "فَأَقْبَلُوٓا۟",
+          "ar": "فَاَقۡبَلُوۡۤا",
           "translit": "fa-aqbalū",
           "meaningUr": "تو وہ متوجہ ہوئے",
           "meaningEn": "Then they advanced",
@@ -13356,7 +13356,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:94:2",
-          "ar": "إِلَيْهِ",
+          "ar": "اِلَيۡهِ",
           "translit": "ilayhi",
           "meaningUr": "اس کی طرف",
           "meaningEn": "towards him",
@@ -13386,7 +13386,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:94:3",
-          "ar": "يَزِفُّونَ",
+          "ar": "يَزِفُّوۡنَ‏",
           "translit": "yaziffūna",
           "meaningUr": "دوڑتے ہوئے",
           "meaningEn": "hastening",
@@ -13443,7 +13443,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:95:2",
-          "ar": "أَتَعْبُدُونَ",
+          "ar": "اَتَعۡبُدُوۡنَ",
           "translit": "ataʿbudūna",
           "meaningUr": "کیا تم عبادت کرتے ہو",
           "meaningEn": "Do you worship",
@@ -13503,7 +13503,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:95:4",
-          "ar": "تَنْحِتُونَ",
+          "ar": "تَنۡحِتُوۡنَۙ‏",
           "translit": "tanḥitūna",
           "meaningUr": "جن کو تم تراشتے ہو",
           "meaningEn": "you carve",
@@ -13538,7 +13538,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:96:1",
-          "ar": "وَٱللَّهُ",
+          "ar": "وَاللّٰهُ",
           "translit": "wal-lahu",
           "meaningUr": "اور اللہ نے",
           "meaningEn": "While Allah",
@@ -13568,7 +13568,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:96:2",
-          "ar": "خَلَقَكُمْ",
+          "ar": "خَلَقَكُمۡ",
           "translit": "khalaqakum",
           "meaningUr": "پیدا کیا تم کو",
           "meaningEn": "created you",
@@ -13626,7 +13626,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:96:4",
-          "ar": "تَعْمَلُونَ",
+          "ar": "تَعۡمَلُوۡنَ‏",
           "translit": "taʿmalūna",
           "meaningUr": "جو تم بناتے ہو/ کرتے ہو",
           "meaningEn": "you make",
@@ -13661,7 +13661,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:97:1",
-          "ar": "قَالُوا۟",
+          "ar": "قَالُوا",
           "translit": "qālū",
           "meaningUr": "انہوں نے کہا،",
           "meaningEn": "They said",
@@ -13689,7 +13689,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:97:2",
-          "ar": "ٱبْنُوا۟",
+          "ar": "ابۡنُوۡا",
           "translit": "ib'nū",
           "meaningUr": "بناؤ",
           "meaningEn": "Build",
@@ -13717,7 +13717,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:97:3",
-          "ar": "لَهُۥ",
+          "ar": "لَهٗ",
           "translit": "lahu",
           "meaningUr": "اس کے لئے",
           "meaningEn": "for him",
@@ -13747,7 +13747,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:97:4",
-          "ar": "بُنْيَـٰنًۭا",
+          "ar": "بُنۡيَانًا",
           "translit": "bun'yānan",
           "meaningUr": "ایک عمارت",
           "meaningEn": "a structure",
@@ -13771,7 +13771,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:97:5",
-          "ar": "فَأَلْقُوهُ",
+          "ar": "فَاَلۡقُوۡهُ",
           "translit": "fa-alqūhu",
           "meaningUr": "پھر ڈالو اس کو",
           "meaningEn": "and throw him",
@@ -13835,7 +13835,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:97:7",
-          "ar": "ٱلْجَحِيمِ",
+          "ar": "الۡجَحِيۡمِ‏",
           "translit": "l-jaḥīmi",
           "meaningUr": "دہکتی آگ",
           "meaningEn": "the blazing Fire",
@@ -13873,7 +13873,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:98:1",
-          "ar": "فَأَرَادُوا۟",
+          "ar": "فَاَرَادُوۡا",
           "translit": "fa-arādū",
           "meaningUr": "تو انہوں نے ارادہ کیا",
           "meaningEn": "And they intended",
@@ -13907,7 +13907,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:98:2",
-          "ar": "بِهِۦ",
+          "ar": "بِهٖ",
           "translit": "bihi",
           "meaningUr": "اس کے ساتھ",
           "meaningEn": "for him",
@@ -13937,7 +13937,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:98:3",
-          "ar": "كَيْدًۭا",
+          "ar": "كَيۡدًا",
           "translit": "kaydan",
           "meaningUr": "چال چلنے کا",
           "meaningEn": "a plot",
@@ -13961,7 +13961,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:98:4",
-          "ar": "فَجَعَلْنَـٰهُمُ",
+          "ar": "فَجَعَلۡنٰهُمُ",
           "translit": "fajaʿalnāhumu",
           "meaningUr": "تو کردیا ہم نے ان کو",
           "meaningEn": "but We made them",
@@ -14001,7 +14001,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:98:5",
-          "ar": "ٱلْأَسْفَلِينَ",
+          "ar": "الۡاَسۡفَلِيۡنَ‏",
           "translit": "l-asfalīna",
           "meaningUr": "سب سے نچلا",
           "meaningEn": "the lowest",
@@ -14066,7 +14066,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:99:2",
-          "ar": "إِنِّى",
+          "ar": "اِنِّىۡ",
           "translit": "innī",
           "meaningUr": "بیشک میں",
           "meaningEn": "Indeed, I am",
@@ -14121,7 +14121,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:99:4",
-          "ar": "إِلَىٰ",
+          "ar": "اِلٰى",
           "translit": "ilā",
           "meaningUr": "طرف",
           "meaningEn": "to",
@@ -14145,7 +14145,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:99:5",
-          "ar": "رَبِّى",
+          "ar": "رَبِّىۡ",
           "translit": "rabbī",
           "meaningUr": "اپنے رب کی",
           "meaningEn": "my Lord",
@@ -14175,7 +14175,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:99:6",
-          "ar": "سَيَهْدِينِ",
+          "ar": "سَيَهۡدِيۡنِ‏",
           "translit": "sayahdīni",
           "meaningUr": "عنقریب وہ رہنمائی کرے گا میری",
           "meaningEn": "He will guide me",
@@ -14248,7 +14248,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:100:2",
-          "ar": "هَبْ",
+          "ar": "هَبۡ",
           "translit": "hab",
           "meaningUr": "عطا کر",
           "meaningEn": "grant",
@@ -14270,7 +14270,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:100:3",
-          "ar": "لِى",
+          "ar": "لِىۡ",
           "translit": "lī",
           "meaningUr": "مجھ کو",
           "meaningEn": "me",
@@ -14324,7 +14324,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:100:5",
-          "ar": "ٱلصَّـٰلِحِينَ",
+          "ar": "الصّٰلِحِيۡنَ‏",
           "translit": "l-ṣāliḥīna",
           "meaningUr": "صالحین میں (سے)",
           "meaningEn": "the righteous",
@@ -14362,7 +14362,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:101:1",
-          "ar": "فَبَشَّرْنَـٰهُ",
+          "ar": "فَبَشَّرۡنٰهُ",
           "translit": "fabasharnāhu",
           "meaningUr": "تو خوش خبری دی ہم نے اس کو",
           "meaningEn": "So We gave him the glad tidings",
@@ -14402,7 +14402,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:101:2",
-          "ar": "بِغُلَـٰمٍ",
+          "ar": "بِغُلٰمٍ",
           "translit": "bighulāmin",
           "meaningUr": "لڑکے کی",
           "meaningEn": "of a boy",
@@ -14433,7 +14433,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:101:3",
-          "ar": "حَلِيمٍۢ",
+          "ar": "حَلِيۡمٍ‏",
           "translit": "ḥalīmin",
           "meaningUr": "بردبار",
           "meaningEn": "forbearing",
@@ -14548,7 +14548,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:102:4",
-          "ar": "ٱلسَّعْىَ",
+          "ar": "السَّعۡىَ",
           "translit": "l-saʿya",
           "meaningUr": "دوڑ دھوپ کو/ بلوغت کی عمر کو",
           "meaningEn": "the (age of) working with him",
@@ -14600,7 +14600,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:102:6",
-          "ar": "يَـٰبُنَىَّ",
+          "ar": "يٰبُنَىَّ",
           "translit": "yābunayya",
           "meaningUr": "اے میرے بچے",
           "meaningEn": "O my son",
@@ -14637,7 +14637,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:102:7",
-          "ar": "إِنِّىٓ",
+          "ar": "اِنِّىۡۤ",
           "translit": "innī",
           "meaningUr": "بیشک میں نے",
           "meaningEn": "Indeed, I",
@@ -14667,7 +14667,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:102:8",
-          "ar": "أَرَىٰ",
+          "ar": "اَرٰى",
           "translit": "arā",
           "meaningUr": "دیکھا ہے",
           "meaningEn": "have seen",
@@ -14715,7 +14715,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:102:10",
-          "ar": "ٱلْمَنَامِ",
+          "ar": "الۡمَنَامِ",
           "translit": "l-manāmi",
           "meaningUr": "خواب",
           "meaningEn": "the dream",
@@ -14746,7 +14746,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:102:11",
-          "ar": "أَنِّىٓ",
+          "ar": "اَنِّىۡۤ",
           "translit": "annī",
           "meaningUr": "کہ میں",
           "meaningEn": "that I am",
@@ -14776,7 +14776,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:102:12",
-          "ar": "أَذْبَحُكَ",
+          "ar": "اَذۡبَحُكَ",
           "translit": "adhbaḥuka",
           "meaningUr": "میں ذبح کررہا ہوں تجھ کو",
           "meaningEn": "sacrificing you",
@@ -14806,7 +14806,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:102:13",
-          "ar": "فَٱنظُرْ",
+          "ar": "فَانْظُرۡ",
           "translit": "fa-unẓur",
           "meaningUr": "تو  دیکھ",
           "meaningEn": "so look",
@@ -14856,7 +14856,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:102:15",
-          "ar": "تَرَىٰ ۚ",
+          "ar": "تَرٰى​ؕ",
           "translit": "tarā",
           "meaningUr": "تو دیکھتا ہے/کیا تیرا خیال ہے/تیری کیا رائے ہے",
           "meaningEn": "you see",
@@ -14900,7 +14900,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:102:17",
-          "ar": "يَـٰٓأَبَتِ",
+          "ar": "يٰۤاَبَتِ",
           "translit": "yāabati",
           "meaningUr": "اے ابا جان",
           "meaningEn": "O my father",
@@ -14937,7 +14937,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:102:18",
-          "ar": "ٱفْعَلْ",
+          "ar": "افۡعَلۡ",
           "translit": "if'ʿal",
           "meaningUr": "کیجئے",
           "meaningEn": "Do",
@@ -14983,7 +14983,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:102:20",
-          "ar": "تُؤْمَرُ ۖ",
+          "ar": "تُؤۡمَرُ​",
           "translit": "tu'maru",
           "meaningUr": "آپ حکم دیئے گئے ہیں",
           "meaningEn": "you are commanded",
@@ -15007,7 +15007,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:102:21",
-          "ar": "سَتَجِدُنِىٓ",
+          "ar": "سَتَجِدُنِىۡۤ",
           "translit": "satajidunī",
           "meaningUr": "عنقریب آپ پائیں گے مجھ کو",
           "meaningEn": "You will find me",
@@ -15043,7 +15043,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:102:22",
-          "ar": "إِن",
+          "ar": "اِنۡ",
           "translit": "in",
           "meaningUr": "اگر",
           "meaningEn": "if",
@@ -15087,7 +15087,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:102:24",
-          "ar": "ٱللَّهُ",
+          "ar": "اللّٰهُ",
           "translit": "l-lahu",
           "meaningUr": "اللہ نے",
           "meaningEn": "Allah wills",
@@ -15135,7 +15135,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:102:26",
-          "ar": "ٱلصَّـٰبِرِينَ",
+          "ar": "الصّٰبِرِيۡنَ‏",
           "translit": "l-ṣābirīna",
           "meaningUr": "صبر کرنے والوں",
           "meaningEn": "the patient ones",
@@ -15173,7 +15173,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:103:1",
-          "ar": "فَلَمَّآ",
+          "ar": "فَلَمَّاۤ",
           "translit": "falammā",
           "meaningUr": "پھر جب",
           "meaningEn": "Then when",
@@ -15203,7 +15203,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:103:2",
-          "ar": "أَسْلَمَا",
+          "ar": "اَسۡلَمَا",
           "translit": "aslamā",
           "meaningUr": "وہ دونوں مطیع ہوگئے",
           "meaningEn": "both of them had submitted",
@@ -15231,7 +15231,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:103:3",
-          "ar": "وَتَلَّهُۥ",
+          "ar": "وَتَلَّهٗ",
           "translit": "watallahu",
           "meaningUr": "اور گرادیا اس کو",
           "meaningEn": "and he put him down",
@@ -15265,7 +15265,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:103:4",
-          "ar": "لِلْجَبِينِ",
+          "ar": "لِلۡجَبِيۡنِ​ۚ‏",
           "translit": "lil'jabīni",
           "meaningUr": "پیشانی کے بل",
           "meaningEn": "upon his forehead",
@@ -15309,7 +15309,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:104:1",
-          "ar": "وَنَـٰدَيْنَـٰهُ",
+          "ar": "وَنَادَيۡنٰهُ",
           "translit": "wanādaynāhu",
           "meaningUr": "اور پکارا ہم نے اس کو",
           "meaningEn": "And We called out to him",
@@ -15349,7 +15349,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:104:2",
-          "ar": "أَن",
+          "ar": "اَنۡ",
           "translit": "an",
           "meaningUr": "کہ",
           "meaningEn": "that",
@@ -15371,7 +15371,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:104:3",
-          "ar": "يَـٰٓإِبْرَٰهِيمُ",
+          "ar": "يّٰۤاِبۡرٰهِيۡمُۙ‏",
           "translit": "yāib'rāhīmu",
           "meaningUr": "اے ابراہیم",
           "meaningEn": "O Ibrahim",
@@ -15408,7 +15408,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:105:1",
-          "ar": "قَدْ",
+          "ar": "قَدۡ",
           "translit": "qad",
           "meaningUr": "تحقیق",
           "meaningEn": "Verily",
@@ -15430,7 +15430,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:105:2",
-          "ar": "صَدَّقْتَ",
+          "ar": "صَدَّقۡتَ",
           "translit": "ṣaddaqta",
           "meaningUr": "تو نے سچ کر دکھایا",
           "meaningEn": "you have fulfilled",
@@ -15458,7 +15458,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:105:3",
-          "ar": "ٱلرُّءْيَآ ۚ",
+          "ar": "الرُّءۡيَا ​ ​ۚ",
           "translit": "l-ru'yā",
           "meaningUr": "خواب کو",
           "meaningEn": "the vision",
@@ -15489,7 +15489,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:105:4",
-          "ar": "إِنَّا",
+          "ar": "اِنَّا",
           "translit": "innā",
           "meaningUr": "بیشک ہم",
           "meaningEn": "Indeed, We",
@@ -15519,7 +15519,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:105:5",
-          "ar": "كَذَٰلِكَ",
+          "ar": "كَذٰلِكَ",
           "translit": "kadhālika",
           "meaningUr": "اسی طرح",
           "meaningEn": "thus",
@@ -15550,7 +15550,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:105:6",
-          "ar": "نَجْزِى",
+          "ar": "نَجۡزِى",
           "translit": "najzī",
           "meaningUr": "ہم جزا دیتے ہیں",
           "meaningEn": "[We] reward",
@@ -15574,7 +15574,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:105:7",
-          "ar": "ٱلْمُحْسِنِينَ",
+          "ar": "الۡمُحۡسِنِيۡنَ‏",
           "translit": "l-muḥ'sinīna",
           "meaningUr": "احسان کرنے والوں کو",
           "meaningEn": "the good-doers",
@@ -15611,7 +15611,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:106:1",
-          "ar": "إِنَّ",
+          "ar": "اِنَّ",
           "translit": "inna",
           "meaningUr": "بیشک",
           "meaningEn": "Indeed",
@@ -15635,7 +15635,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:106:2",
-          "ar": "هَـٰذَا",
+          "ar": "هٰذَا",
           "translit": "hādhā",
           "meaningUr": "یہ",
           "meaningEn": "this",
@@ -15689,7 +15689,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:106:4",
-          "ar": "ٱلْبَلَـٰٓؤُا۟",
+          "ar": "الۡبَلٰٓؤُا",
           "translit": "l-balāu",
           "meaningUr": "آزمائش تھی",
           "meaningEn": "the trial",
@@ -15720,7 +15720,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:106:5",
-          "ar": "ٱلْمُبِينُ",
+          "ar": "الۡمُبِيۡنُ‏",
           "translit": "l-mubīnu",
           "meaningUr": "کھلی",
           "meaningEn": "clear",
@@ -15758,7 +15758,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:107:1",
-          "ar": "وَفَدَيْنَـٰهُ",
+          "ar": "وَفَدَيۡنٰهُ",
           "translit": "wafadaynāhu",
           "meaningUr": "اور چھڑا لیا ہم نے اس کو",
           "meaningEn": "And We ransomed him",
@@ -15798,7 +15798,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:107:2",
-          "ar": "بِذِبْحٍ",
+          "ar": "بِذِبۡحٍ",
           "translit": "bidhib'ḥin",
           "meaningUr": "ساتھ ایک قربانی کے",
           "meaningEn": "with a sacrifice",
@@ -15829,7 +15829,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:107:3",
-          "ar": "عَظِيمٍۢ",
+          "ar": "عَظِيۡمٍ‏",
           "translit": "ʿaẓīmin",
           "meaningUr": "بڑی",
           "meaningEn": "great",
@@ -15861,7 +15861,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:108:1",
-          "ar": "وَتَرَكْنَا",
+          "ar": "وَتَرَكۡنَا",
           "translit": "wataraknā",
           "meaningUr": "اور چھوڑ دیا ہم نے",
           "meaningEn": "And We left",
@@ -15895,7 +15895,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:108:2",
-          "ar": "عَلَيْهِ",
+          "ar": "عَلَيۡهِ",
           "translit": "ʿalayhi",
           "meaningUr": "اس پر",
           "meaningEn": "for him",
@@ -15949,7 +15949,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:108:4",
-          "ar": "ٱلْـَٔاخِرِينَ",
+          "ar": "الۡاٰخِرِيۡنَ​ۖ‏",
           "translit": "l-ākhirīna",
           "meaningUr": "بعد والوں",
           "meaningEn": "the later generations",
@@ -15987,7 +15987,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:109:1",
-          "ar": "سَلَـٰمٌ",
+          "ar": "سَلٰمٌ",
           "translit": "salāmun",
           "meaningUr": "سلام ہے",
           "meaningEn": "Peace be",
@@ -16012,7 +16012,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:109:2",
-          "ar": "عَلَىٰٓ",
+          "ar": "عَلٰٓى",
           "translit": "ʿalā",
           "meaningUr": "اوپر",
           "meaningEn": "on",
@@ -16036,7 +16036,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:109:3",
-          "ar": "إِبْرَٰهِيمَ",
+          "ar": "اِبۡرٰهِيۡمَ‏",
           "translit": "ib'rāhīma",
           "meaningUr": "ابراہیم کے",
           "meaningEn": "Ibrahim",
@@ -16067,7 +16067,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:110:1",
-          "ar": "كَذَٰلِكَ",
+          "ar": "كَذٰلِكَ",
           "translit": "kadhālika",
           "meaningUr": "اسی طرح",
           "meaningEn": "Thus",
@@ -16098,7 +16098,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:110:2",
-          "ar": "نَجْزِى",
+          "ar": "نَجۡزِى",
           "translit": "najzī",
           "meaningUr": "ہم بدلہ دیتے ہیں",
           "meaningEn": "We reward",
@@ -16122,7 +16122,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:110:3",
-          "ar": "ٱلْمُحْسِنِينَ",
+          "ar": "الۡمُحۡسِنِيۡنَ‏",
           "translit": "l-muḥ'sinīna",
           "meaningUr": "احسان کرنے والوں کو",
           "meaningEn": "the good-doers",
@@ -16159,7 +16159,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:111:1",
-          "ar": "إِنَّهُۥ",
+          "ar": "اِنَّهٗ",
           "translit": "innahu",
           "meaningUr": "بیشک وہ",
           "meaningEn": "Indeed, he (was)",
@@ -16189,7 +16189,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:111:2",
-          "ar": "مِنْ",
+          "ar": "مِنۡ",
           "translit": "min",
           "meaningUr": "سے",
           "meaningEn": "of",
@@ -16243,7 +16243,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:111:4",
-          "ar": "ٱلْمُؤْمِنِينَ",
+          "ar": "الۡمُؤۡمِنِيۡنَ‏",
           "translit": "l-mu'minīna",
           "meaningUr": "مومن",
           "meaningEn": "believing",
@@ -16281,7 +16281,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:112:1",
-          "ar": "وَبَشَّرْنَـٰهُ",
+          "ar": "وَبَشَّرۡنٰهُ",
           "translit": "wabasharnāhu",
           "meaningUr": "اور خوش خبری دی ہم نے اس کو",
           "meaningEn": "And We gave him glad tidings",
@@ -16321,7 +16321,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:112:2",
-          "ar": "بِإِسْحَـٰقَ",
+          "ar": "بِاِسۡحٰقَ",
           "translit": "bi-is'ḥāqa",
           "meaningUr": "ساتھ اسحاق کے",
           "meaningEn": "of Isaac",
@@ -16351,7 +16351,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:112:3",
-          "ar": "نَبِيًّۭا",
+          "ar": "نَبِيًّا",
           "translit": "nabiyyan",
           "meaningUr": "ایک نبی تھے",
           "meaningEn": "a Prophet",
@@ -16399,7 +16399,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:112:5",
-          "ar": "ٱلصَّـٰلِحِينَ",
+          "ar": "الصّٰلِحِيۡنَ‏",
           "translit": "l-ṣāliḥīna",
           "meaningUr": "نیکو کاروں میں سے",
           "meaningEn": "the righteous",
@@ -16437,7 +16437,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:113:1",
-          "ar": "وَبَـٰرَكْنَا",
+          "ar": "وَبٰرَكۡنَا",
           "translit": "wabāraknā",
           "meaningUr": "اور برکت ڈالی ہم نے",
           "meaningEn": "And We blessed",
@@ -16471,7 +16471,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:113:2",
-          "ar": "عَلَيْهِ",
+          "ar": "عَلَيۡهِ",
           "translit": "ʿalayhi",
           "meaningUr": "اس پر",
           "meaningEn": "him",
@@ -16501,7 +16501,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:113:3",
-          "ar": "وَعَلَىٰٓ",
+          "ar": "وَعَلٰٓى",
           "translit": "waʿalā",
           "meaningUr": "اور پر",
           "meaningEn": "and [on]",
@@ -16531,7 +16531,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:113:4",
-          "ar": "إِسْحَـٰقَ ۚ",
+          "ar": "اِسۡحٰقَ​ؕ",
           "translit": "is'ḥāqa",
           "meaningUr": "اسحاق",
           "meaningEn": "Isaac",
@@ -16555,7 +16555,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:113:5",
-          "ar": "وَمِن",
+          "ar": "وَ مِنۡ",
           "translit": "wamin",
           "meaningUr": "اور، سے",
           "meaningEn": "And of",
@@ -16615,7 +16615,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:113:7",
-          "ar": "مُحْسِنٌۭ",
+          "ar": "مُحۡسِنٌ",
           "translit": "muḥ'sinun",
           "meaningUr": "کوئی محسن ہے",
           "meaningEn": "(are) good-doers",
@@ -16640,7 +16640,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:113:8",
-          "ar": "وَظَالِمٌۭ",
+          "ar": "وَّظَالِمٌ",
           "translit": "waẓālimun",
           "meaningUr": "اور کوئی ظالم ہے",
           "meaningEn": "and unjust",
@@ -16671,7 +16671,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:113:9",
-          "ar": "لِّنَفْسِهِۦ",
+          "ar": "لِّنَفۡسِهٖ",
           "translit": "linafsihi",
           "meaningUr": "اپنے نفس کے لئے",
           "meaningEn": "to himself",
@@ -16708,7 +16708,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:113:10",
-          "ar": "مُبِينٌۭ",
+          "ar": "مُبِيۡنٌ​‏",
           "translit": "mubīnun",
           "meaningUr": "کھلم کھلا",
           "meaningEn": "clear",
@@ -16740,7 +16740,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:114:1",
-          "ar": "وَلَقَدْ",
+          "ar": "وَلَقَدۡ",
           "translit": "walaqad",
           "meaningUr": "اور البتہ تحقیق",
           "meaningEn": "And verily",
@@ -16804,7 +16804,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:114:3",
-          "ar": "عَلَىٰ",
+          "ar": "عَلٰى",
           "translit": "ʿalā",
           "meaningUr": "پر",
           "meaningEn": "upon",
@@ -16828,7 +16828,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:114:4",
-          "ar": "مُوسَىٰ",
+          "ar": "مُوۡسٰى",
           "translit": "mūsā",
           "meaningUr": "موسیٰ",
           "meaningEn": "Musa",
@@ -16852,7 +16852,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:114:5",
-          "ar": "وَهَـٰرُونَ",
+          "ar": "وَهٰرُوۡنَ​ۚ‏",
           "translit": "wahārūna",
           "meaningUr": "اور ہارون پر",
           "meaningEn": "and Harun",
@@ -16887,7 +16887,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:115:1",
-          "ar": "وَنَجَّيْنَـٰهُمَا",
+          "ar": "وَنَجَّيۡنٰهُمَا",
           "translit": "wanajjaynāhumā",
           "meaningUr": "اور نجات دی ہم نے ان دونوں کو",
           "meaningEn": "And We saved both of them",
@@ -16927,7 +16927,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:115:2",
-          "ar": "وَقَوْمَهُمَا",
+          "ar": "وَقَوۡمَهُمَا",
           "translit": "waqawmahumā",
           "meaningUr": "اور ان دونوں کی قوم کو",
           "meaningEn": "and their people",
@@ -16987,7 +16987,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:115:4",
-          "ar": "ٱلْكَرْبِ",
+          "ar": "الۡكَرۡبِ",
           "translit": "l-karbi",
           "meaningUr": "کرب",
           "meaningEn": "the distress",
@@ -17018,7 +17018,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:115:5",
-          "ar": "ٱلْعَظِيمِ",
+          "ar": "الۡعَظِيۡمِ​ۚ‏",
           "translit": "l-ʿaẓīmi",
           "meaningUr": "عظیم",
           "meaningEn": "the great",
@@ -17056,7 +17056,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:116:1",
-          "ar": "وَنَصَرْنَـٰهُمْ",
+          "ar": "وَنَصَرۡنٰهُمۡ",
           "translit": "wanaṣarnāhum",
           "meaningUr": "اور ہم نے مدد کی ان کی",
           "meaningEn": "And We helped them",
@@ -17096,7 +17096,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:116:2",
-          "ar": "فَكَانُوا۟",
+          "ar": "فَكَانُوۡا",
           "translit": "fakānū",
           "meaningUr": "پھر تھے",
           "meaningEn": "so they became",
@@ -17152,7 +17152,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:116:4",
-          "ar": "ٱلْغَـٰلِبِينَ",
+          "ar": "الۡغٰلِبِيۡنَ​ۚ‏",
           "translit": "l-ghālibīna",
           "meaningUr": "غالب آنے والے",
           "meaningEn": "the victors",
@@ -17189,7 +17189,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:117:1",
-          "ar": "وَءَاتَيْنَـٰهُمَا",
+          "ar": "وَاٰتَيۡنٰهُمَا",
           "translit": "waātaynāhumā",
           "meaningUr": "اور دی ہم نے ان کو",
           "meaningEn": "And We gave both of them",
@@ -17229,7 +17229,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:117:2",
-          "ar": "ٱلْكِتَـٰبَ",
+          "ar": "الۡكِتٰبَ",
           "translit": "l-kitāba",
           "meaningUr": "کتاب",
           "meaningEn": "the Book",
@@ -17259,7 +17259,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:117:3",
-          "ar": "ٱلْمُسْتَبِينَ",
+          "ar": "الۡمُسۡتَبِيۡنَ​ۚ‏",
           "translit": "l-mus'tabīna",
           "meaningUr": "روشن",
           "meaningEn": "the clear",
@@ -17296,7 +17296,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:118:1",
-          "ar": "وَهَدَيْنَـٰهُمَا",
+          "ar": "وَهَدَيۡنٰهُمَا",
           "translit": "wahadaynāhumā",
           "meaningUr": "اور ہدایت دی ہم نے ان دونوں کو",
           "meaningEn": "And We guided both of them",
@@ -17336,7 +17336,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:118:2",
-          "ar": "ٱلصِّرَٰطَ",
+          "ar": "الصِّرَاطَ",
           "translit": "l-ṣirāṭa",
           "meaningUr": "راستے کی",
           "meaningEn": "(to) the Path",
@@ -17366,7 +17366,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:118:3",
-          "ar": "ٱلْمُسْتَقِيمَ",
+          "ar": "الۡمُسۡتَقِيۡمَ​ۚ‏",
           "translit": "l-mus'taqīma",
           "meaningUr": "سیدھے",
           "meaningEn": "the Straight",
@@ -17403,7 +17403,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:119:1",
-          "ar": "وَتَرَكْنَا",
+          "ar": "وَتَرَكۡنَا",
           "translit": "wataraknā",
           "meaningUr": "اور باقی رکھا ہم نے",
           "meaningEn": "And We left",
@@ -17437,7 +17437,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:119:2",
-          "ar": "عَلَيْهِمَا",
+          "ar": "عَلَيۡهِمَا",
           "translit": "ʿalayhimā",
           "meaningUr": "ان دونوں پر (ذکر خیر)",
           "meaningEn": "for both of them",
@@ -17491,7 +17491,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:119:4",
-          "ar": "ٱلْـَٔاخِرِينَ",
+          "ar": "الۡاٰخِرِيۡنَۙ‏",
           "translit": "l-ākhirīna",
           "meaningUr": "بعد والوں",
           "meaningEn": "the later generations",
@@ -17529,7 +17529,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:120:1",
-          "ar": "سَلَـٰمٌ",
+          "ar": "سَلٰمٌ",
           "translit": "salāmun",
           "meaningUr": "سلام ہو",
           "meaningEn": "Peace be",
@@ -17554,7 +17554,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:120:2",
-          "ar": "عَلَىٰ",
+          "ar": "عَلٰى",
           "translit": "ʿalā",
           "meaningUr": "پر",
           "meaningEn": "upon",
@@ -17578,7 +17578,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:120:3",
-          "ar": "مُوسَىٰ",
+          "ar": "مُوۡسٰى",
           "translit": "mūsā",
           "meaningUr": "موسیٰ کے",
           "meaningEn": "Musa",
@@ -17602,7 +17602,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:120:4",
-          "ar": "وَهَـٰرُونَ",
+          "ar": "وَهٰرُوۡنَ‏",
           "translit": "wahārūna",
           "meaningUr": "اور ہارون کے",
           "meaningEn": "and Harun",
@@ -17637,7 +17637,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:121:1",
-          "ar": "إِنَّا",
+          "ar": "اِنَّا",
           "translit": "innā",
           "meaningUr": "یقیناً ہم",
           "meaningEn": "Indeed, We",
@@ -17667,7 +17667,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:121:2",
-          "ar": "كَذَٰلِكَ",
+          "ar": "كَذٰلِكَ",
           "translit": "kadhālika",
           "meaningUr": "اسی طرح",
           "meaningEn": "thus",
@@ -17698,7 +17698,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:121:3",
-          "ar": "نَجْزِى",
+          "ar": "نَجۡزِى",
           "translit": "najzī",
           "meaningUr": "ہم بدلہ دیتے ہیں",
           "meaningEn": "reward",
@@ -17722,7 +17722,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:121:4",
-          "ar": "ٱلْمُحْسِنِينَ",
+          "ar": "الۡمُحۡسِنِيۡنَ‏",
           "translit": "l-muḥ'sinīna",
           "meaningUr": "محسنین کو",
           "meaningEn": "the good-doers",
@@ -17759,7 +17759,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:122:1",
-          "ar": "إِنَّهُمَا",
+          "ar": "اِنَّهُمَا",
           "translit": "innahumā",
           "meaningUr": "بیشک وہ دونوں",
           "meaningEn": "Indeed, both of them",
@@ -17789,7 +17789,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:122:2",
-          "ar": "مِنْ",
+          "ar": "مِنۡ",
           "translit": "min",
           "meaningUr": "میں سے تھے",
           "meaningEn": "(were) of",
@@ -17843,7 +17843,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:122:4",
-          "ar": "ٱلْمُؤْمِنِينَ",
+          "ar": "الۡمُؤۡمِنِيۡنَ‏",
           "translit": "l-mu'minīna",
           "meaningUr": "مومن",
           "meaningEn": "believing",
@@ -17881,7 +17881,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:123:1",
-          "ar": "وَإِنَّ",
+          "ar": "وَاِنَّ",
           "translit": "wa-inna",
           "meaningUr": "اور بیشک",
           "meaningEn": "And indeed",
@@ -17911,7 +17911,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:123:2",
-          "ar": "إِلْيَاسَ",
+          "ar": "اِلۡيَاسَ",
           "translit": "il'yāsa",
           "meaningUr": "الیاس",
           "meaningEn": "Elijah",
@@ -17966,7 +17966,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:123:4",
-          "ar": "ٱلْمُرْسَلِينَ",
+          "ar": "الۡمُرۡسَلِيۡنَؕ‏",
           "translit": "l-mur'salīna",
           "meaningUr": "رسولوں (میں سے) تھے",
           "meaningEn": "the Messengers",
@@ -18005,7 +18005,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:124:1",
-          "ar": "إِذْ",
+          "ar": "اِذۡ",
           "translit": "idh",
           "meaningUr": "جب",
           "meaningEn": "When",
@@ -18051,7 +18051,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:124:3",
-          "ar": "لِقَوْمِهِۦٓ",
+          "ar": "لِقَوۡمِهٖۤ",
           "translit": "liqawmihi",
           "meaningUr": "اپنی قوم سے",
           "meaningEn": "to his people",
@@ -18088,7 +18088,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:124:4",
-          "ar": "أَلَا",
+          "ar": "اَلَا",
           "translit": "alā",
           "meaningUr": "کیا تم",
           "meaningEn": "Will not",
@@ -18118,7 +18118,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:124:5",
-          "ar": "تَتَّقُونَ",
+          "ar": "تَتَّقُوۡنَ‏",
           "translit": "tattaqūna",
           "meaningUr": "ڈرتے نہیں ہو",
           "meaningEn": "you fear",
@@ -18153,7 +18153,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:125:1",
-          "ar": "أَتَدْعُونَ",
+          "ar": "اَتَدۡعُوۡنَ",
           "translit": "atadʿūna",
           "meaningUr": "کیا تم پکارتے ہو",
           "meaningEn": "Do you call",
@@ -18189,7 +18189,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:125:2",
-          "ar": "بَعْلًۭا",
+          "ar": "بَعۡلًا",
           "translit": "baʿlan",
           "meaningUr": "بعل کو",
           "meaningEn": "Baal",
@@ -18213,7 +18213,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:125:3",
-          "ar": "وَتَذَرُونَ",
+          "ar": "وَّتَذَرُوۡنَ",
           "translit": "watadharūna",
           "meaningUr": "اور تم چھوڑ دیتے ہو",
           "meaningEn": "and you forsake",
@@ -18247,7 +18247,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:125:4",
-          "ar": "أَحْسَنَ",
+          "ar": "اَحۡسَنَ",
           "translit": "aḥsana",
           "meaningUr": "سب سے بہتر",
           "meaningEn": "(the) Best",
@@ -18269,7 +18269,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:125:5",
-          "ar": "ٱلْخَـٰلِقِينَ",
+          "ar": "الۡخٰلِقِيۡنَۙ‏",
           "translit": "l-khāliqīna",
           "meaningUr": "خالق",
           "meaningEn": "(of) Creators ",
@@ -18307,7 +18307,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:126:1",
-          "ar": "ٱللَّهَ",
+          "ar": "اللّٰهَ",
           "translit": "al-laha",
           "meaningUr": "اللہ تعالیٰ کو",
           "meaningEn": "Allah",
@@ -18329,7 +18329,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:126:2",
-          "ar": "رَبَّكُمْ",
+          "ar": "رَبَّكُمۡ",
           "translit": "rabbakum",
           "meaningUr": "، جو رب ہے تمہارا",
           "meaningEn": "your Lord",
@@ -18387,7 +18387,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:126:4",
-          "ar": "ءَابَآئِكُمُ",
+          "ar": "اٰبَآٮِٕكُمُ",
           "translit": "ābāikumu",
           "meaningUr": "تمہارے  پہلوں کا",
           "meaningEn": "(of) your forefathers",
@@ -18417,7 +18417,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:126:5",
-          "ar": "ٱلْأَوَّلِينَ",
+          "ar": "الۡاَوَّلِيۡنَ‏",
           "translit": "l-awalīna",
           "meaningUr": "تمہارے  پہلوں کا",
           "meaningEn": "(of) your forefathers",
@@ -18455,7 +18455,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:127:1",
-          "ar": "فَكَذَّبُوهُ",
+          "ar": "فَكَذَّبُوۡهُ",
           "translit": "fakadhabūhu",
           "meaningUr": "تو انہوں نے جھٹلادیا اس کو",
           "meaningEn": "But they denied him",
@@ -18495,7 +18495,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:127:2",
-          "ar": "فَإِنَّهُمْ",
+          "ar": "فَاِنَّهُمۡ",
           "translit": "fa-innahum",
           "meaningUr": "تو بیشک وہ",
           "meaningEn": "so indeed, they",
@@ -18531,7 +18531,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:127:3",
-          "ar": "لَمُحْضَرُونَ",
+          "ar": "لَمُحۡضَرُوۡنَۙ‏",
           "translit": "lamuḥ'ḍarūna",
           "meaningUr": "ضرور حاضر کئے جائیں گے",
           "meaningEn": "(will) surely be brought",
@@ -18570,7 +18570,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:128:1",
-          "ar": "إِلَّا",
+          "ar": "اِلَّا",
           "translit": "illā",
           "meaningUr": "سوائے",
           "meaningEn": "Except",
@@ -18614,7 +18614,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:128:3",
-          "ar": "ٱللَّهِ",
+          "ar": "اللّٰهِ",
           "translit": "l-lahi",
           "meaningUr": "اللہ کے",
           "meaningEn": "(of) Allah",
@@ -18638,7 +18638,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:128:4",
-          "ar": "ٱلْمُخْلَصِينَ",
+          "ar": "الۡمُخۡلَصِيۡنَ‏",
           "translit": "l-mukh'laṣīna",
           "meaningUr": "جو چنے ہوئے ہیں",
           "meaningEn": "the chosen ones",
@@ -18676,7 +18676,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:129:1",
-          "ar": "وَتَرَكْنَا",
+          "ar": "وَتَرَكۡنَا",
           "translit": "wataraknā",
           "meaningUr": "اور چھوڑا ہم نے",
           "meaningEn": "And We left",
@@ -18710,7 +18710,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:129:2",
-          "ar": "عَلَيْهِ",
+          "ar": "عَلَيۡهِ",
           "translit": "ʿalayhi",
           "meaningUr": "اس پر",
           "meaningEn": "for him",
@@ -18764,7 +18764,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:129:4",
-          "ar": "ٱلْـَٔاخِرِينَ",
+          "ar": "الۡاٰخِرِيۡنَۙ‏",
           "translit": "l-ākhirīna",
           "meaningUr": "بعد والوں",
           "meaningEn": "the later generations",
@@ -18802,7 +18802,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:130:1",
-          "ar": "سَلَـٰمٌ",
+          "ar": "سَلٰمٌ",
           "translit": "salāmun",
           "meaningUr": "سلام ہو",
           "meaningEn": "Peace be",
@@ -18827,7 +18827,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:130:2",
-          "ar": "عَلَىٰٓ",
+          "ar": "عَلٰٓى",
           "translit": "ʿalā",
           "meaningUr": "اوپر",
           "meaningEn": "upon",
@@ -18851,7 +18851,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:130:3",
-          "ar": "إِلْ يَاسِينَ",
+          "ar": "اِلۡ يَاسِيۡنَ‏",
           "translit": "il yāsīna",
           "meaningUr": "الیاسین کے",
           "meaningEn": "Elijah",
@@ -18882,7 +18882,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:131:1",
-          "ar": "إِنَّا",
+          "ar": "اِنَّا",
           "translit": "innā",
           "meaningUr": "بیشک ہم",
           "meaningEn": "Indeed, We",
@@ -18912,7 +18912,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:131:2",
-          "ar": "كَذَٰلِكَ",
+          "ar": "كَذٰلِكَ",
           "translit": "kadhālika",
           "meaningUr": "اسی طرح",
           "meaningEn": "thus",
@@ -18943,7 +18943,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:131:3",
-          "ar": "نَجْزِى",
+          "ar": "نَجۡزِى",
           "translit": "najzī",
           "meaningUr": "ہم بدلہ دیتے ہیں",
           "meaningEn": "reward",
@@ -18967,7 +18967,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:131:4",
-          "ar": "ٱلْمُحْسِنِينَ",
+          "ar": "الۡمُحۡسِنِيۡنَ‏",
           "translit": "l-muḥ'sinīna",
           "meaningUr": "محسنین کو",
           "meaningEn": "the good-doers",
@@ -19004,7 +19004,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:132:1",
-          "ar": "إِنَّهُۥ",
+          "ar": "اِنَّهٗ",
           "translit": "innahu",
           "meaningUr": "بیشک وہ",
           "meaningEn": "Indeed, he (was)",
@@ -19034,7 +19034,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:132:2",
-          "ar": "مِنْ",
+          "ar": "مِنۡ",
           "translit": "min",
           "meaningUr": "میں سے تھے",
           "meaningEn": "of",
@@ -19088,7 +19088,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:132:4",
-          "ar": "ٱلْمُؤْمِنِينَ",
+          "ar": "الۡمُؤۡمِنِيۡنَ‏",
           "translit": "l-mu'minīna",
           "meaningUr": "مومن",
           "meaningEn": "believing",
@@ -19126,7 +19126,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:133:1",
-          "ar": "وَإِنَّ",
+          "ar": "وَاِنَّ",
           "translit": "wa-inna",
           "meaningUr": "اور بیشک",
           "meaningEn": "And indeed",
@@ -19156,7 +19156,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:133:2",
-          "ar": "لُوطًۭا",
+          "ar": "لُوۡطًا",
           "translit": "lūṭan",
           "meaningUr": "لوط",
           "meaningEn": "Lut",
@@ -19209,7 +19209,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:133:4",
-          "ar": "ٱلْمُرْسَلِينَ",
+          "ar": "الۡمُرۡسَلِيۡنَؕ‏",
           "translit": "l-mur'salīna",
           "meaningUr": "رسولوں (میں سے) تھے",
           "meaningEn": "the Messengers",
@@ -19248,7 +19248,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:134:1",
-          "ar": "إِذْ",
+          "ar": "اِذۡ",
           "translit": "idh",
           "meaningUr": "جب",
           "meaningEn": "When",
@@ -19272,7 +19272,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:134:2",
-          "ar": "نَجَّيْنَـٰهُ",
+          "ar": "نَجَّيۡنٰهُ",
           "translit": "najjaynāhu",
           "meaningUr": "نجات دی ہم نے اس کو",
           "meaningEn": "We saved him",
@@ -19306,7 +19306,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:134:3",
-          "ar": "وَأَهْلَهُۥٓ",
+          "ar": "وَاَهۡلَهٗۤ",
           "translit": "wa-ahlahu",
           "meaningUr": "اور اس کے گھر نے اس کو",
           "meaningEn": "and his family",
@@ -19342,7 +19342,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:134:4",
-          "ar": "أَجْمَعِينَ",
+          "ar": "اَجۡمَعِيۡنَۙ‏",
           "translit": "ajmaʿīna",
           "meaningUr": "سب کے سب کو",
           "meaningEn": "all",
@@ -19371,7 +19371,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:135:1",
-          "ar": "إِلَّا",
+          "ar": "اِلَّا",
           "translit": "illā",
           "meaningUr": "مگر",
           "meaningEn": "Except",
@@ -19393,7 +19393,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:135:2",
-          "ar": "عَجُوزًۭا",
+          "ar": "عَجُوۡزًا",
           "translit": "ʿajūzan",
           "meaningUr": "ایک بڑھیا",
           "meaningEn": "an old woman",
@@ -19441,7 +19441,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:135:4",
-          "ar": "ٱلْغَـٰبِرِينَ",
+          "ar": "الۡغٰبِرِيۡنَ‏",
           "translit": "l-ghābirīna",
           "meaningUr": "جو پیچھے رہ جانے والوں",
           "meaningEn": "those who remained behind",
@@ -19501,7 +19501,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:136:2",
-          "ar": "دَمَّرْنَا",
+          "ar": "دَمَّرۡنَا",
           "translit": "dammarnā",
           "meaningUr": "تباہ کردیا ہم نے",
           "meaningEn": "We destroyed",
@@ -19529,7 +19529,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:136:3",
-          "ar": "ٱلْـَٔاخَرِينَ",
+          "ar": "الۡاٰخَرِيۡنَ‏",
           "translit": "l-ākharīna",
           "meaningUr": "دوسروں کو",
           "meaningEn": "the others",
@@ -19566,7 +19566,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:137:1",
-          "ar": "وَإِنَّكُمْ",
+          "ar": "وَاِنَّكُمۡ",
           "translit": "wa-innakum",
           "meaningUr": "اور بیشک تم",
           "meaningEn": "And indeed, you",
@@ -19602,7 +19602,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:137:2",
-          "ar": "لَتَمُرُّونَ",
+          "ar": "لَتَمُرُّوۡنَ",
           "translit": "latamurrūna",
           "meaningUr": "البتہ تم گزرتے ہو",
           "meaningEn": "surely pass",
@@ -19638,7 +19638,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:137:3",
-          "ar": "عَلَيْهِم",
+          "ar": "عَلَيۡهِمۡ",
           "translit": "ʿalayhim",
           "meaningUr": "ان پر",
           "meaningEn": "by them",
@@ -19668,7 +19668,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:137:4",
-          "ar": "مُّصْبِحِينَ",
+          "ar": "مُّصۡبِحِيۡنَۙ‏",
           "translit": "muṣ'biḥīna",
           "meaningUr": "صبح کرتے ہوئے/ صبح صبح",
           "meaningEn": "(in the) morning",
@@ -19697,7 +19697,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:138:1",
-          "ar": "وَبِٱلَّيْلِ ۗ",
+          "ar": "وَبِالَّيۡلِ​ؕ",
           "translit": "wabi-al-layli",
           "meaningUr": "اور رات کو",
           "meaningEn": "And at night",
@@ -19740,7 +19740,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:138:2",
-          "ar": "أَفَلَا",
+          "ar": "اَفَلَا",
           "translit": "afalā",
           "meaningUr": "کیا تم",
           "meaningEn": "Then will not",
@@ -19776,7 +19776,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:138:3",
-          "ar": "تَعْقِلُونَ",
+          "ar": "تَعۡقِلُوۡنَ​‏",
           "translit": "taʿqilūna",
           "meaningUr": "عقل نہیں رکھتے ہو",
           "meaningEn": "you use reason",
@@ -19811,7 +19811,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:139:1",
-          "ar": "وَإِنَّ",
+          "ar": "وَاِنَّ",
           "translit": "wa-inna",
           "meaningUr": "اور بیشک",
           "meaningEn": "And indeed",
@@ -19841,7 +19841,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:139:2",
-          "ar": "يُونُسَ",
+          "ar": "يُوۡنُسَ",
           "translit": "yūnusa",
           "meaningUr": "یونس",
           "meaningEn": "Yunus",
@@ -19896,7 +19896,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:139:4",
-          "ar": "ٱلْمُرْسَلِينَ",
+          "ar": "الۡمُرۡسَلِيۡنَؕ‏",
           "translit": "l-mur'salīna",
           "meaningUr": "رسولوں",
           "meaningEn": "the Messengers",
@@ -19935,7 +19935,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:140:1",
-          "ar": "إِذْ",
+          "ar": "اِذۡ",
           "translit": "idh",
           "meaningUr": "جب وہ",
           "meaningEn": "When",
@@ -19959,7 +19959,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:140:2",
-          "ar": "أَبَقَ",
+          "ar": "اَبَقَ",
           "translit": "abaqa",
           "meaningUr": "بھاگ گئے",
           "meaningEn": "he ran away",
@@ -19981,7 +19981,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:140:3",
-          "ar": "إِلَى",
+          "ar": "اِلَى",
           "translit": "ilā",
           "meaningUr": "طرف",
           "meaningEn": "to",
@@ -20005,7 +20005,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:140:4",
-          "ar": "ٱلْفُلْكِ",
+          "ar": "الۡفُلۡكِ",
           "translit": "l-ful'ki",
           "meaningUr": "کشتی کی",
           "meaningEn": "the ship",
@@ -20036,7 +20036,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:140:5",
-          "ar": "ٱلْمَشْحُونِ",
+          "ar": "الۡمَشۡحُوۡنِۙ‏",
           "translit": "l-mashḥūni",
           "meaningUr": "جو بھری ہوئی تھی",
           "meaningEn": "laden",
@@ -20155,7 +20155,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:141:4",
-          "ar": "ٱلْمُدْحَضِينَ",
+          "ar": "الۡمُدۡحَضِيۡنَ​ۚ‏",
           "translit": "l-mud'ḥaḍīna",
           "meaningUr": "پھسلائے جانے والوں/ مغلوب ہونے والوں",
           "meaningEn": "the losers",
@@ -20194,7 +20194,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:142:1",
-          "ar": "فَٱلْتَقَمَهُ",
+          "ar": "فَالۡتَقَمَهُ",
           "translit": "fal-taqamahu",
           "meaningUr": "تو لقمہ بنالیا اس کا",
           "meaningEn": "Then swallowed him",
@@ -20228,7 +20228,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:142:2",
-          "ar": "ٱلْحُوتُ",
+          "ar": "الۡحُوۡتُ",
           "translit": "l-ḥūtu",
           "meaningUr": "مچھلی نے",
           "meaningEn": "the fish",
@@ -20287,7 +20287,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:142:4",
-          "ar": "مُلِيمٌۭ",
+          "ar": "مُلِيۡمٌ‏",
           "translit": "mulīmun",
           "meaningUr": "ملامت کرنے والے تھے (خود کو)",
           "meaningEn": "(was) blameworthy",
@@ -20319,7 +20319,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:143:1",
-          "ar": "فَلَوْلَآ",
+          "ar": "فَلَوۡلَاۤ",
           "translit": "falawlā",
           "meaningUr": "پھر اگر نہ ہوتا ایسا",
           "meaningEn": "And if not",
@@ -20347,7 +20347,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:143:2",
-          "ar": "أَنَّهُۥ",
+          "ar": "اَنَّهٗ",
           "translit": "annahu",
           "meaningUr": "بیشک",
           "meaningEn": "that he",
@@ -20423,7 +20423,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:143:5",
-          "ar": "ٱلْمُسَبِّحِينَ",
+          "ar": "الۡمُسَبِّحِيۡنَۙ‏",
           "translit": "l-musabiḥīna",
           "meaningUr": "تسبیح کرنے والوں",
           "meaningEn": "those who glorify",
@@ -20491,7 +20491,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:144:2",
-          "ar": "فِى",
+          "ar": "فِىۡ",
           "translit": "fī",
           "meaningUr": "میں (مچھلی کے)",
           "meaningEn": "in",
@@ -20515,7 +20515,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:144:3",
-          "ar": "بَطْنِهِۦٓ",
+          "ar": "بَطۡنِهٖۤ",
           "translit": "baṭnihi",
           "meaningUr": "اس کے پیٹ",
           "meaningEn": "its belly",
@@ -20545,7 +20545,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:144:4",
-          "ar": "إِلَىٰ",
+          "ar": "اِلٰى",
           "translit": "ilā",
           "meaningUr": "تک",
           "meaningEn": "until",
@@ -20569,7 +20569,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:144:5",
-          "ar": "يَوْمِ",
+          "ar": "يَوۡمِ",
           "translit": "yawmi",
           "meaningUr": "اس دن",
           "meaningEn": "the Day",
@@ -20593,7 +20593,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:144:6",
-          "ar": "يُبْعَثُونَ",
+          "ar": "يُبۡعَثُوۡنَ​ۚ‏",
           "translit": "yub'ʿathūna",
           "meaningUr": "جب سب اٹھائے جائیں گے",
           "meaningEn": "they are resurrected",
@@ -20630,7 +20630,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:145:1",
-          "ar": "۞ فَنَبَذْنَـٰهُ",
+          "ar": "۞ فَنَبَذۡنٰهُ",
           "translit": "fanabadhnāhu",
           "meaningUr": "تو ہم نے پھینک دیا اس کو",
           "meaningEn": "But We cast him",
@@ -20670,7 +20670,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:145:2",
-          "ar": "بِٱلْعَرَآءِ",
+          "ar": "بِالۡعَرَآءِ",
           "translit": "bil-ʿarāi",
           "meaningUr": "چٹیل  زمین پر",
           "meaningEn": "onto the open shore",
@@ -20735,7 +20735,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:145:4",
-          "ar": "سَقِيمٌۭ",
+          "ar": "سَقِيۡمٌ​ۚ‏",
           "translit": "saqīmun",
           "meaningUr": "بیمار تھے/کمزور تھے/ناتواں تھے/علیل تھے/مضمحل تھے",
           "meaningEn": "(was) ill",
@@ -20767,7 +20767,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:146:1",
-          "ar": "وَأَنۢبَتْنَا",
+          "ar": "وَاَنۡۢبَتۡنَا",
           "translit": "wa-anbatnā",
           "meaningUr": "اور اگائی ہم نے",
           "meaningEn": "And We caused to grow",
@@ -20801,7 +20801,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:146:2",
-          "ar": "عَلَيْهِ",
+          "ar": "عَلَيۡهِ",
           "translit": "ʿalayhi",
           "meaningUr": "اس پر",
           "meaningEn": "over him",
@@ -20831,7 +20831,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:146:3",
-          "ar": "شَجَرَةًۭ",
+          "ar": "شَجَرَةً",
           "translit": "shajaratan",
           "meaningUr": "ایک بیل/ ایک درخت",
           "meaningEn": "a plant",
@@ -20855,7 +20855,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:146:4",
-          "ar": "مِّن",
+          "ar": "مِّنۡ",
           "translit": "min",
           "meaningUr": "میں سے",
           "meaningEn": "of",
@@ -20879,7 +20879,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:146:5",
-          "ar": "يَقْطِينٍۢ",
+          "ar": "يَّقۡطِيۡنٍ​ۚ‏",
           "translit": "yaqṭīnin",
           "meaningUr": "کدو کی/بیل دار/ بیل",
           "meaningEn": "gourd",
@@ -20911,7 +20911,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:147:1",
-          "ar": "وَأَرْسَلْنَـٰهُ",
+          "ar": "وَاَرۡسَلۡنٰهُ",
           "translit": "wa-arsalnāhu",
           "meaningUr": "اور بھیجا ہم نے اس کو",
           "meaningEn": "And We sent him",
@@ -20951,7 +20951,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:147:2",
-          "ar": "إِلَىٰ",
+          "ar": "اِلٰى",
           "translit": "ilā",
           "meaningUr": "طرف",
           "meaningEn": "to",
@@ -20975,7 +20975,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:147:3",
-          "ar": "مِا۟ئَةِ",
+          "ar": "مِائَةِ",
           "translit": "mi-ati",
           "meaningUr": "سو",
           "meaningEn": "a hundred",
@@ -20999,7 +20999,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:147:4",
-          "ar": "أَلْفٍ",
+          "ar": "اَلۡفٍ",
           "translit": "alfin",
           "meaningUr": "ہزار کے (ایک لاکھ)",
           "meaningEn": "thousand",
@@ -21024,7 +21024,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:147:5",
-          "ar": "أَوْ",
+          "ar": "اَوۡ",
           "translit": "aw",
           "meaningUr": "یا",
           "meaningEn": "or",
@@ -21046,7 +21046,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:147:6",
-          "ar": "يَزِيدُونَ",
+          "ar": "يَزِيۡدُوۡنَ​ۚ‏",
           "translit": "yazīdūna",
           "meaningUr": "زیادہ",
           "meaningEn": "more",
@@ -21081,7 +21081,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:148:1",
-          "ar": "فَـَٔامَنُوا۟",
+          "ar": "فَاٰمَنُوۡا",
           "translit": "faāmanū",
           "meaningUr": "تو وہ ایمان لے آئے",
           "meaningEn": "And they believed",
@@ -21115,7 +21115,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:148:2",
-          "ar": "فَمَتَّعْنَـٰهُمْ",
+          "ar": "فَمَتَّعۡنٰهُمۡ",
           "translit": "famattaʿnāhum",
           "meaningUr": "تو ہم نے فائدہ دیا ان کو",
           "meaningEn": "so We gave them enjoyment",
@@ -21155,7 +21155,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:148:3",
-          "ar": "إِلَىٰ",
+          "ar": "اِلٰى",
           "translit": "ilā",
           "meaningUr": "تک",
           "meaningEn": "for",
@@ -21179,7 +21179,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:148:4",
-          "ar": "حِينٍۢ",
+          "ar": "حِيۡنٍؕ‏",
           "translit": "ḥīnin",
           "meaningUr": "ایک وقت",
           "meaningEn": "a while",
@@ -21211,7 +21211,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:149:1",
-          "ar": "فَٱسْتَفْتِهِمْ",
+          "ar": "فَاسۡتَفۡتِهِمۡ",
           "translit": "fa-is'taftihim",
           "meaningUr": "پس پوچھو ان سے",
           "meaningEn": "Then ask them",
@@ -21245,7 +21245,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:149:2",
-          "ar": "أَلِرَبِّكَ",
+          "ar": "اَلِرَبِّكَ",
           "translit": "alirabbika",
           "meaningUr": "کیا تیرے رب کے لئے",
           "meaningEn": "Does your Lord",
@@ -21289,7 +21289,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:149:3",
-          "ar": "ٱلْبَنَاتُ",
+          "ar": "الۡبَنَاتُ",
           "translit": "l-banātu",
           "meaningUr": "بیٹیاں ہیں",
           "meaningEn": "(have) daughters",
@@ -21356,7 +21356,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:149:5",
-          "ar": "ٱلْبَنُونَ",
+          "ar": "الۡبَنُوۡنَۙ‏",
           "translit": "l-banūna",
           "meaningUr": "بیٹے",
           "meaningEn": "(are) sons",
@@ -21394,7 +21394,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:150:1",
-          "ar": "أَمْ",
+          "ar": "اَمۡ",
           "translit": "am",
           "meaningUr": "یا",
           "meaningEn": "Or",
@@ -21416,7 +21416,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:150:2",
-          "ar": "خَلَقْنَا",
+          "ar": "خَلَقۡنَا",
           "translit": "khalaqnā",
           "meaningUr": "بنایا ہم نے",
           "meaningEn": "did We create",
@@ -21444,7 +21444,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:150:3",
-          "ar": "ٱلْمَلَـٰٓئِكَةَ",
+          "ar": "الۡمَلٰٓٮِٕكَةَ",
           "translit": "l-malāikata",
           "meaningUr": "فرشتوں کو",
           "meaningEn": "the Angels",
@@ -21474,7 +21474,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:150:4",
-          "ar": "إِنَـٰثًۭا",
+          "ar": "اِنَاثًا",
           "translit": "ināthan",
           "meaningUr": "عورتیں",
           "meaningEn": "females",
@@ -21498,7 +21498,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:150:5",
-          "ar": "وَهُمْ",
+          "ar": "وَّهُمۡ",
           "translit": "wahum",
           "meaningUr": "اور وہ",
           "meaningEn": "while they",
@@ -21526,7 +21526,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:150:6",
-          "ar": "شَـٰهِدُونَ",
+          "ar": "شٰهِدُوۡنَ‏",
           "translit": "shāhidūna",
           "meaningUr": "گواہ ہیں",
           "meaningEn": "(were) witnesses",
@@ -21557,7 +21557,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:151:1",
-          "ar": "أَلَآ",
+          "ar": "اَلَاۤ",
           "translit": "alā",
           "meaningUr": "خبردار بیشک",
           "meaningEn": "No doubt",
@@ -21579,7 +21579,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:151:2",
-          "ar": "إِنَّهُم",
+          "ar": "اِنَّهُمۡ",
           "translit": "innahum",
           "meaningUr": "وہ",
           "meaningEn": "indeed, they",
@@ -21609,7 +21609,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:151:3",
-          "ar": "مِّنْ",
+          "ar": "مِّنۡ",
           "translit": "min",
           "meaningUr": "سے",
           "meaningEn": "of",
@@ -21633,7 +21633,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:151:4",
-          "ar": "إِفْكِهِمْ",
+          "ar": "اِفۡكِهِمۡ",
           "translit": "if'kihim",
           "meaningUr": "اپنے جھوٹ",
           "meaningEn": "their falsehood",
@@ -21663,7 +21663,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:151:5",
-          "ar": "لَيَقُولُونَ",
+          "ar": "لَيَقُوۡلُوۡنَۙ‏",
           "translit": "layaqūlūna",
           "meaningUr": "البتہ وہ کہتے ہیں",
           "meaningEn": "[they] say",
@@ -21728,7 +21728,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:152:2",
-          "ar": "ٱللَّهُ",
+          "ar": "اللّٰهُۙ",
           "translit": "l-lahu",
           "meaningUr": "اللہ نے",
           "meaningEn": "Allah has begotten",
@@ -21752,7 +21752,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:152:3",
-          "ar": "وَإِنَّهُمْ",
+          "ar": "وَاِنَّهُمۡ",
           "translit": "wa-innahum",
           "meaningUr": "اور بیشک وہ",
           "meaningEn": "and indeed, they",
@@ -21788,7 +21788,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:152:4",
-          "ar": "لَكَـٰذِبُونَ",
+          "ar": "لَـكٰذِبُوۡنَ‏",
           "translit": "lakādhibūna",
           "meaningUr": "البتہ جھوٹے ہیں",
           "meaningEn": "surely (are) liars",
@@ -21826,7 +21826,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:153:1",
-          "ar": "أَصْطَفَى",
+          "ar": "اَصۡطَفَى",
           "translit": "aṣṭafā",
           "meaningUr": "کیا اس نے چن لیا",
           "meaningEn": "Has He chosen",
@@ -21856,7 +21856,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:153:2",
-          "ar": "ٱلْبَنَاتِ",
+          "ar": "الۡبَنَاتِ",
           "translit": "l-banāti",
           "meaningUr": "بیٹیوں کو",
           "meaningEn": "[the] daughters",
@@ -21911,7 +21911,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:153:4",
-          "ar": "ٱلْبَنِينَ",
+          "ar": "الۡبَنِيۡنَؕ‏",
           "translit": "l-banīna",
           "meaningUr": "بیٹوں",
           "meaningEn": "sons",
@@ -21971,7 +21971,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:154:2",
-          "ar": "لَكُمْ",
+          "ar": "لَـكُمۡ",
           "translit": "lakum",
           "meaningUr": "تم کو",
           "meaningEn": "What is with you",
@@ -22001,7 +22001,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:154:3",
-          "ar": "كَيْفَ",
+          "ar": "كَيۡفَ",
           "translit": "kayfa",
           "meaningUr": "کیسے",
           "meaningEn": "How",
@@ -22023,7 +22023,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:154:4",
-          "ar": "تَحْكُمُونَ",
+          "ar": "تَحۡكُمُوۡنَ‏",
           "translit": "taḥkumūna",
           "meaningUr": "تم فیصلے کرتے ہو",
           "meaningEn": "you judge",
@@ -22058,7 +22058,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:155:1",
-          "ar": "أَفَلَا",
+          "ar": "اَفَلَا",
           "translit": "afalā",
           "meaningUr": "کیا بھلا نہیں",
           "meaningEn": "Then will not",
@@ -22094,7 +22094,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:155:2",
-          "ar": "تَذَكَّرُونَ",
+          "ar": "تَذَكَّرُوۡنَ​ۚ‏",
           "translit": "tadhakkarūna",
           "meaningUr": "تم نصیحت پکڑو گے",
           "meaningEn": "you pay heed",
@@ -22129,7 +22129,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:156:1",
-          "ar": "أَمْ",
+          "ar": "اَمۡ",
           "translit": "am",
           "meaningUr": "یا",
           "meaningEn": "Or",
@@ -22151,7 +22151,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:156:2",
-          "ar": "لَكُمْ",
+          "ar": "لَـكُمۡ",
           "translit": "lakum",
           "meaningUr": "تمہارے لئے",
           "meaningEn": "(is) for you",
@@ -22181,7 +22181,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:156:3",
-          "ar": "سُلْطَـٰنٌۭ",
+          "ar": "سُلۡطٰنٌ",
           "translit": "sul'ṭānun",
           "meaningUr": "کوئی دلیل ہے",
           "meaningEn": "an authority",
@@ -22206,7 +22206,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:156:4",
-          "ar": "مُّبِينٌۭ",
+          "ar": "مُّبِيۡنٌۙ‏",
           "translit": "mubīnun",
           "meaningUr": "کھلی",
           "meaningEn": "clear",
@@ -22238,7 +22238,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:157:1",
-          "ar": "فَأْتُوا۟",
+          "ar": "فَاۡتُوۡا",
           "translit": "fatū",
           "meaningUr": "پس لے آؤ",
           "meaningEn": "Then bring",
@@ -22272,7 +22272,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:157:2",
-          "ar": "بِكِتَـٰبِكُمْ",
+          "ar": "بِكِتٰبِكُمۡ",
           "translit": "bikitābikum",
           "meaningUr": "اپنی کتاب کو",
           "meaningEn": "your book",
@@ -22309,7 +22309,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:157:3",
-          "ar": "إِن",
+          "ar": "اِنۡ",
           "translit": "in",
           "meaningUr": "اگر",
           "meaningEn": "if",
@@ -22331,7 +22331,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:157:4",
-          "ar": "كُنتُمْ",
+          "ar": "كُنۡتُمۡ",
           "translit": "kuntum",
           "meaningUr": "ہو تم",
           "meaningEn": "you are",
@@ -22359,7 +22359,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:157:5",
-          "ar": "صَـٰدِقِينَ",
+          "ar": "صٰدِقِيۡنَ‏",
           "translit": "ṣādiqīna",
           "meaningUr": "سچے",
           "meaningEn": "truthful",
@@ -22388,7 +22388,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:158:1",
-          "ar": "وَجَعَلُوا۟",
+          "ar": "وَجَعَلُوۡا",
           "translit": "wajaʿalū",
           "meaningUr": "اور انہوں نے بنا رکھا ہے",
           "meaningEn": "And they have made",
@@ -22422,7 +22422,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:158:2",
-          "ar": "بَيْنَهُۥ",
+          "ar": "بَيۡنَهٗ",
           "translit": "baynahu",
           "meaningUr": "اس کے درمیان",
           "meaningEn": "between Him",
@@ -22453,7 +22453,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:158:3",
-          "ar": "وَبَيْنَ",
+          "ar": "وَبَيۡنَ",
           "translit": "wabayna",
           "meaningUr": "اور  درمیان",
           "meaningEn": "and between",
@@ -22483,7 +22483,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:158:4",
-          "ar": "ٱلْجِنَّةِ",
+          "ar": "الۡجِنَّةِ",
           "translit": "l-jinati",
           "meaningUr": "جنوں کے",
           "meaningEn": "the jinn",
@@ -22514,7 +22514,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:158:5",
-          "ar": "نَسَبًۭا ۚ",
+          "ar": "نَسَبًا ؕ​",
           "translit": "nasaban",
           "meaningUr": "ایک ناطہ/ رشتہ",
           "meaningEn": "a relationship",
@@ -22538,7 +22538,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:158:6",
-          "ar": "وَلَقَدْ",
+          "ar": "وَلَقَدۡ",
           "translit": "walaqad",
           "meaningUr": "اور البتہ تحقیق",
           "meaningEn": "but certainly",
@@ -22596,7 +22596,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:158:8",
-          "ar": "ٱلْجِنَّةُ",
+          "ar": "الۡجِنَّةُ",
           "translit": "l-jinatu",
           "meaningUr": "جنوں نے",
           "meaningEn": "the jinn",
@@ -22627,7 +22627,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:158:9",
-          "ar": "إِنَّهُمْ",
+          "ar": "اِنَّهُمۡ",
           "translit": "innahum",
           "meaningUr": "بیشک وہ",
           "meaningEn": "that they",
@@ -22657,7 +22657,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:158:10",
-          "ar": "لَمُحْضَرُونَ",
+          "ar": "لَمُحۡضَرُوۡنَۙ‏",
           "translit": "lamuḥ'ḍarūna",
           "meaningUr": "حاضر کئے جائیں گے",
           "meaningEn": "(will) surely be brought",
@@ -22696,7 +22696,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:159:1",
-          "ar": "سُبْحَـٰنَ",
+          "ar": "سُبۡحٰنَ",
           "translit": "sub'ḥāna",
           "meaningUr": "پاک ہے",
           "meaningEn": "Glory be",
@@ -22718,7 +22718,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:159:2",
-          "ar": "ٱللَّهِ",
+          "ar": "اللّٰهِ",
           "translit": "l-lahi",
           "meaningUr": "اللہ",
           "meaningEn": "(to) Allah",
@@ -22766,7 +22766,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:159:4",
-          "ar": "يَصِفُونَ",
+          "ar": "يَصِفُوۡنَۙ‏",
           "translit": "yaṣifūna",
           "meaningUr": "بیان کرتے ہیں",
           "meaningEn": "they attribute",
@@ -22801,7 +22801,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:160:1",
-          "ar": "إِلَّا",
+          "ar": "اِلَّا",
           "translit": "illā",
           "meaningUr": "سوائے",
           "meaningEn": "Except",
@@ -22845,7 +22845,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:160:3",
-          "ar": "ٱللَّهِ",
+          "ar": "اللّٰهِ",
           "translit": "l-lahi",
           "meaningUr": "اللہ کے",
           "meaningEn": "(of) Allah",
@@ -22869,7 +22869,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:160:4",
-          "ar": "ٱلْمُخْلَصِينَ",
+          "ar": "الۡمُخۡلَصِيۡنَ‏",
           "translit": "l-mukh'laṣīna",
           "meaningUr": "جو چنے ہوئے ہیں",
           "meaningEn": "the chosen",
@@ -22907,7 +22907,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:161:1",
-          "ar": "فَإِنَّكُمْ",
+          "ar": "فَاِنَّكُمۡ",
           "translit": "fa-innakum",
           "meaningUr": "پس بیشک تم سب",
           "meaningEn": "So indeed, you",
@@ -22973,7 +22973,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:161:3",
-          "ar": "تَعْبُدُونَ",
+          "ar": "تَعۡبُدُوۡنَۙ‏",
           "translit": "taʿbudūna",
           "meaningUr": "تم عبادت کرتے ہو",
           "meaningEn": "you worship",
@@ -23008,7 +23008,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:162:1",
-          "ar": "مَآ",
+          "ar": "مَاۤ",
           "translit": "mā",
           "meaningUr": "نہیں",
           "meaningEn": "Not",
@@ -23030,7 +23030,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:162:2",
-          "ar": "أَنتُمْ",
+          "ar": "اَنۡـتُمۡ",
           "translit": "antum",
           "meaningUr": "تم",
           "meaningEn": "you",
@@ -23052,7 +23052,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:162:3",
-          "ar": "عَلَيْهِ",
+          "ar": "عَلَيۡهِ",
           "translit": "ʿalayhi",
           "meaningUr": "اس کے",
           "meaningEn": "from Him",
@@ -23082,7 +23082,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:162:4",
-          "ar": "بِفَـٰتِنِينَ",
+          "ar": "بِفٰتِنِيۡنَۙ‏",
           "translit": "bifātinīna",
           "meaningUr": "خلاف بہکانے والے",
           "meaningEn": "can tempt away (anyone)",
@@ -23119,7 +23119,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:163:1",
-          "ar": "إِلَّا",
+          "ar": "اِلَّا",
           "translit": "illā",
           "meaningUr": "مگر",
           "meaningEn": "Except",
@@ -23141,7 +23141,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:163:2",
-          "ar": "مَنْ",
+          "ar": "مَنۡ",
           "translit": "man",
           "meaningUr": "اس کو جو ہے،",
           "meaningEn": "who",
@@ -23211,7 +23211,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:163:5",
-          "ar": "ٱلْجَحِيمِ",
+          "ar": "الۡجَحِيۡمِ‏",
           "translit": "l-jaḥīmi",
           "meaningUr": "جہنم میں",
           "meaningEn": "(in) the Hellfire",
@@ -23277,7 +23277,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:164:2",
-          "ar": "مِنَّآ",
+          "ar": "مِنَّاۤ",
           "translit": "minnā",
           "meaningUr": "ہم میں سے کوئی",
           "meaningEn": "among us",
@@ -23307,7 +23307,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:164:3",
-          "ar": "إِلَّا",
+          "ar": "اِلَّا",
           "translit": "illā",
           "meaningUr": "مگر",
           "meaningEn": "except",
@@ -23329,7 +23329,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:164:4",
-          "ar": "لَهُۥ",
+          "ar": "لَهٗ",
           "translit": "lahu",
           "meaningUr": "اس کے لئے",
           "meaningEn": "for him",
@@ -23359,7 +23359,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:164:5",
-          "ar": "مَقَامٌۭ",
+          "ar": "مَقَامٌ",
           "translit": "maqāmun",
           "meaningUr": "مقام ہے/ جگہ ہے",
           "meaningEn": "(is) a position",
@@ -23384,7 +23384,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:164:6",
-          "ar": "مَّعْلُومٌۭ",
+          "ar": "مَّعۡلُوۡمٌۙ‏",
           "translit": "maʿlūmun",
           "meaningUr": "معلوم",
           "meaningEn": "known",
@@ -23417,7 +23417,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:165:1",
-          "ar": "وَإِنَّا",
+          "ar": "وَّاِنَّا",
           "translit": "wa-innā",
           "meaningUr": "اور بیشک ہم",
           "meaningEn": "And indeed, we",
@@ -23453,7 +23453,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:165:2",
-          "ar": "لَنَحْنُ",
+          "ar": "لَـنَحۡنُ",
           "translit": "lanaḥnu",
           "meaningUr": "البتہ ہم",
           "meaningEn": "surely, [we]",
@@ -23483,7 +23483,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:165:3",
-          "ar": "ٱلصَّآفُّونَ",
+          "ar": "الصَّآفُّوۡنَ​ۚ‏",
           "translit": "l-ṣāfūna",
           "meaningUr": "صف بنانے والے ہیں",
           "meaningEn": "stand in rows",
@@ -23521,7 +23521,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:166:1",
-          "ar": "وَإِنَّا",
+          "ar": "وَاِنَّا",
           "translit": "wa-innā",
           "meaningUr": "اور بیشک ہم",
           "meaningEn": "And indeed, we",
@@ -23557,7 +23557,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:166:2",
-          "ar": "لَنَحْنُ",
+          "ar": "لَـنَحۡنُ",
           "translit": "lanaḥnu",
           "meaningUr": "البتہ ہم ہی",
           "meaningEn": "surely, [we]",
@@ -23587,7 +23587,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:166:3",
-          "ar": "ٱلْمُسَبِّحُونَ",
+          "ar": "الۡمُسَبِّحُوۡنَ‏",
           "translit": "l-musabiḥūna",
           "meaningUr": "تسبیح کرنے والے ہیں",
           "meaningEn": "glorify (Allah)",
@@ -23625,7 +23625,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:167:1",
-          "ar": "وَإِن",
+          "ar": "وَاِنۡ",
           "translit": "wa-in",
           "meaningUr": "اور بیشک",
           "meaningEn": "And indeed",
@@ -23653,7 +23653,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:167:2",
-          "ar": "كَانُوا۟",
+          "ar": "كَانُوۡا",
           "translit": "kānū",
           "meaningUr": "تھے وہ",
           "meaningEn": "they used to",
@@ -23681,7 +23681,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:167:3",
-          "ar": "لَيَقُولُونَ",
+          "ar": "لَيَقُوۡلُوۡنَۙ‏",
           "translit": "layaqūlūna",
           "meaningUr": "البتہ کہتے",
           "meaningEn": "say",
@@ -23724,7 +23724,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:168:1",
-          "ar": "لَوْ",
+          "ar": "لَوۡ",
           "translit": "law",
           "meaningUr": "کاش",
           "meaningEn": "If",
@@ -23746,7 +23746,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:168:2",
-          "ar": "أَنَّ",
+          "ar": "اَنَّ",
           "translit": "anna",
           "meaningUr": "بیشک",
           "meaningEn": "that",
@@ -23770,7 +23770,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:168:3",
-          "ar": "عِندَنَا",
+          "ar": "عِنۡدَنَا",
           "translit": "ʿindanā",
           "meaningUr": "ہمارے پاس",
           "meaningEn": "we had",
@@ -23801,7 +23801,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:168:4",
-          "ar": "ذِكْرًۭا",
+          "ar": "ذِكۡرًا",
           "translit": "dhik'ran",
           "meaningUr": "نصیحت ہوتی/ ذکر ہوتا",
           "meaningEn": "a reminder",
@@ -23849,7 +23849,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:168:6",
-          "ar": "ٱلْأَوَّلِينَ",
+          "ar": "الۡاَوَّلِيۡنَۙ‏",
           "translit": "l-awalīna",
           "meaningUr": "پہلوں",
           "meaningEn": "the former (people)",
@@ -23887,7 +23887,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:169:1",
-          "ar": "لَكُنَّا",
+          "ar": "لَـكُنَّا",
           "translit": "lakunnā",
           "meaningUr": "البتہ ہوتے ہم",
           "meaningEn": "Certainly, we (would) have been",
@@ -23945,7 +23945,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:169:3",
-          "ar": "ٱللَّهِ",
+          "ar": "اللّٰهِ",
           "translit": "l-lahi",
           "meaningUr": "اللہ کے",
           "meaningEn": "(of) Allah",
@@ -23969,7 +23969,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:169:4",
-          "ar": "ٱلْمُخْلَصِينَ",
+          "ar": "الۡمُخۡلَصِيۡنَ‏",
           "translit": "l-mukh'laṣīna",
           "meaningUr": "چنے ہوئے",
           "meaningEn": "the chosen",
@@ -24007,7 +24007,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:170:1",
-          "ar": "فَكَفَرُوا۟",
+          "ar": "فَكَفَرُوۡا",
           "translit": "fakafarū",
           "meaningUr": "تو انہوں نے کفر کیا",
           "meaningEn": "But they disbelieved",
@@ -24041,7 +24041,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:170:2",
-          "ar": "بِهِۦ ۖ",
+          "ar": "بِهٖ​",
           "translit": "bihi",
           "meaningUr": "ساتھ اس کے",
           "meaningEn": "in it",
@@ -24071,7 +24071,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:170:3",
-          "ar": "فَسَوْفَ",
+          "ar": "فَسَوۡفَ",
           "translit": "fasawfa",
           "meaningUr": "تو عنقریب وہ",
           "meaningEn": "so soon",
@@ -24099,7 +24099,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:170:4",
-          "ar": "يَعْلَمُونَ",
+          "ar": "يَعۡلَمُوۡنَ‏",
           "translit": "yaʿlamūna",
           "meaningUr": "جان لیں گے",
           "meaningEn": "they will know",
@@ -24134,7 +24134,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:171:1",
-          "ar": "وَلَقَدْ",
+          "ar": "وَلَقَدۡ",
           "translit": "walaqad",
           "meaningUr": "اور البتہ تحقیق",
           "meaningEn": "And verily",
@@ -24170,7 +24170,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:171:2",
-          "ar": "سَبَقَتْ",
+          "ar": "سَبَقَتۡ",
           "translit": "sabaqat",
           "meaningUr": "پہلے گزر چکی ہے",
           "meaningEn": "has preceded",
@@ -24260,7 +24260,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:171:5",
-          "ar": "ٱلْمُرْسَلِينَ",
+          "ar": "الۡمُرۡسَلِيۡنَ ​ۖ​ۚ‏",
           "translit": "l-mur'salīna",
           "meaningUr": "جو بھیجے گئے",
           "meaningEn": "the Messengers",
@@ -24299,7 +24299,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:172:1",
-          "ar": "إِنَّهُمْ",
+          "ar": "اِنَّهُمۡ",
           "translit": "innahum",
           "meaningUr": "بیشک وہ",
           "meaningEn": "Indeed they",
@@ -24359,7 +24359,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:172:3",
-          "ar": "ٱلْمَنصُورُونَ",
+          "ar": "الۡمَنۡصُوۡرُوۡنَ ‏",
           "translit": "l-manṣūrūna",
           "meaningUr": "مدد دیئے جانے والے ہیں",
           "meaningEn": "(would be) the victorious",
@@ -24398,7 +24398,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:173:1",
-          "ar": "وَإِنَّ",
+          "ar": "وَاِنَّ",
           "translit": "wa-inna",
           "meaningUr": "اور بیشک",
           "meaningEn": "And indeed",
@@ -24428,7 +24428,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:173:2",
-          "ar": "جُندَنَا",
+          "ar": "جُنۡدَنَا",
           "translit": "jundanā",
           "meaningUr": "لشکر ہمارا/ فوج ہماری",
           "meaningEn": "Our host",
@@ -24488,7 +24488,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:173:4",
-          "ar": "ٱلْغَـٰلِبُونَ",
+          "ar": "الۡغٰلِبُوۡنَ‏",
           "translit": "l-ghālibūna",
           "meaningUr": "غالب آنے والے ہیں",
           "meaningEn": "(will be) those who overcome",
@@ -24554,7 +24554,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:174:2",
-          "ar": "عَنْهُمْ",
+          "ar": "عَنۡهُمۡ",
           "translit": "ʿanhum",
           "meaningUr": "ان سے",
           "meaningEn": "from them",
@@ -24584,7 +24584,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:174:3",
-          "ar": "حَتَّىٰ",
+          "ar": "حَتّٰى",
           "translit": "ḥattā",
           "meaningUr": "ایک خاص",
           "meaningEn": "until",
@@ -24608,7 +24608,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:174:4",
-          "ar": "حِينٍۢ",
+          "ar": "حِيۡنٍۙ‏",
           "translit": "ḥīnin",
           "meaningUr": "وقت تک",
           "meaningEn": "a time",
@@ -24640,7 +24640,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:175:1",
-          "ar": "وَأَبْصِرْهُمْ",
+          "ar": "وَاَبۡصِرۡهُمۡ",
           "translit": "wa-abṣir'hum",
           "meaningUr": "اور دیکھو ان کو",
           "meaningEn": "And see them",
@@ -24674,7 +24674,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:175:2",
-          "ar": "فَسَوْفَ",
+          "ar": "فَسَوۡفَ",
           "translit": "fasawfa",
           "meaningUr": "تو عنقریب",
           "meaningEn": "so soon",
@@ -24702,7 +24702,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:175:3",
-          "ar": "يُبْصِرُونَ",
+          "ar": "يُبۡصِرُوۡنَ‏",
           "translit": "yub'ṣirūna",
           "meaningUr": "وہ بھی دیکھیں گے",
           "meaningEn": "they will see",
@@ -24737,7 +24737,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:176:1",
-          "ar": "أَفَبِعَذَابِنَا",
+          "ar": "اَفَبِعَذَابِنَا",
           "translit": "afabiʿadhābinā",
           "meaningUr": "کیا بھلا ساتھ ہمارے عذاب کے",
           "meaningEn": "Then is (it) for Our punishment",
@@ -24787,7 +24787,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:176:2",
-          "ar": "يَسْتَعْجِلُونَ",
+          "ar": "يَسۡتَعۡجِلُوۡنَ‏",
           "translit": "yastaʿjilūna",
           "meaningUr": "وہ جلدی مچا رہے ہیں",
           "meaningEn": "they hasten",
@@ -24822,7 +24822,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:177:1",
-          "ar": "فَإِذَا",
+          "ar": "فَاِذَا",
           "translit": "fa-idhā",
           "meaningUr": "پھر جب",
           "meaningEn": "But when",
@@ -24874,7 +24874,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:177:3",
-          "ar": "بِسَاحَتِهِمْ",
+          "ar": "بِسَاحَتِهِمۡ",
           "translit": "bisāḥatihim",
           "meaningUr": "ان کے صحن میں/ ان کے اپنے گھر میں",
           "meaningEn": "in their territory",
@@ -24963,7 +24963,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:177:6",
-          "ar": "ٱلْمُنذَرِينَ",
+          "ar": "الۡمُنۡذَرِيۡنَ‏",
           "translit": "l-mundharīna",
           "meaningUr": "ڈرائے جانے والوں کی",
           "meaningEn": "(for) those who were warned",
@@ -25030,7 +25030,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:178:2",
-          "ar": "عَنْهُمْ",
+          "ar": "عَنۡهُمۡ",
           "translit": "ʿanhum",
           "meaningUr": "ان سے",
           "meaningEn": "from them",
@@ -25060,7 +25060,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:178:3",
-          "ar": "حَتَّىٰ",
+          "ar": "حَتّٰى",
           "translit": "ḥattā",
           "meaningUr": "تک",
           "meaningEn": "for",
@@ -25084,7 +25084,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:178:4",
-          "ar": "حِينٍۢ",
+          "ar": "حِيۡنٍۙ‏",
           "translit": "ḥīnin",
           "meaningUr": "ایک وقت",
           "meaningEn": "a time",
@@ -25116,7 +25116,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:179:1",
-          "ar": "وَأَبْصِرْ",
+          "ar": "وَّاَبۡصِرۡ",
           "translit": "wa-abṣir",
           "meaningUr": "اور دیکھتے رہو",
           "meaningEn": "And see",
@@ -25144,7 +25144,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:179:2",
-          "ar": "فَسَوْفَ",
+          "ar": "فَسَوۡفَ",
           "translit": "fasawfa",
           "meaningUr": "تو عنقریب",
           "meaningEn": "so soon",
@@ -25172,7 +25172,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:179:3",
-          "ar": "يُبْصِرُونَ",
+          "ar": "يُبۡصِرُوۡنَ‏",
           "translit": "yub'ṣirūna",
           "meaningUr": "وہ بھی دیکھیں گے",
           "meaningEn": "they will see",
@@ -25207,7 +25207,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:180:1",
-          "ar": "سُبْحَـٰنَ",
+          "ar": "سُبۡحٰنَ",
           "translit": "sub'ḥāna",
           "meaningUr": "پاک ہے",
           "meaningEn": "Glory",
@@ -25283,7 +25283,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:180:4",
-          "ar": "ٱلْعِزَّةِ",
+          "ar": "الۡعِزَّةِ",
           "translit": "l-ʿizati",
           "meaningUr": "عزت کا",
           "meaningEn": "(of) Honor",
@@ -25338,7 +25338,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:180:6",
-          "ar": "يَصِفُونَ",
+          "ar": "يَصِفُوۡنَ​ۚ‏",
           "translit": "yaṣifūna",
           "meaningUr": "جو یہ لوگ بنا رہے ہیں",
           "meaningEn": "they attribute",
@@ -25373,7 +25373,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:181:1",
-          "ar": "وَسَلَـٰمٌ",
+          "ar": "وَسَلٰمٌ",
           "translit": "wasalāmun",
           "meaningUr": "اور سلام ہے",
           "meaningEn": "And peace be",
@@ -25428,7 +25428,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:181:3",
-          "ar": "ٱلْمُرْسَلِينَ",
+          "ar": "الۡمُرۡسَلِيۡنَ​ۚ‏",
           "translit": "l-mur'salīna",
           "meaningUr": "سب رسولوں",
           "meaningEn": "the Messengers",
@@ -25467,7 +25467,7 @@ window.MUTALAA.registerSurah(37, {
       "words": [
         {
           "id": "37:182:1",
-          "ar": "وَٱلْحَمْدُ",
+          "ar": "وَالۡحَمۡدُ",
           "translit": "wal-ḥamdu",
           "meaningUr": "اور سب تعریف",
           "meaningEn": "And all praise",
@@ -25504,7 +25504,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:182:2",
-          "ar": "لِلَّهِ",
+          "ar": "لِلّٰهِ",
           "translit": "lillahi",
           "meaningUr": "اللہ",
           "meaningEn": "(be) to Allah",
@@ -25558,7 +25558,7 @@ window.MUTALAA.registerSurah(37, {
         },
         {
           "id": "37:182:4",
-          "ar": "ٱلْعَـٰلَمِينَ",
+          "ar": "الۡعٰلَمِيۡنَ​‏",
           "translit": "l-ʿālamīna",
           "meaningUr": "العالمین کے لئے ہے",
           "meaningEn": "(of) the worlds",
@@ -25589,5 +25589,6 @@ window.MUTALAA.registerSurah(37, {
         }
       ]
     }
-  ]
+  ],
+  "script": "IndoPak"
 });

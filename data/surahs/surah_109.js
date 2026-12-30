@@ -1,4 +1,3 @@
-// Mutala'a (Ver.Kalam) — Surah 109: Al-Kafirun Grammar Pack (Batch 2B)
 window.MUTALAA.registerSurah(109, {
   "surahNumber": 109,
   "nameAr": "الكافرون",
@@ -17,7 +16,7 @@ window.MUTALAA.registerSurah(109, {
       "words": [
         {
           "id": "109:1:1",
-          "ar": "قُلْ",
+          "ar": "قُلۡ",
           "translit": "qul",
           "meaningUr": "آپ کہہ دیجیے",
           "meaningEn": "Say",
@@ -41,7 +40,7 @@ window.MUTALAA.registerSurah(109, {
         },
         {
           "id": "109:1:2",
-          "ar": "يَٰٓأَيُّهَا",
+          "ar": "يٰۤاَيُّهَا",
           "translit": "yā ayyuhā",
           "meaningUr": "اے (وہ لوگو جو…)",
           "meaningEn": "O (you who are)",
@@ -77,7 +76,7 @@ window.MUTALAA.registerSurah(109, {
         },
         {
           "id": "109:1:3",
-          "ar": "الْكَافِرُونَ",
+          "ar": "الۡكٰفِرُوۡنَۙ‏",
           "translit": "al-kāfirūna",
           "meaningUr": "کافرو / حق کا انکار کرنے والو!",
           "meaningEn": "the disbelievers",
@@ -122,7 +121,7 @@ window.MUTALAA.registerSurah(109, {
       "words": [
         {
           "id": "109:2:1",
-          "ar": "لَا",
+          "ar": "لَاۤ",
           "translit": "lā",
           "meaningUr": "نہیں",
           "meaningEn": "Not",
@@ -146,7 +145,7 @@ window.MUTALAA.registerSurah(109, {
         },
         {
           "id": "109:2:2",
-          "ar": "أَعْبُدُ",
+          "ar": "اَعۡبُدُ",
           "translit": "aʿbudu",
           "meaningUr": "میں عبادت کرتا ہوں",
           "meaningEn": "I worship",
@@ -201,7 +200,7 @@ window.MUTALAA.registerSurah(109, {
         },
         {
           "id": "109:2:4",
-          "ar": "تَعْبُدُونَ",
+          "ar": "تَعۡبُدُوۡنَۙ‏",
           "translit": "taʿbudūna",
           "meaningUr": "تم سب پوجتے ہو",
           "meaningEn": "you (all) worship",
@@ -250,7 +249,7 @@ window.MUTALAA.registerSurah(109, {
       "words": [
         {
           "id": "109:3:1",
-          "ar": "وَلَا",
+          "ar": "وَلَاۤ",
           "translit": "wa-lā",
           "meaningUr": "اور نہ",
           "meaningEn": "And not / Nor",
@@ -280,7 +279,7 @@ window.MUTALAA.registerSurah(109, {
         },
         {
           "id": "109:3:2",
-          "ar": "أَنتُمْ",
+          "ar": "اَنۡـتُمۡ",
           "translit": "antum",
           "meaningUr": "تم سب",
           "meaningEn": "you (all)",
@@ -304,7 +303,7 @@ window.MUTALAA.registerSurah(109, {
         },
         {
           "id": "109:3:3",
-          "ar": "عَابِدُونَ",
+          "ar": "عٰبِدُوۡنَ",
           "translit": "ʿābidūna",
           "meaningUr": "عبادت کرنے والے",
           "meaningEn": "worshippers",
@@ -335,7 +334,7 @@ window.MUTALAA.registerSurah(109, {
         },
         {
           "id": "109:3:4",
-          "ar": "مَا",
+          "ar": "مَاۤ",
           "translit": "mā",
           "meaningUr": "اس کی جس کی (یا جس طریقے سے)",
           "meaningEn": "what / the One whom",
@@ -359,7 +358,7 @@ window.MUTALAA.registerSurah(109, {
         },
         {
           "id": "109:3:5",
-          "ar": "أَعْبُدُ",
+          "ar": "اَعۡبُدُ​ ۚ‏",
           "translit": "aʿbudu",
           "meaningUr": "میں عبادت کرتا ہوں",
           "meaningEn": "I worship",
@@ -397,7 +396,7 @@ window.MUTALAA.registerSurah(109, {
       "words": [
         {
           "id": "109:4:1",
-          "ar": "وَلَا",
+          "ar": "وَلَاۤ",
           "translit": "wa-lā",
           "meaningUr": "اور نہ",
           "meaningEn": "And not / Nor",
@@ -427,7 +426,7 @@ window.MUTALAA.registerSurah(109, {
         },
         {
           "id": "109:4:2",
-          "ar": "أَنَا",
+          "ar": "اَنَا",
           "translit": "ana",
           "meaningUr": "میں",
           "meaningEn": "I",
@@ -476,7 +475,7 @@ window.MUTALAA.registerSurah(109, {
         },
         {
           "id": "109:4:4",
-          "ar": "مَّا",
+          "ar": "مَّا",
           "translit": "mā",
           "meaningUr": "اس کی جو",
           "meaningEn": "of what",
@@ -500,7 +499,7 @@ window.MUTALAA.registerSurah(109, {
         },
         {
           "id": "109:4:5",
-          "ar": "عَبَدتُّمْ",
+          "ar": "عَبَدۡتُّمۡۙ‏",
           "translit": "ʿabattum",
           "meaningUr": "تم سب پوجتے رہے ہو / تم نے پوجا",
           "meaningEn": "you (all) worshipped",
@@ -537,7 +536,7 @@ window.MUTALAA.registerSurah(109, {
       "words": [
         {
           "id": "109:5:1",
-          "ar": "وَلَا",
+          "ar": "وَ",
           "translit": "wa-lā",
           "meaningUr": "اور نہ",
           "meaningEn": "And not / Nor",
@@ -567,7 +566,7 @@ window.MUTALAA.registerSurah(109, {
         },
         {
           "id": "109:5:2",
-          "ar": "أَنتُمْ",
+          "ar": "لَاۤ",
           "translit": "antum",
           "meaningUr": "تم سب",
           "meaningEn": "you (all)",
@@ -591,7 +590,7 @@ window.MUTALAA.registerSurah(109, {
         },
         {
           "id": "109:5:3",
-          "ar": "عَابِدُونَ",
+          "ar": "اَنۡـتُمۡ",
           "translit": "ʿābidūna",
           "meaningUr": "عبادت کرنے والے",
           "meaningEn": "worshippers",
@@ -622,7 +621,7 @@ window.MUTALAA.registerSurah(109, {
         },
         {
           "id": "109:5:4",
-          "ar": "مَا",
+          "ar": "عٰبِدُوۡنَ",
           "translit": "mā",
           "meaningUr": "اس کی جس کی",
           "meaningEn": "what / whom",
@@ -646,7 +645,7 @@ window.MUTALAA.registerSurah(109, {
         },
         {
           "id": "109:5:5",
-          "ar": "أَعْبُدُ",
+          "ar": "مَاۤ اَعۡبُدُ ؕ‏",
           "translit": "aʿbudu",
           "meaningUr": "میں عبادت کرتا ہوں",
           "meaningEn": "I worship",
@@ -684,7 +683,7 @@ window.MUTALAA.registerSurah(109, {
       "words": [
         {
           "id": "109:6:1",
-          "ar": "لَكُمْ",
+          "ar": "لَـكُمۡ",
           "translit": "lakum",
           "meaningUr": "تمہارے لیے ہے",
           "meaningEn": "For you",
@@ -715,7 +714,7 @@ window.MUTALAA.registerSurah(109, {
         },
         {
           "id": "109:6:2",
-          "ar": "دِينُكُمْ",
+          "ar": "دِيۡنُكُمۡ",
           "translit": "dīnukum",
           "meaningUr": "تمہارا دین (اور اس کا انجام)",
           "meaningEn": "your religion",
@@ -746,7 +745,7 @@ window.MUTALAA.registerSurah(109, {
         },
         {
           "id": "109:6:3",
-          "ar": "وَلِيَ",
+          "ar": "وَلِىَ",
           "translit": "wa-liya",
           "meaningUr": "اور میرے لیے ہے",
           "meaningEn": "and for me",
@@ -783,7 +782,7 @@ window.MUTALAA.registerSurah(109, {
         },
         {
           "id": "109:6:4",
-          "ar": "دِينِ",
+          "ar": "دِيۡنِ‏",
           "translit": "dīni",
           "meaningUr": "میرا دین",
           "meaningEn": "my religion",
@@ -808,5 +807,6 @@ window.MUTALAA.registerSurah(109, {
         }
       ]
     }
-  ]
+  ],
+  "script": "IndoPak"
 });

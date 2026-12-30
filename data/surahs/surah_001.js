@@ -1,4 +1,3 @@
-// Mutala'a (Ver.Kalam) — Surah 001: Al-Fatihah Grammar Pack
 window.MUTALAA.registerSurah(1, {
   "surahNumber": 1,
   "nameAr": "الفاتحة",
@@ -17,7 +16,7 @@ window.MUTALAA.registerSurah(1, {
       "words": [
         {
           "id": "1:1:1",
-          "ar": "بِسْمِ",
+          "ar": "بِسۡمِ",
           "translit": "bismi",
           "meaningUr": "نام کے ساتھ / نام سے",
           "meaningEn": "In the name of",
@@ -48,7 +47,7 @@ window.MUTALAA.registerSurah(1, {
         },
         {
           "id": "1:1:2",
-          "ar": "اللَّهِ",
+          "ar": "اللهِ",
           "translit": "Allāhi",
           "meaningUr": "اللہ کے",
           "meaningEn": "of Allah",
@@ -72,7 +71,7 @@ window.MUTALAA.registerSurah(1, {
         },
         {
           "id": "1:1:3",
-          "ar": "الرَّحْمَٰنِ",
+          "ar": "الرَّحۡمٰنِ",
           "translit": "ar-Raḥmāni",
           "meaningUr": "بے حد مہربان",
           "meaningEn": "The Entirely Merciful",
@@ -103,7 +102,7 @@ window.MUTALAA.registerSurah(1, {
         },
         {
           "id": "1:1:4",
-          "ar": "الرَّحِيمِ",
+          "ar": "الرَّحِيۡمِ",
           "translit": "ar-Raḥīmi",
           "meaningUr": "نہایت رحم فرمانے والا",
           "meaningEn": "The Especially Merciful",
@@ -141,7 +140,7 @@ window.MUTALAA.registerSurah(1, {
       "words": [
         {
           "id": "1:2:1",
-          "ar": "الْحَمْدُ",
+          "ar": "اَلۡحَمۡدُ",
           "translit": "al-ḥamdu",
           "meaningUr": "تمام تعریف اور شکر",
           "meaningEn": "All praise and thanks",
@@ -172,7 +171,7 @@ window.MUTALAA.registerSurah(1, {
         },
         {
           "id": "1:2:2",
-          "ar": "لِلَّهِ",
+          "ar": "لِلّٰهِ",
           "translit": "lillāhi",
           "meaningUr": "اللہ ہی کے لیے ہے",
           "meaningEn": "is for Allah",
@@ -203,7 +202,7 @@ window.MUTALAA.registerSurah(1, {
         },
         {
           "id": "1:2:3",
-          "ar": "رَبِّ",
+          "ar": "رَبِّ",
           "translit": "rabbi",
           "meaningUr": "پروردگار / پالنے والا",
           "meaningEn": "Lord / Sustainer",
@@ -228,7 +227,7 @@ window.MUTALAA.registerSurah(1, {
         },
         {
           "id": "1:2:4",
-          "ar": "الْعَالَمِينَ",
+          "ar": "الۡعٰلَمِيۡنَۙ‏",
           "translit": "al-ʿālamīna",
           "meaningUr": "تمام جہانوں کا",
           "meaningEn": "of all the worlds",
@@ -272,7 +271,7 @@ window.MUTALAA.registerSurah(1, {
       "words": [
         {
           "id": "1:3:1",
-          "ar": "الرَّحْمَٰنِ",
+          "ar": "الرَّحۡمٰنِ",
           "translit": "ar-Raḥmāni",
           "meaningUr": "بے حد مہربان",
           "meaningEn": "The Entirely Merciful",
@@ -303,7 +302,7 @@ window.MUTALAA.registerSurah(1, {
         },
         {
           "id": "1:3:2",
-          "ar": "الرَّحِيمِ",
+          "ar": "الرَّحِيۡمِۙ‏",
           "translit": "ar-Raḥīmi",
           "meaningUr": "نہایت رحم فرمانے والا",
           "meaningEn": "The Especially Merciful",
@@ -341,7 +340,7 @@ window.MUTALAA.registerSurah(1, {
       "words": [
         {
           "id": "1:4:1",
-          "ar": "مَالِكِ",
+          "ar": "مٰلِكِ",
           "translit": "māliki",
           "meaningUr": "مالک",
           "meaningEn": "Master / Sovereign",
@@ -366,7 +365,7 @@ window.MUTALAA.registerSurah(1, {
         },
         {
           "id": "1:4:2",
-          "ar": "يَوْمِ",
+          "ar": "يَوۡمِ",
           "translit": "yawmi",
           "meaningUr": "دن کا",
           "meaningEn": "of the Day",
@@ -390,7 +389,7 @@ window.MUTALAA.registerSurah(1, {
         },
         {
           "id": "1:4:3",
-          "ar": "الدِّينِ",
+          "ar": "الدِّيۡنِؕ‏",
           "translit": "ad-dīni",
           "meaningUr": "بدلے / جزا و سزا کے",
           "meaningEn": "of Judgment / Recompense",
@@ -428,7 +427,7 @@ window.MUTALAA.registerSurah(1, {
       "words": [
         {
           "id": "1:5:1",
-          "ar": "إِيَّاكَ",
+          "ar": "اِيَّاكَ",
           "translit": "iyyāka",
           "meaningUr": "صرف تیری ہی / تجھ ہی کو",
           "meaningEn": "You alone",
@@ -458,7 +457,7 @@ window.MUTALAA.registerSurah(1, {
         },
         {
           "id": "1:5:2",
-          "ar": "نَعْبُدُ",
+          "ar": "نَعۡبُدُ",
           "translit": "naʿbudu",
           "meaningUr": "ہم عبادت کرتے ہیں",
           "meaningEn": "we worship",
@@ -489,7 +488,7 @@ window.MUTALAA.registerSurah(1, {
         },
         {
           "id": "1:5:3",
-          "ar": "وَإِيَّاكَ",
+          "ar": "وَاِيَّاكَ",
           "translit": "wa-iyyāka",
           "meaningUr": "اور صرف تجھ ہی سے",
           "meaningEn": "and You alone",
@@ -519,7 +518,7 @@ window.MUTALAA.registerSurah(1, {
         },
         {
           "id": "1:5:4",
-          "ar": "نَسْتَعِينُ",
+          "ar": "نَسۡتَعِيۡنُؕ‏",
           "translit": "nastaʿīnu",
           "meaningUr": "ہم مدد مانگتے ہیں",
           "meaningEn": "we seek help",
@@ -562,7 +561,7 @@ window.MUTALAA.registerSurah(1, {
       "words": [
         {
           "id": "1:6:1",
-          "ar": "اهْدِنَا",
+          "ar": "اِهۡدِنَا",
           "translit": "ihdinā",
           "meaningUr": "ہمیں ہدایت دے / راستہ دکھا",
           "meaningEn": "Guide us",
@@ -592,7 +591,7 @@ window.MUTALAA.registerSurah(1, {
         },
         {
           "id": "1:6:2",
-          "ar": "الصِّرَاطَ",
+          "ar": "الصِّرَاطَ",
           "translit": "aṣ-ṣirāṭa",
           "meaningUr": "راستے کی طرف / راستہ",
           "meaningEn": "the path",
@@ -623,7 +622,7 @@ window.MUTALAA.registerSurah(1, {
         },
         {
           "id": "1:6:3",
-          "ar": "الْمُسْتَقِيمَ",
+          "ar": "الۡمُسۡتَقِيۡمَۙ‏",
           "translit": "al-mustaqīma",
           "meaningUr": "سیدھا / بالکل درست",
           "meaningEn": "the straight",
@@ -685,7 +684,7 @@ window.MUTALAA.registerSurah(1, {
         },
         {
           "id": "1:7:2",
-          "ar": "الَّذِينَ",
+          "ar": "الَّذِيۡنَ",
           "translit": "alladhīna",
           "meaningUr": "ان لوگوں کا جن",
           "meaningEn": "of those who",
@@ -710,7 +709,7 @@ window.MUTALAA.registerSurah(1, {
         },
         {
           "id": "1:7:3",
-          "ar": "أَنْعَمْتَ",
+          "ar": "اَنۡعَمۡتَ",
           "translit": "anʿamta",
           "meaningUr": "تو نے انعام فرمایا",
           "meaningEn": "You have bestowed favor",
@@ -740,7 +739,7 @@ window.MUTALAA.registerSurah(1, {
         },
         {
           "id": "1:7:4",
-          "ar": "عَلَيْهِمْ",
+          "ar": "عَلَيۡهِمۡ ۙ‏",
           "translit": "ʿalayhim",
           "meaningUr": "ان پر",
           "meaningEn": "upon them",
@@ -770,7 +769,7 @@ window.MUTALAA.registerSurah(1, {
         },
         {
           "id": "1:7:5",
-          "ar": "غَيْرِ",
+          "ar": "غَيۡرِ",
           "translit": "ghayri",
           "meaningUr": "نہ کہ / علاوہ (ان کے)",
           "meaningEn": "not of / other than",
@@ -795,7 +794,7 @@ window.MUTALAA.registerSurah(1, {
         },
         {
           "id": "1:7:6",
-          "ar": "الْمَغْضُوبِ",
+          "ar": "الۡمَغۡضُوۡبِ",
           "translit": "al-maghḍūbi",
           "meaningUr": "جن پر غضب کیا گیا",
           "meaningEn": "those who earned anger",
@@ -826,7 +825,7 @@ window.MUTALAA.registerSurah(1, {
         },
         {
           "id": "1:7:7",
-          "ar": "عَلَيْهِمْ",
+          "ar": "عَلَيۡهِمۡ",
           "translit": "ʿalayhim",
           "meaningUr": "ان پر",
           "meaningEn": "upon them",
@@ -884,7 +883,7 @@ window.MUTALAA.registerSurah(1, {
         },
         {
           "id": "1:7:9",
-          "ar": "الضَّالِّينَ",
+          "ar": "الضَّآلِّيۡنَ‏",
           "translit": "aḍ-ḍāllīna",
           "meaningUr": "گمراہ / بھٹکے ہوئے لوگوں کا",
           "meaningEn": "of those who go astray",
@@ -921,5 +920,6 @@ window.MUTALAA.registerSurah(1, {
         }
       ]
     }
-  ]
+  ],
+  "script": "IndoPak"
 });

@@ -1,40 +1,25 @@
 ================================================================================
 MUTALA'A (Ver.Kalam) — LIVE SESSION STATE CHECKPOINT
 ================================================================================
-Last Updated        : 2026-12-30
-Current Version     : v2.0.0 (Phase 5 Complete — Full 114-Surah iPad PWA!)
-Core App Shell      : v2.0.0 (Bookmarks, Hard Words, 54-Rule Glossary, Offline Audio SW)
-Primary Device      : iPad 9th Gen (iPadOS 26/27 Safari PWA via GitHub Pages HTTPS)
+Last Updated        : 2026-12-31
+Current Version     : v2.1.0 (Full IndoPak Script + 114 Surahs + Phase 5 PWA!)
+Core App Shell      : v2.1.0 (IndoPak Quran Font + Study Notebook + Offline Audio SW)
+Primary Device      : iPad 9th Gen (iPadOS 27 Safari PWA via GitHub Pages HTTPS)
 Confirmed Default   : Sheikh Mahmoud Khalil Al-Husary (128kbps Murattal)
-Urdu Reader         : On-Device OS Neural TTS (window.speechSynthesis) with
-                      Arabic harakat/tatweel sanitizer, Settings voice picker,
-                      sentence chunking, and mutual pause with Quran audio.
-Typography Lock     : Urdu Naskh 25px default (18-36px), POS colors ON by default,
-                      Reading-First Inspector (Word Hero -> Urdu Explanation on top),
-                      Portrait 40/60 study split default, Landscape Side-by-Side.
+Urdu Reader         : On-Device OS Neural TTS (window.speechSynthesis)
+Typography Lock     : Quran Text = Local Offline IndoPakQuran.woff2 (IndoPak script);
+                      Urdu Explanations & Rule Cards = Urdu Naskh 25px default;
+                      POS colors ON by default; Portrait 40/60 study split default.
 
 Installed Offline Grammar Packs (114 / 114 Surahs — 77,429 Words Complete!):
-  - Hand-Crafted Deep Study Packs (19 Full Surahs + 3 Al-Baqarah Ayahs = 601 words):
-      [  1] Al-Fatihah, [  2] Al-Baqarah (2:255, 2:285-286 smart-merged),
-      [ 93] Ad-Duhaa, [ 94] Ash-Sharh, [ 95] At-Tin, [ 97] Al-Qadr,
-      [ 99] Az-Zalzalah, [101] Al-Qari'ah, [102] At-Takathur, [103] Al-Asr,
-      [105] Al-Fil, [106] Quraysh, [107] Al-Ma'un, [108] Al-Kawthar,
-      [109] Al-Kafirun, [110] An-Nasr, [111] Al-Masad, [112] Al-Ikhlas,
-      [113] Al-Falaq, [114] An-Nas
-  - Automated Baseline Packs (94 Full Surahs + remaining 283 Ayahs of Al-Baqarah):
-      Generated via build_phase4_baseline.py (Leeds Corpus v0.4 + Tanzil Uthmani +
-      Jalandhry Urdu + Saheeh English + Quran.com WBW).
+  - All 114 Surahs migrated to authentic IndoPak Unicode (text_indopak_nastaleeq)
+    via migrate_to_indopak.py while preserving 100% of hand-crafted Urdu notes
+    (19 full Surahs + Al-Baqarah 2:255, 2:285-286), roots, POS tags, and all 54
+    Rule Cards verbatim.
 
-Installed Reusable Rule Cards (54):
-  All 54 Urdu Naskh Rule Cards browsable & playable in the new Rule Glossary tab.
-
-Phase 5 Features Installed (v2.0.0):
-  1. Personal Bookmarks (save & jump to exact Surah, Ayah & Word — localStorage)
-  2. "Hard Words" Review List (★ flag in Word Hero + dedicated review tab + TTS)
+Phase 5 Features Installed:
+  1. Personal Bookmarks (localStorage)
+  2. "Hard Words" Review List (★ flag + revision drawer + TTS)
   3. Custom Rule Glossary Tab (searchable 54 Urdu Rule Cards + on-device TTS)
-  4. Offline Audio Cache Helper (sw.js + Settings download/clear controls for HTTPS PWA)
-
-OPTIONAL FUTURE UPGRADES (Phase 4B):
-  - Hand-upgrade priority Surahs from "1.0-auto" to scholarly Urdu Naskh notes:
-    Al-Mulk (67), Ya-Sin (36), Ar-Rahman (55), Al-Kahf (18).
+  4. Offline Audio Cache Helper (sw.js v2.1.0 with bumped mutalaa-data-v2-indopak)
 ================================================================================

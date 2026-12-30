@@ -1,4 +1,4 @@
-// Mutala'a (Ver.Kalam) — Phase 5 v2.0.0 Clean Unified Tablet Engine
+// Mutala'a (Ver.Kalam) — Phase 5 v2.1.0 Clean Unified Tablet Engine (Full IndoPak Script)
 // Adds: Personal Bookmarks, Hard Words Review List, 54-Rule Glossary Tab, Offline Audio Cache Helper
 (function () {
   const STORAGE_KEY = "mutalaa_verkalam_prefs_v1_2";
@@ -658,7 +658,7 @@
 
     let html = "";
     if (currentSurahMeta && currentSurahMeta.showBismillahHeader) {
-      html += `<div class="bismillah-header">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>`;
+      html += `<div class="bismillah-header">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِیْمِ</div>`;
     }
 
     if (prefs.mushafView === "continuous") {

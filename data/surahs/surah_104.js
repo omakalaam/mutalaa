@@ -16,7 +16,7 @@ window.MUTALAA.registerSurah(104, {
       "words": [
         {
           "id": "104:1:1",
-          "ar": "وَيْلٌۭ",
+          "ar": "وَيۡلٌ",
           "translit": "waylun",
           "meaningUr": "ہلاکت ہے",
           "meaningEn": "Woe",
@@ -41,7 +41,7 @@ window.MUTALAA.registerSurah(104, {
         },
         {
           "id": "104:1:2",
-          "ar": "لِّكُلِّ",
+          "ar": "لِّـكُلِّ",
           "translit": "likulli",
           "meaningUr": "واسطے ہر اس شخص کے",
           "meaningEn": "to every",
@@ -71,7 +71,7 @@ window.MUTALAA.registerSurah(104, {
         },
         {
           "id": "104:1:3",
-          "ar": "هُمَزَةٍۢ",
+          "ar": "هُمَزَةٍ",
           "translit": "humazatin",
           "meaningUr": "جو منہ پر عیب لگاتا ہے",
           "meaningEn": "slanderer",
@@ -96,7 +96,7 @@ window.MUTALAA.registerSurah(104, {
         },
         {
           "id": "104:1:4",
-          "ar": "لُّمَزَةٍ",
+          "ar": "لُّمَزَةِ ۙ‏",
           "translit": "lumazatin",
           "meaningUr": "پیٹھ پیچھے برائیاں کرتا ہے",
           "meaningEn": "backbiter",
@@ -128,7 +128,7 @@ window.MUTALAA.registerSurah(104, {
       "words": [
         {
           "id": "104:2:1",
-          "ar": "ٱلَّذِى",
+          "ar": "اۨلَّذِىۡ",
           "translit": "alladhī",
           "meaningUr": "وہ جس نے",
           "meaningEn": "The one who",
@@ -174,7 +174,7 @@ window.MUTALAA.registerSurah(104, {
         },
         {
           "id": "104:2:3",
-          "ar": "مَالًۭا",
+          "ar": "مَالًا",
           "translit": "mālan",
           "meaningUr": "مال",
           "meaningEn": "wealth",
@@ -198,7 +198,7 @@ window.MUTALAA.registerSurah(104, {
         },
         {
           "id": "104:2:4",
-          "ar": "وَعَدَّدَهُۥ",
+          "ar": "وَّعَدَّدَهٗ ۙ‏",
           "translit": "waʿaddadahu",
           "meaningUr": "اور گن گن کر رکھا اس کو",
           "meaningEn": "and counts it",
@@ -239,7 +239,7 @@ window.MUTALAA.registerSurah(104, {
       "words": [
         {
           "id": "104:3:1",
-          "ar": "يَحْسَبُ",
+          "ar": "يَحۡسَبُ",
           "translit": "yaḥsabu",
           "meaningUr": "وہ سمجھتا ہے",
           "meaningEn": "Thinking",
@@ -261,7 +261,7 @@ window.MUTALAA.registerSurah(104, {
         },
         {
           "id": "104:3:2",
-          "ar": "أَنَّ",
+          "ar": "اَنَّ",
           "translit": "anna",
           "meaningUr": "کہ بیشک",
           "meaningEn": "that",
@@ -285,7 +285,7 @@ window.MUTALAA.registerSurah(104, {
         },
         {
           "id": "104:3:3",
-          "ar": "مَالَهُۥٓ",
+          "ar": "مَالَهٗۤ",
           "translit": "mālahu",
           "meaningUr": "اس کا مال",
           "meaningEn": "his wealth",
@@ -315,7 +315,7 @@ window.MUTALAA.registerSurah(104, {
         },
         {
           "id": "104:3:4",
-          "ar": "أَخْلَدَهُۥ",
+          "ar": "اَخۡلَدَهٗ​ ۚ‏",
           "translit": "akhladahu",
           "meaningUr": "ہمیشہ اس کے پاس رہے گا",
           "meaningEn": "will make him immortal",
@@ -350,7 +350,7 @@ window.MUTALAA.registerSurah(104, {
       "words": [
         {
           "id": "104:4:1",
-          "ar": "كَلَّا ۖ",
+          "ar": "كَلَّا​",
           "translit": "kallā",
           "meaningUr": "ہرگز نہیں",
           "meaningEn": "Nay",
@@ -372,7 +372,7 @@ window.MUTALAA.registerSurah(104, {
         },
         {
           "id": "104:4:2",
-          "ar": "لَيُنۢبَذَنَّ",
+          "ar": "لَيُنۡۢبَذَنَّ",
           "translit": "layunbadhanna",
           "meaningUr": "البتہ ضرور ڈالا جائے گا",
           "meaningEn": "Surely he will be thrown",
@@ -433,7 +433,7 @@ window.MUTALAA.registerSurah(104, {
         },
         {
           "id": "104:4:4",
-          "ar": "ٱلْحُطَمَةِ",
+          "ar": "الۡحُطَمَةِ  ۖ‏",
           "translit": "l-ḥuṭamati",
           "meaningUr": "حطمہ (میں)",
           "meaningEn": "the Crusher",
@@ -471,7 +471,7 @@ window.MUTALAA.registerSurah(104, {
       "words": [
         {
           "id": "104:5:1",
-          "ar": "وَمَآ",
+          "ar": "وَمَاۤ",
           "translit": "wamā",
           "meaningUr": "اور کیا چیز",
           "meaningEn": "And what",
@@ -499,7 +499,7 @@ window.MUTALAA.registerSurah(104, {
         },
         {
           "id": "104:5:2",
-          "ar": "أَدْرَىٰكَ",
+          "ar": "اَدۡرٰٮكَ",
           "translit": "adrāka",
           "meaningUr": "بتائے تجھ کو",
           "meaningEn": "will make you know",
@@ -549,7 +549,7 @@ window.MUTALAA.registerSurah(104, {
         },
         {
           "id": "104:5:4",
-          "ar": "ٱلْحُطَمَةُ",
+          "ar": "الۡحُطَمَةُ ؕ‏",
           "translit": "l-ḥuṭamatu",
           "meaningUr": "حطمہ",
           "meaningEn": "the Crusher (is)",
@@ -611,7 +611,7 @@ window.MUTALAA.registerSurah(104, {
         },
         {
           "id": "104:6:2",
-          "ar": "ٱللَّهِ",
+          "ar": "اللّٰهِ",
           "translit": "l-lahi",
           "meaningUr": "اللہ کی",
           "meaningEn": "Allah",
@@ -635,7 +635,7 @@ window.MUTALAA.registerSurah(104, {
         },
         {
           "id": "104:6:3",
-          "ar": "ٱلْمُوقَدَةُ",
+          "ar": "الۡمُوۡقَدَةُ ۙ‏",
           "translit": "l-mūqadatu",
           "meaningUr": "سلگائی ہوئی",
           "meaningEn": "kindled",
@@ -674,7 +674,7 @@ window.MUTALAA.registerSurah(104, {
       "words": [
         {
           "id": "104:7:1",
-          "ar": "ٱلَّتِى",
+          "ar": "الَّتِىۡ",
           "translit": "allatī",
           "meaningUr": "وہ جو",
           "meaningEn": "Which",
@@ -744,7 +744,7 @@ window.MUTALAA.registerSurah(104, {
         },
         {
           "id": "104:7:4",
-          "ar": "ٱلْأَفْـِٔدَةِ",
+          "ar": "الۡاَفۡـــِٕدَةِ ؕ‏",
           "translit": "l-afidati",
           "meaningUr": "دلوں (پر)",
           "meaningEn": "the hearts",
@@ -782,7 +782,7 @@ window.MUTALAA.registerSurah(104, {
       "words": [
         {
           "id": "104:8:1",
-          "ar": "إِنَّهَا",
+          "ar": "اِنَّهَا",
           "translit": "innahā",
           "meaningUr": "بیشک وہ",
           "meaningEn": "Indeed, it",
@@ -812,7 +812,7 @@ window.MUTALAA.registerSurah(104, {
         },
         {
           "id": "104:8:2",
-          "ar": "عَلَيْهِم",
+          "ar": "عَلَيۡهِمۡ",
           "translit": "ʿalayhim",
           "meaningUr": "ان پر",
           "meaningEn": "(will be) upon them",
@@ -842,7 +842,7 @@ window.MUTALAA.registerSurah(104, {
         },
         {
           "id": "104:8:3",
-          "ar": "مُّؤْصَدَةٌۭ",
+          "ar": "مُّؤۡصَدَةٌ ۙ‏",
           "translit": "mu'ṣadatun",
           "meaningUr": "بند کی ہوئی ہے",
           "meaningEn": "closed over",
@@ -874,7 +874,7 @@ window.MUTALAA.registerSurah(104, {
       "words": [
         {
           "id": "104:9:1",
-          "ar": "فِى",
+          "ar": "فِىۡ",
           "translit": "fī",
           "meaningUr": "میں",
           "meaningEn": "In",
@@ -898,7 +898,7 @@ window.MUTALAA.registerSurah(104, {
         },
         {
           "id": "104:9:2",
-          "ar": "عَمَدٍۢ",
+          "ar": "عَمَدٍ",
           "translit": "ʿamadin",
           "meaningUr": "ستونوں (میں)",
           "meaningEn": "columns",
@@ -923,7 +923,7 @@ window.MUTALAA.registerSurah(104, {
         },
         {
           "id": "104:9:3",
-          "ar": "مُّمَدَّدَةٍۭ",
+          "ar": "مُّمَدَّدَةٍ‏",
           "translit": "mumaddadatin",
           "meaningUr": "لمبے لمبے",
           "meaningEn": "extended",
@@ -949,5 +949,6 @@ window.MUTALAA.registerSurah(104, {
         }
       ]
     }
-  ]
+  ],
+  "script": "IndoPak"
 });

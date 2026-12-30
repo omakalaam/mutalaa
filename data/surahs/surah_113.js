@@ -1,4 +1,3 @@
-// Mutala'a (Ver.Kalam) — Surah 113: Al-Falaq Grammar Pack (Batch 2A)
 window.MUTALAA.registerSurah(113, {
   "surahNumber": 113,
   "nameAr": "الفلق",
@@ -17,7 +16,7 @@ window.MUTALAA.registerSurah(113, {
       "words": [
         {
           "id": "113:1:1",
-          "ar": "قُلْ",
+          "ar": "قُلۡ",
           "translit": "qul",
           "meaningUr": "آپ کہہ دیجیے",
           "meaningEn": "Say",
@@ -41,7 +40,7 @@ window.MUTALAA.registerSurah(113, {
         },
         {
           "id": "113:1:2",
-          "ar": "أَعُوذُ",
+          "ar": "اَعُوۡذُ",
           "translit": "aʿūdhu",
           "meaningUr": "میں پناہ مانگتا ہوں",
           "meaningEn": "I seek refuge",
@@ -71,7 +70,7 @@ window.MUTALAA.registerSurah(113, {
         },
         {
           "id": "113:1:3",
-          "ar": "بِرَبِّ",
+          "ar": "بِرَبِّ",
           "translit": "bi-rabbi",
           "meaningUr": "پروردگار کی (پناہ میں)",
           "meaningEn": "in the Lord of",
@@ -102,7 +101,7 @@ window.MUTALAA.registerSurah(113, {
         },
         {
           "id": "113:1:4",
-          "ar": "الْفَلَقِ",
+          "ar": "الۡفَلَقِۙ‏",
           "translit": "al-falaqi",
           "meaningUr": "صبح کے (رات کو پھاڑ کر نکلنے والی روشنی)",
           "meaningEn": "of the daybreak",
@@ -140,7 +139,7 @@ window.MUTALAA.registerSurah(113, {
       "words": [
         {
           "id": "113:2:1",
-          "ar": "مِن",
+          "ar": "مِنۡ",
           "translit": "min",
           "meaningUr": "سے",
           "meaningEn": "From",
@@ -164,7 +163,7 @@ window.MUTALAA.registerSurah(113, {
         },
         {
           "id": "113:2:2",
-          "ar": "شَرِّ",
+          "ar": "شَرِّ",
           "translit": "sharri",
           "meaningUr": "شر / برائی (سے)",
           "meaningEn": "the evil of",
@@ -214,7 +213,7 @@ window.MUTALAA.registerSurah(113, {
         },
         {
           "id": "113:2:4",
-          "ar": "خَلَقَ",
+          "ar": "خَلَقَۙ‏",
           "translit": "khalaqa",
           "meaningUr": "اس (اللہ) نے پیدا کیا",
           "meaningEn": "He created",
@@ -245,7 +244,7 @@ window.MUTALAA.registerSurah(113, {
       "words": [
         {
           "id": "113:3:1",
-          "ar": "وَمِن",
+          "ar": "وَمِنۡ",
           "translit": "wa-min",
           "meaningUr": "اور سے",
           "meaningEn": "And from",
@@ -275,7 +274,7 @@ window.MUTALAA.registerSurah(113, {
         },
         {
           "id": "113:3:2",
-          "ar": "شَرِّ",
+          "ar": "شَرِّ",
           "translit": "sharri",
           "meaningUr": "شر / برائی (سے)",
           "meaningEn": "the evil of",
@@ -325,7 +324,7 @@ window.MUTALAA.registerSurah(113, {
         },
         {
           "id": "113:3:4",
-          "ar": "إِذَا",
+          "ar": "اِذَا",
           "translit": "idhā",
           "meaningUr": "جب",
           "meaningEn": "when",
@@ -349,7 +348,7 @@ window.MUTALAA.registerSurah(113, {
         },
         {
           "id": "113:3:5",
-          "ar": "وَقَبَ",
+          "ar": "وَقَبَۙ‏",
           "translit": "waqaba",
           "meaningUr": "وہ چھا جائے / گہرا ہو جائے",
           "meaningEn": "it settles / overspreads",
@@ -380,7 +379,7 @@ window.MUTALAA.registerSurah(113, {
       "words": [
         {
           "id": "113:4:1",
-          "ar": "وَمِن",
+          "ar": "وَمِنۡ",
           "translit": "wa-min",
           "meaningUr": "اور سے",
           "meaningEn": "And from",
@@ -410,7 +409,7 @@ window.MUTALAA.registerSurah(113, {
         },
         {
           "id": "113:4:2",
-          "ar": "شَرِّ",
+          "ar": "شَرِّ",
           "translit": "sharri",
           "meaningUr": "شر / برائی (سے)",
           "meaningEn": "the evil of",
@@ -435,7 +434,7 @@ window.MUTALAA.registerSurah(113, {
         },
         {
           "id": "113:4:3",
-          "ar": "النَّفَّاثَاتِ",
+          "ar": "النَّفّٰثٰتِ",
           "translit": "an-naffāthāti",
           "meaningUr": "پھونکیں مارنے والیوں (یا پھونکنے والے نفوس) کے",
           "meaningEn": "the blowers (female / practicing souls)",
@@ -473,7 +472,7 @@ window.MUTALAA.registerSurah(113, {
         },
         {
           "id": "113:4:4",
-          "ar": "فِي",
+          "ar": "فِى",
           "translit": "fī",
           "meaningUr": "میں / پر",
           "meaningEn": "in",
@@ -497,7 +496,7 @@ window.MUTALAA.registerSurah(113, {
         },
         {
           "id": "113:4:5",
-          "ar": "الْعُقَدِ",
+          "ar": "الۡعُقَدِۙ‏",
           "translit": "al-ʿuqadi",
           "meaningUr": "گرہوں / گنڈوں (میں)",
           "meaningEn": "the knots",
@@ -535,7 +534,7 @@ window.MUTALAA.registerSurah(113, {
       "words": [
         {
           "id": "113:5:1",
-          "ar": "وَمِن",
+          "ar": "وَمِنۡ",
           "translit": "wa-min",
           "meaningUr": "اور سے",
           "meaningEn": "And from",
@@ -565,7 +564,7 @@ window.MUTALAA.registerSurah(113, {
         },
         {
           "id": "113:5:2",
-          "ar": "شَرِّ",
+          "ar": "شَرِّ",
           "translit": "sharri",
           "meaningUr": "شر / برائی (سے)",
           "meaningEn": "the evil of",
@@ -615,7 +614,7 @@ window.MUTALAA.registerSurah(113, {
         },
         {
           "id": "113:5:4",
-          "ar": "إِذَا",
+          "ar": "اِذَا",
           "translit": "idhā",
           "meaningUr": "جب",
           "meaningEn": "when",
@@ -639,7 +638,7 @@ window.MUTALAA.registerSurah(113, {
         },
         {
           "id": "113:5:5",
-          "ar": "حَسَدَ",
+          "ar": "حَسَدَ‏",
           "translit": "ḥasada",
           "meaningUr": "وہ حسد کرے",
           "meaningEn": "he envies",
@@ -663,5 +662,6 @@ window.MUTALAA.registerSurah(113, {
         }
       ]
     }
-  ]
+  ],
+  "script": "IndoPak"
 });

@@ -1,7 +1,7 @@
-// Mutala'a (Ver.Kalam) — Phase 5 Offline PWA Service Worker (v2.0.0)
+// Mutala'a (Ver.Kalam) — Phase 5 Offline PWA Service Worker (v2.1.0)
 // Safe for GitHub Pages subpaths (uses relative paths) & iPadOS Safari PWA.
-const SHELL_CACHE = "mutalaa-shell-v2-0-1";
-const DATA_CACHE = "mutalaa-data-v1";
+const SHELL_CACHE = "mutalaa-shell-v2-1-0";
+const DATA_CACHE = "mutalaa-data-v2-indopak";
 const AUDIO_CACHE = "mutalaa-audio-v1";
 
 const SHELL_ASSETS = [
@@ -19,7 +19,8 @@ const SHELL_ASSETS = [
   "./data/rule_cards.js",
   "./assets/logo-kufic-black.svg",
   "./assets/logo-kufic-black.png",
-  "./assets/app-icon-512.png"
+  "./assets/app-icon-512.png",
+  "./assets/fonts/IndoPakQuran.woff2"
 ];
 
 self.addEventListener("install", event => {

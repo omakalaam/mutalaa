@@ -16,7 +16,7 @@ window.MUTALAA.registerSurah(102, {
       "words": [
         {
           "id": "102:1:1",
-          "ar": "أَلْهَاكُمُ",
+          "ar": "اَلۡهٰٮكُمُ",
           "translit": "alhakumu",
           "meaningUr": "تمہیں غافل کر دیا",
           "meaningEn": "diverts / distracts you",
@@ -46,7 +46,7 @@ window.MUTALAA.registerSurah(102, {
         },
         {
           "id": "102:1:2",
-          "ar": "التَّكَاثُرُ",
+          "ar": "التَّكَاثُرُۙ‏",
           "translit": "at-takathuru",
           "meaningUr": "ایک دوسرے سے بڑھنے کی ہوس / کثرت کی طلب نے",
           "meaningEn": "the rivalry in increase",
@@ -84,7 +84,7 @@ window.MUTALAA.registerSurah(102, {
       "words": [
         {
           "id": "102:2:1",
-          "ar": "حَتَّىٰ",
+          "ar": "حَتّٰى",
           "translit": "hatta",
           "meaningUr": "یہاں تک کہ",
           "meaningEn": "Until",
@@ -106,7 +106,7 @@ window.MUTALAA.registerSurah(102, {
         },
         {
           "id": "102:2:2",
-          "ar": "زُرْتُمُ",
+          "ar": "زُرۡتُمُ",
           "translit": "zurtumu",
           "meaningUr": "تم نے جا دیکھیں / ملاقات کی",
           "meaningEn": "you visit",
@@ -136,7 +136,7 @@ window.MUTALAA.registerSurah(102, {
         },
         {
           "id": "102:2:3",
-          "ar": "الْمَقَابِرَ",
+          "ar": "الۡمَقَابِرَؕ‏",
           "translit": "al-maqabira",
           "meaningUr": "قبروں کو / قبرستان",
           "meaningEn": "the graveyards",
@@ -173,7 +173,7 @@ window.MUTALAA.registerSurah(102, {
       "words": [
         {
           "id": "102:3:1",
-          "ar": "كَلَّا",
+          "ar": "كَلَّا",
           "translit": "kalla",
           "meaningUr": "ہرگز نہیں / خبردار!",
           "meaningEn": "No! / Nay!",
@@ -195,7 +195,7 @@ window.MUTALAA.registerSurah(102, {
         },
         {
           "id": "102:3:2",
-          "ar": "سَوْفَ",
+          "ar": "سَوۡفَ",
           "translit": "sawfa",
           "meaningUr": "عنقریب / جلد ہی",
           "meaningEn": "soon / will",
@@ -219,7 +219,7 @@ window.MUTALAA.registerSurah(102, {
         },
         {
           "id": "102:3:3",
-          "ar": "تَعْلَمُونَ",
+          "ar": "تَعۡلَمُوۡنَۙ‏",
           "translit": "ta'lamuna",
           "meaningUr": "تم جان لو گے",
           "meaningEn": "you will know",
@@ -256,7 +256,7 @@ window.MUTALAA.registerSurah(102, {
       "words": [
         {
           "id": "102:4:1",
-          "ar": "ثُمَّ",
+          "ar": "ثُمَّ",
           "translit": "thumma",
           "meaningUr": "پھر",
           "meaningEn": "Then",
@@ -278,7 +278,7 @@ window.MUTALAA.registerSurah(102, {
         },
         {
           "id": "102:4:2",
-          "ar": "كَلَّا",
+          "ar": "كَلَّا",
           "translit": "kalla",
           "meaningUr": "ہرگز نہیں / خبردار!",
           "meaningEn": "no!",
@@ -300,7 +300,7 @@ window.MUTALAA.registerSurah(102, {
         },
         {
           "id": "102:4:3",
-          "ar": "سَوْفَ",
+          "ar": "سَوۡفَ",
           "translit": "sawfa",
           "meaningUr": "عنقریب",
           "meaningEn": "soon / will",
@@ -324,7 +324,7 @@ window.MUTALAA.registerSurah(102, {
         },
         {
           "id": "102:4:4",
-          "ar": "تَعْلَمُونَ",
+          "ar": "تَعۡلَمُوۡنَؕ‏",
           "translit": "ta'lamuna",
           "meaningUr": "تم جان لو گے",
           "meaningEn": "you will know",
@@ -355,7 +355,7 @@ window.MUTALAA.registerSurah(102, {
       "words": [
         {
           "id": "102:5:1",
-          "ar": "كَلَّا",
+          "ar": "كَلَّا",
           "translit": "kalla",
           "meaningUr": "ہرگز نہیں / سچ مانو",
           "meaningEn": "No! / Indeed",
@@ -377,7 +377,7 @@ window.MUTALAA.registerSurah(102, {
         },
         {
           "id": "102:5:2",
-          "ar": "لَوْ",
+          "ar": "لَوۡ",
           "translit": "law",
           "meaningUr": "اگر / کاش",
           "meaningEn": "if",
@@ -399,7 +399,7 @@ window.MUTALAA.registerSurah(102, {
         },
         {
           "id": "102:5:3",
-          "ar": "تَعْلَمُونَ",
+          "ar": "تَعۡلَمُوۡنَ",
           "translit": "ta'lamuna",
           "meaningUr": "تم جانتے",
           "meaningEn": "you knew",
@@ -421,7 +421,7 @@ window.MUTALAA.registerSurah(102, {
         },
         {
           "id": "102:5:4",
-          "ar": "عِلْمَ",
+          "ar": "عِلۡمَ",
           "translit": "'ilma",
           "meaningUr": "جاننا / علم",
           "meaningEn": "knowledge of",
@@ -445,7 +445,7 @@ window.MUTALAA.registerSurah(102, {
         },
         {
           "id": "102:5:5",
-          "ar": "الْيَقِينِ",
+          "ar": "الۡيَقِيۡنِؕ‏",
           "translit": "al-yaqini",
           "meaningUr": "یقین کا",
           "meaningEn": "certainty",
@@ -483,7 +483,7 @@ window.MUTALAA.registerSurah(102, {
       "words": [
         {
           "id": "102:6:1",
-          "ar": "لَتَرَوُنَّ",
+          "ar": "لَتَرَوُنَّ",
           "translit": "la-tarawunna",
           "meaningUr": "تم ضرور بالضرور دیکھو گے",
           "meaningEn": "You will surely see",
@@ -519,7 +519,7 @@ window.MUTALAA.registerSurah(102, {
         },
         {
           "id": "102:6:2",
-          "ar": "الْجَحِيمَ",
+          "ar": "الۡجَحِيۡمَۙ‏",
           "translit": "al-jahima",
           "meaningUr": "بھڑکتی ہوئی آگ (دوزخ) کو",
           "meaningEn": "the Hellfire",
@@ -556,7 +556,7 @@ window.MUTALAA.registerSurah(102, {
       "words": [
         {
           "id": "102:7:1",
-          "ar": "ثُمَّ",
+          "ar": "ثُمَّ",
           "translit": "thumma",
           "meaningUr": "پھر",
           "meaningEn": "Then",
@@ -578,7 +578,7 @@ window.MUTALAA.registerSurah(102, {
         },
         {
           "id": "102:7:2",
-          "ar": "لَتَرَوُنَّهَا",
+          "ar": "لَتَرَوُنَّهَا",
           "translit": "la-tarawunnaha",
           "meaningUr": "تم ضرور اسے دیکھو گے",
           "meaningEn": "you will surely see it",
@@ -620,7 +620,7 @@ window.MUTALAA.registerSurah(102, {
         },
         {
           "id": "102:7:3",
-          "ar": "عَيْنَ",
+          "ar": "عَيۡنَ",
           "translit": "'ayna",
           "meaningUr": "آنکھوں دیکھا",
           "meaningEn": "the eye of",
@@ -644,7 +644,7 @@ window.MUTALAA.registerSurah(102, {
         },
         {
           "id": "102:7:4",
-          "ar": "الْيَقِينِ",
+          "ar": "الۡيَقِيۡنِۙ‏",
           "translit": "al-yaqini",
           "meaningUr": "یقین کا",
           "meaningEn": "certainty",
@@ -682,7 +682,7 @@ window.MUTALAA.registerSurah(102, {
       "words": [
         {
           "id": "102:8:1",
-          "ar": "ثُمَّ",
+          "ar": "ثُمَّ",
           "translit": "thumma",
           "meaningUr": "پھر",
           "meaningEn": "Then",
@@ -704,7 +704,7 @@ window.MUTALAA.registerSurah(102, {
         },
         {
           "id": "102:8:2",
-          "ar": "لَتُسْأَلُنَّ",
+          "ar": "لَـتُسۡـَٔـلُنَّ",
           "translit": "la-tus'alunna",
           "meaningUr": "تم سے ضرور پوچھا جائے گا",
           "meaningEn": "you will surely be asked",
@@ -741,7 +741,7 @@ window.MUTALAA.registerSurah(102, {
         },
         {
           "id": "102:8:3",
-          "ar": "يَوْمَئِذٍ",
+          "ar": "يَوۡمَٮِٕذٍ",
           "translit": "yawma'idhin",
           "meaningUr": "اس دن",
           "meaningEn": "that Day",
@@ -796,7 +796,7 @@ window.MUTALAA.registerSurah(102, {
         },
         {
           "id": "102:8:5",
-          "ar": "النَّعِيمِ",
+          "ar": "النَّعِيۡمِ‏",
           "translit": "an-na'imi",
           "meaningUr": "نعمتوں کے",
           "meaningEn": "the pleasure / blessings",
@@ -827,5 +827,6 @@ window.MUTALAA.registerSurah(102, {
         }
       ]
     }
-  ]
+  ],
+  "script": "IndoPak"
 });

@@ -16,7 +16,7 @@ window.MUTALAA.registerSurah(92, {
       "words": [
         {
           "id": "92:1:1",
-          "ar": "وَٱلَّيْلِ",
+          "ar": "وَالَّيۡلِ",
           "translit": "wa-al-layli",
           "meaningUr": "قسم ہے رات کی",
           "meaningEn": "By the night",
@@ -53,7 +53,7 @@ window.MUTALAA.registerSurah(92, {
         },
         {
           "id": "92:1:2",
-          "ar": "إِذَا",
+          "ar": "اِذَا",
           "translit": "idhā",
           "meaningUr": "جب",
           "meaningEn": "when",
@@ -77,7 +77,7 @@ window.MUTALAA.registerSurah(92, {
         },
         {
           "id": "92:1:3",
-          "ar": "يَغْشَىٰ",
+          "ar": "يَغۡشٰىۙ‏",
           "translit": "yaghshā",
           "meaningUr": "وہ چھا جائے",
           "meaningEn": "it covers",
@@ -106,7 +106,7 @@ window.MUTALAA.registerSurah(92, {
       "words": [
         {
           "id": "92:2:1",
-          "ar": "وَٱلنَّهَارِ",
+          "ar": "وَالنَّهَارِ",
           "translit": "wal-nahāri",
           "meaningUr": "قسم ہے دن کی",
           "meaningEn": "And the day",
@@ -143,7 +143,7 @@ window.MUTALAA.registerSurah(92, {
         },
         {
           "id": "92:2:2",
-          "ar": "إِذَا",
+          "ar": "اِذَا",
           "translit": "idhā",
           "meaningUr": "جب",
           "meaningEn": "when",
@@ -167,7 +167,7 @@ window.MUTALAA.registerSurah(92, {
         },
         {
           "id": "92:2:3",
-          "ar": "تَجَلَّىٰ",
+          "ar": "تَجَلّٰىۙ‏",
           "translit": "tajallā",
           "meaningUr": "وہ روشن ہو",
           "meaningEn": "it shines in brightness",
@@ -248,7 +248,7 @@ window.MUTALAA.registerSurah(92, {
         },
         {
           "id": "92:3:3",
-          "ar": "ٱلذَّكَرَ",
+          "ar": "الذَّكَرَ",
           "translit": "l-dhakara",
           "meaningUr": "نر کو",
           "meaningEn": "the male",
@@ -278,7 +278,7 @@ window.MUTALAA.registerSurah(92, {
         },
         {
           "id": "92:3:4",
-          "ar": "وَٱلْأُنثَىٰٓ",
+          "ar": "وَالۡاُنۡثٰٓىۙ‏",
           "translit": "wal-unthā",
           "meaningUr": "اور مادہ کو",
           "meaningEn": "and the female",
@@ -321,7 +321,7 @@ window.MUTALAA.registerSurah(92, {
       "words": [
         {
           "id": "92:4:1",
-          "ar": "إِنَّ",
+          "ar": "اِنَّ",
           "translit": "inna",
           "meaningUr": "بیشک",
           "meaningEn": "Indeed",
@@ -345,7 +345,7 @@ window.MUTALAA.registerSurah(92, {
         },
         {
           "id": "92:4:2",
-          "ar": "سَعْيَكُمْ",
+          "ar": "سَعۡيَكُمۡ",
           "translit": "saʿyakum",
           "meaningUr": "تمہاری کوشش",
           "meaningEn": "your efforts",
@@ -375,7 +375,7 @@ window.MUTALAA.registerSurah(92, {
         },
         {
           "id": "92:4:3",
-          "ar": "لَشَتَّىٰ",
+          "ar": "لَشَتّٰىؕ‏",
           "translit": "lashattā",
           "meaningUr": "البتہ مختلف طرح کی ہے",
           "meaningEn": "(are) surely diverse",
@@ -413,7 +413,7 @@ window.MUTALAA.registerSurah(92, {
       "words": [
         {
           "id": "92:5:1",
-          "ar": "فَأَمَّا",
+          "ar": "فَاَمَّا",
           "translit": "fa-ammā",
           "meaningUr": "تو رہا",
           "meaningEn": "Then as for",
@@ -441,7 +441,7 @@ window.MUTALAA.registerSurah(92, {
         },
         {
           "id": "92:5:2",
-          "ar": "مَنْ",
+          "ar": "مَنۡ",
           "translit": "man",
           "meaningUr": "وہ جس نے",
           "meaningEn": "(him) who",
@@ -463,7 +463,7 @@ window.MUTALAA.registerSurah(92, {
         },
         {
           "id": "92:5:3",
-          "ar": "أَعْطَىٰ",
+          "ar": "اَعۡطٰى",
           "translit": "aʿṭā",
           "meaningUr": "دیا",
           "meaningEn": "gives",
@@ -485,7 +485,7 @@ window.MUTALAA.registerSurah(92, {
         },
         {
           "id": "92:5:4",
-          "ar": "وَٱتَّقَىٰ",
+          "ar": "وَاتَّقٰىۙ‏",
           "translit": "wa-ittaqā",
           "meaningUr": "اور تقویٰ کیا",
           "meaningEn": "and fears",
@@ -548,7 +548,7 @@ window.MUTALAA.registerSurah(92, {
         },
         {
           "id": "92:6:2",
-          "ar": "بِٱلْحُسْنَىٰ",
+          "ar": "بِالۡحُسۡنٰىۙ‏",
           "translit": "bil-ḥus'nā",
           "meaningUr": "بھلائی کی",
           "meaningEn": "in the best",
@@ -592,7 +592,7 @@ window.MUTALAA.registerSurah(92, {
       "words": [
         {
           "id": "92:7:1",
-          "ar": "فَسَنُيَسِّرُهُۥ",
+          "ar": "فَسَنُيَسِّرُهٗ",
           "translit": "fasanuyassiruhu",
           "meaningUr": "پس عنقریب ہم آسانی دیں گے اس کو",
           "meaningEn": "Then We will ease him",
@@ -635,7 +635,7 @@ window.MUTALAA.registerSurah(92, {
         },
         {
           "id": "92:7:2",
-          "ar": "لِلْيُسْرَىٰ",
+          "ar": "لِلۡيُسۡرٰىؕ‏",
           "translit": "lil'yus'rā",
           "meaningUr": "نیکی کے لئے/ آسانی کے لئے",
           "meaningEn": "towards [the] ease",
@@ -679,7 +679,7 @@ window.MUTALAA.registerSurah(92, {
       "words": [
         {
           "id": "92:8:1",
-          "ar": "وَأَمَّا",
+          "ar": "وَاَمَّا",
           "translit": "wa-ammā",
           "meaningUr": "اور رہا وہ",
           "meaningEn": "But as for",
@@ -707,7 +707,7 @@ window.MUTALAA.registerSurah(92, {
         },
         {
           "id": "92:8:2",
-          "ar": "مَنۢ",
+          "ar": "مَنۡۢ",
           "translit": "man",
           "meaningUr": "جس نے",
           "meaningEn": "(him) who",
@@ -751,7 +751,7 @@ window.MUTALAA.registerSurah(92, {
         },
         {
           "id": "92:8:4",
-          "ar": "وَٱسْتَغْنَىٰ",
+          "ar": "وَاسۡتَغۡنٰىۙ‏",
           "translit": "wa-is'taghnā",
           "meaningUr": "اور بےپروائی برتی",
           "meaningEn": "and considers himself free from need",
@@ -814,7 +814,7 @@ window.MUTALAA.registerSurah(92, {
         },
         {
           "id": "92:9:2",
-          "ar": "بِٱلْحُسْنَىٰ",
+          "ar": "بِالۡحُسۡنٰىۙ‏",
           "translit": "bil-ḥus'nā",
           "meaningUr": "نیکی کو/ بھلائی کو",
           "meaningEn": "the best",
@@ -858,7 +858,7 @@ window.MUTALAA.registerSurah(92, {
       "words": [
         {
           "id": "92:10:1",
-          "ar": "فَسَنُيَسِّرُهُۥ",
+          "ar": "فَسَنُيَسِّرُهٗ",
           "translit": "fasanuyassiruhu",
           "meaningUr": "پس عنقریب ہم آسانی دیں گے اس کو",
           "meaningEn": "Then We will ease him",
@@ -901,7 +901,7 @@ window.MUTALAA.registerSurah(92, {
         },
         {
           "id": "92:10:2",
-          "ar": "لِلْعُسْرَىٰ",
+          "ar": "لِلۡعُسۡرٰىؕ‏",
           "translit": "lil'ʿus'rā",
           "meaningUr": "تنگی کے لئے",
           "meaningEn": "towards [the] difficulty",
@@ -973,7 +973,7 @@ window.MUTALAA.registerSurah(92, {
         },
         {
           "id": "92:11:2",
-          "ar": "يُغْنِى",
+          "ar": "يُغۡنِىۡ",
           "translit": "yugh'nī",
           "meaningUr": "کس کام آئے گا/  کام آئے گا",
           "meaningEn": "will avail",
@@ -995,7 +995,7 @@ window.MUTALAA.registerSurah(92, {
         },
         {
           "id": "92:11:3",
-          "ar": "عَنْهُ",
+          "ar": "عَنۡهُ",
           "translit": "ʿanhu",
           "meaningUr": "اس کو",
           "meaningEn": "him",
@@ -1025,7 +1025,7 @@ window.MUTALAA.registerSurah(92, {
         },
         {
           "id": "92:11:4",
-          "ar": "مَالُهُۥٓ",
+          "ar": "مَالُهٗۤ",
           "translit": "māluhu",
           "meaningUr": "اس کا مال",
           "meaningEn": "his wealth",
@@ -1056,7 +1056,7 @@ window.MUTALAA.registerSurah(92, {
         },
         {
           "id": "92:11:5",
-          "ar": "إِذَا",
+          "ar": "اِذَا",
           "translit": "idhā",
           "meaningUr": "جب",
           "meaningEn": "when",
@@ -1080,7 +1080,7 @@ window.MUTALAA.registerSurah(92, {
         },
         {
           "id": "92:11:6",
-          "ar": "تَرَدَّىٰٓ",
+          "ar": "تَرَدّٰىؕ‏",
           "translit": "taraddā",
           "meaningUr": "وہ ہلاک ہوگیا",
           "meaningEn": "he falls",
@@ -1109,7 +1109,7 @@ window.MUTALAA.registerSurah(92, {
       "words": [
         {
           "id": "92:12:1",
-          "ar": "إِنَّ",
+          "ar": "اِنَّ",
           "translit": "inna",
           "meaningUr": "بیشک",
           "meaningEn": "Indeed",
@@ -1133,7 +1133,7 @@ window.MUTALAA.registerSurah(92, {
         },
         {
           "id": "92:12:2",
-          "ar": "عَلَيْنَا",
+          "ar": "عَلَيۡنَا",
           "translit": "ʿalaynā",
           "meaningUr": "ہمارے ذمہ",
           "meaningEn": "upon Us",
@@ -1163,7 +1163,7 @@ window.MUTALAA.registerSurah(92, {
         },
         {
           "id": "92:12:3",
-          "ar": "لَلْهُدَىٰ",
+          "ar": "لَـلۡهُدٰىۖ‏",
           "translit": "lalhudā",
           "meaningUr": "البتہ ہدایت ہے",
           "meaningEn": "(is) the guidance",
@@ -1207,7 +1207,7 @@ window.MUTALAA.registerSurah(92, {
       "words": [
         {
           "id": "92:13:1",
-          "ar": "وَإِنَّ",
+          "ar": "وَاِنَّ",
           "translit": "wa-inna",
           "meaningUr": "اور بیشک",
           "meaningEn": "And indeed",
@@ -1237,7 +1237,7 @@ window.MUTALAA.registerSurah(92, {
         },
         {
           "id": "92:13:2",
-          "ar": "لَنَا",
+          "ar": "لَـنَا",
           "translit": "lanā",
           "meaningUr": "ہمارے لئے",
           "meaningEn": "for Us",
@@ -1267,7 +1267,7 @@ window.MUTALAA.registerSurah(92, {
         },
         {
           "id": "92:13:3",
-          "ar": "لَلْـَٔاخِرَةَ",
+          "ar": "لَـلۡاٰخِرَةَ",
           "translit": "lalākhirata",
           "meaningUr": "البتہ آخرت ہے",
           "meaningEn": "(is) the Hereafter",
@@ -1304,7 +1304,7 @@ window.MUTALAA.registerSurah(92, {
         },
         {
           "id": "92:13:4",
-          "ar": "وَٱلْأُولَىٰ",
+          "ar": "وَالۡاُوۡلٰى‏",
           "translit": "wal-ūlā",
           "meaningUr": "اور اولیٰ / دنیا",
           "meaningEn": "and the first (life)",
@@ -1347,7 +1347,7 @@ window.MUTALAA.registerSurah(92, {
       "words": [
         {
           "id": "92:14:1",
-          "ar": "فَأَنذَرْتُكُمْ",
+          "ar": "فَاَنۡذَرۡتُكُمۡ",
           "translit": "fa-andhartukum",
           "meaningUr": "تو خبردار کیا میں نے تم کو",
           "meaningEn": "So I warn you",
@@ -1387,7 +1387,7 @@ window.MUTALAA.registerSurah(92, {
         },
         {
           "id": "92:14:2",
-          "ar": "نَارًۭا",
+          "ar": "نَارًا",
           "translit": "nāran",
           "meaningUr": "ایک آگ سے",
           "meaningEn": "(of) a Fire",
@@ -1411,7 +1411,7 @@ window.MUTALAA.registerSurah(92, {
         },
         {
           "id": "92:14:3",
-          "ar": "تَلَظَّىٰ",
+          "ar": "تَلَظّٰى​ۚ‏",
           "translit": "talaẓẓā",
           "meaningUr": "جو بھٹرکتی ہے",
           "meaningEn": "blazing",
@@ -1462,7 +1462,7 @@ window.MUTALAA.registerSurah(92, {
         },
         {
           "id": "92:15:2",
-          "ar": "يَصْلَىٰهَآ",
+          "ar": "يَصۡلٰٮهَاۤ",
           "translit": "yaṣlāhā",
           "meaningUr": "داخل ہوگا اس میں",
           "meaningEn": "will burn (in) it",
@@ -1490,7 +1490,7 @@ window.MUTALAA.registerSurah(92, {
         },
         {
           "id": "92:15:3",
-          "ar": "إِلَّا",
+          "ar": "اِلَّا",
           "translit": "illā",
           "meaningUr": "مگر",
           "meaningEn": "except",
@@ -1512,7 +1512,7 @@ window.MUTALAA.registerSurah(92, {
         },
         {
           "id": "92:15:4",
-          "ar": "ٱلْأَشْقَى",
+          "ar": "الۡاَشۡقَىۙ‏",
           "translit": "l-ashqā",
           "meaningUr": "بدبخت",
           "meaningEn": "the most wretched",
@@ -1550,7 +1550,7 @@ window.MUTALAA.registerSurah(92, {
       "words": [
         {
           "id": "92:16:1",
-          "ar": "ٱلَّذِى",
+          "ar": "الَّذِىۡ",
           "translit": "alladhī",
           "meaningUr": "جس نے",
           "meaningEn": "The one who",
@@ -1596,7 +1596,7 @@ window.MUTALAA.registerSurah(92, {
         },
         {
           "id": "92:16:3",
-          "ar": "وَتَوَلَّىٰ",
+          "ar": "وَتَوَلّٰىؕ‏",
           "translit": "watawallā",
           "meaningUr": "اور منہ موڑ لیا",
           "meaningEn": "and turned away",
@@ -1674,7 +1674,7 @@ window.MUTALAA.registerSurah(92, {
         },
         {
           "id": "92:17:2",
-          "ar": "ٱلْأَتْقَى",
+          "ar": "الۡاَتۡقَىۙ‏",
           "translit": "l-atqā",
           "meaningUr": "سب سے زیادہ پرہیزگار",
           "meaningEn": "the righteous",
@@ -1712,7 +1712,7 @@ window.MUTALAA.registerSurah(92, {
       "words": [
         {
           "id": "92:18:1",
-          "ar": "ٱلَّذِى",
+          "ar": "الَّذِىۡ",
           "translit": "alladhī",
           "meaningUr": "وہ جو",
           "meaningEn": "The one who",
@@ -1736,7 +1736,7 @@ window.MUTALAA.registerSurah(92, {
         },
         {
           "id": "92:18:2",
-          "ar": "يُؤْتِى",
+          "ar": "يُؤۡتِىۡ",
           "translit": "yu'tī",
           "meaningUr": "دیتا ہے",
           "meaningEn": "gives",
@@ -1758,7 +1758,7 @@ window.MUTALAA.registerSurah(92, {
         },
         {
           "id": "92:18:3",
-          "ar": "مَالَهُۥ",
+          "ar": "مَالَهٗ",
           "translit": "mālahu",
           "meaningUr": "مال اپنا",
           "meaningEn": "his wealth",
@@ -1788,7 +1788,7 @@ window.MUTALAA.registerSurah(92, {
         },
         {
           "id": "92:18:4",
-          "ar": "يَتَزَكَّىٰ",
+          "ar": "يَتَزَكّٰى​ۚ‏",
           "translit": "yatazakkā",
           "meaningUr": "کہ پاکیزگی اختیار کرے",
           "meaningEn": "(to) purify himself",
@@ -1845,7 +1845,7 @@ window.MUTALAA.registerSurah(92, {
         },
         {
           "id": "92:19:2",
-          "ar": "لِأَحَدٍ",
+          "ar": "لِاَحَدٍ",
           "translit": "li-aḥadin",
           "meaningUr": "کسی ایک کے لئے",
           "meaningEn": "for anyone",
@@ -1876,7 +1876,7 @@ window.MUTALAA.registerSurah(92, {
         },
         {
           "id": "92:19:3",
-          "ar": "عِندَهُۥ",
+          "ar": "عِنۡدَهٗ",
           "translit": "ʿindahu",
           "meaningUr": "اس کے پاس",
           "meaningEn": "with him",
@@ -1907,7 +1907,7 @@ window.MUTALAA.registerSurah(92, {
         },
         {
           "id": "92:19:4",
-          "ar": "مِن",
+          "ar": "مِنۡ",
           "translit": "min",
           "meaningUr": "سے",
           "meaningEn": "any",
@@ -1931,7 +1931,7 @@ window.MUTALAA.registerSurah(92, {
         },
         {
           "id": "92:19:5",
-          "ar": "نِّعْمَةٍۢ",
+          "ar": "نِّعۡمَةٍ",
           "translit": "niʿ'matin",
           "meaningUr": "نعمت میں (سے)",
           "meaningEn": "favor",
@@ -1956,7 +1956,7 @@ window.MUTALAA.registerSurah(92, {
         },
         {
           "id": "92:19:6",
-          "ar": "تُجْزَىٰٓ",
+          "ar": "تُجۡزٰٓىۙ‏",
           "translit": "tuj'zā",
           "meaningUr": "جس کا بدلہ دیا جائے گا/ اسے دینا ہو",
           "meaningEn": "to be recompensed",
@@ -1987,7 +1987,7 @@ window.MUTALAA.registerSurah(92, {
       "words": [
         {
           "id": "92:20:1",
-          "ar": "إِلَّا",
+          "ar": "اِلَّا",
           "translit": "illā",
           "meaningUr": "سوائے/ مگر",
           "meaningEn": "Except",
@@ -2011,7 +2011,7 @@ window.MUTALAA.registerSurah(92, {
         },
         {
           "id": "92:20:2",
-          "ar": "ٱبْتِغَآءَ",
+          "ar": "ابۡتِغَآءَ",
           "translit": "ib'tighāa",
           "meaningUr": "تلاش کرنے کو",
           "meaningEn": "seeking",
@@ -2033,7 +2033,7 @@ window.MUTALAA.registerSurah(92, {
         },
         {
           "id": "92:20:3",
-          "ar": "وَجْهِ",
+          "ar": "وَجۡهِ",
           "translit": "wajhi",
           "meaningUr": "ذات/ رضا",
           "meaningEn": "(the) Countenance",
@@ -2087,7 +2087,7 @@ window.MUTALAA.registerSurah(92, {
         },
         {
           "id": "92:20:5",
-          "ar": "ٱلْأَعْلَىٰ",
+          "ar": "الۡاَعۡلٰى​ۚ‏",
           "translit": "l-aʿlā",
           "meaningUr": "اعلیٰ کی",
           "meaningEn": "the Most High",
@@ -2125,7 +2125,7 @@ window.MUTALAA.registerSurah(92, {
       "words": [
         {
           "id": "92:21:1",
-          "ar": "وَلَسَوْفَ",
+          "ar": "وَلَسَوۡفَ",
           "translit": "walasawfa",
           "meaningUr": "اور البتہ عنقریب",
           "meaningEn": "And soon, surely",
@@ -2161,7 +2161,7 @@ window.MUTALAA.registerSurah(92, {
         },
         {
           "id": "92:21:2",
-          "ar": "يَرْضَىٰ",
+          "ar": "يَرۡضٰى‏",
           "translit": "yarḍā",
           "meaningUr": "وہ راضی ہوجائے گا",
           "meaningEn": "he will be pleased",
@@ -2183,5 +2183,6 @@ window.MUTALAA.registerSurah(92, {
         }
       ]
     }
-  ]
+  ],
+  "script": "IndoPak"
 });

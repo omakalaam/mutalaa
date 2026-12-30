@@ -1,3 +1,12 @@
+@font-face {
+  font-family: 'IndoPakQuran';
+  src: url('../assets/fonts/IndoPakQuran.woff2') format('woff2'),
+       url('../assets/fonts/IndoPakQuran.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
 /* ==========================================================================
    Mutala'a (Ver.Kalam) — Phase 1 v1.2.1 Clean Unified Stylesheet
    Locked Palette: Warm Parchment (#F7F4EC), Elevated Paper (#FDFBF7),
@@ -43,7 +52,7 @@
   --inspector-flex: 60;
 
   /* Fonts */
-  --font-quran: 'Amiri Quran', 'Amiri', 'Noto Naskh Arabic', 'Geeza Pro', 'Traditional Arabic', serif;
+  --font-quran: 'IndoPakQuran', 'Amiri', 'Noto Naskh Arabic', 'Geeza Pro', serif;
   --font-urdu: 'Noto Naskh Arabic', 'Geeza Pro', 'Amiri', 'Tahoma', serif;
   --font-ui: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif;
 
@@ -1823,13 +1832,32 @@ body.pos-colors .word-token.selected {
   transform: translateX(-50%) translateY(0);
 }
 
-/* v2.0.1 iPadOS Arabic Naskh / Uthmani Font Lock (prevents Urdu Nastaliq fallback) */
+/* v2.1.0 Full IndoPak Quran Script Lock (local WOFF2, tall harakat & waqf clearance) */
 .word-token,
 .word-hero-arabic,
-.segment-ar,
 .bismillah-header,
 .saved-word-ar {
   font-family: var(--font-quran);
+  font-weight: 400;
+  font-synthesis: none;
+}
+
+.word-token {
+  line-height: 2.28;
+  padding: 4px 10px 6px;
+}
+
+.word-hero-arabic {
+  line-height: 1.95;
+}
+
+.bismillah-header {
+  line-height: 2.2;
+}
+
+/* Morphological chips remain in clean Naskh to match split morpheme pieces */
+.segment-ar {
+  font-family: var(--font-urdu);
   font-weight: 400;
   font-synthesis: none;
 }
