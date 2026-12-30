@@ -1,0 +1,211 @@
+================================================================================
+MUTALA'A (Ver.Kalam) — MASTER PROJECT CHARTER & CONTINUITY SPEC
+================================================================================
+Project Title   : Mutala'a (مطالعۂ قرآن)
+Subtext / Build : Ver.Kalam
+Created         : December 29, 2026
+Status          : Phase 1 Clean Base (v1.3.0 — On-Device Neural Urdu TTS, Zero MP3 Files)
+
+--------------------------------------------------------------------------------
+1. MISSION & TARGET USER PROFILE
+--------------------------------------------------------------------------------
+Mutala'a (Ver.Kalam) is a calm, dignified, tablet-first Quranic Arabic grammar
+and syntax study application designed for a 60+ year-old adult learner studying
+Quranic Arabic (Sarf & Nahw) to understand the Quran directly—not just memorize
+translations.
+
+Key Learner & Maintainer Constraints:
+- Primary Reader: 60+ retired officer, fluent in English & Hindi, comfortable
+  reading Urdu in clean Naskh script (NOT Nastaliq). Values scholarly clarity,
+  generous typography, zero clutter, and strict respectfulness.
+- Primary Device: CONFIRMED iPad (iPadOS Safari / Add to Home Screen PWA).
+  Portrait defaults to Study-First 40/60 split (generous explanation half);
+  Landscape switches automatically to Side-by-Side (Mushaf Right, Notes Left).
+- Quranic Script: Uthmani script (chosen for clarity and transferability to
+  broader classical Arabic religious texts).
+- Explanation Language: Clear, LARGE Urdu Naskh (default 25px, adjustable
+  18px-36px, main explanation 26.5px with 2.15 line-height, ALL secondary/small
+  Urdu labels kept >= 20px, full-width iPad container utilization with zero
+  wasted side margins), plus an optional toggleable English helper layer.
+- Recitation Audio: CONFIRMED DEFAULT — Sheikh Mahmoud Khalil Al-Husary
+  (128kbps Murattal via EveryAyah CDN). EXCLUSIVELY male studio Qari audio
+  (NO neural/AI TTS). Secondary male options kept in dropdown (Alafasy,
+  Abdul Basit, Minshawi).
+- Maintainer Profile: Non-coder. The codebase MUST remain zero-build (plain
+  HTML/CSS/JS), work cleanly both offline (double-clicking index.html via
+  file://) and hosted (Netlify Drop / GitHub Pages / tablet PWA), and accept
+  new Surahs as tiny drag-and-drop Patch ZIPs without touching core code.
+
+--------------------------------------------------------------------------------
+2. LOCKED DESIGN SYSTEM (DO NOT ALTER WITHOUT EXPLICIT APPROVAL)
+--------------------------------------------------------------------------------
+- Canvas / Parchment : #F7F4EC
+- Elevated Paper     : #FDFBF7
+- Warm Sand Surface  : #EFEADF
+- Soft Hairline      : #DDD5C5
+- Deep Charcoal Ink  : #1A1F1C
+- Secondary Ink      : #4D5751
+- Primary Accent     : Muted Sage (#3B604E / Dark #2B483A / Tint #E8F0EC)
+- Highlight Accent   : Warm Ochre (#A86F24 / Tint #F7EFE0)
+- POS Semantics      : Ism (#2E6B4E), Fi'l (#A64B32), Harf (#3B5C7D),
+                       Pronoun (#754A75)
+- Logo               : Monochrome pure black (#141414) Square Kufic calligraphy
+                       ("القرآن الكريم") stored in assets/logo-kufic-black.svg
+                       and assets/logo-kufic-black.png.
+- Fonts              : Amiri Quran (Uthmani Arabic), Noto Naskh Arabic (Urdu),
+                       Inter (subtle English/UI labels).
+
+--------------------------------------------------------------------------------
+3. FROZEN MODULAR FOLDER ARCHITECTURE
+--------------------------------------------------------------------------------
+Mutalaa_VerKalam/
+├── index.html                  # Core tablet app shell (FROZEN after Phase 1)
+├── manifest.json               # Tablet home-screen PWA manifest
+├── assets/
+│   ├── logo-kufic-black.svg    # Exact black Square Kufic vector
+│   ├── logo-kufic-black.png    # 512x512 transparent black PNG
+│   └── app-icon-512.png        # 512x512 parchment-backed tablet icon
+├── css/
+│   └── styles.css              # Locked palette & responsive tablet split UI
+├── js/
+│   ├── namespace.js            # window.MUTALAA registry & dynamic <script> loader
+│   ├── audio.js                # Male Qari ayah player (EveryAyah CDN)
+│   ├── urdu_reader.js          # On-Device Neural Urdu TTS Reader (Zero MP3s, harakat-cleaned)
+│   └── app.js                  # Split UI, 114-Surah drawer, Inspector, API fallback
+├── data/
+│   ├── pack_manifest.js        # UPDATED PER BATCH: lists installedSurahs: [...]
+│   ├── surah_index.js          # Static verified 114-Surah index (6,236 ayahs)
+│   ├── grammar_glossary.js     # Reusable POS & I'rab Urdu/English dictionary
+│   ├── rule_cards.js           # APPEND-ONLY reusable Urdu grammar Rule Cards
+│   └── surahs/
+│       └── surah_001.js        # One self-contained JS pack per Surah
+└── docs/
+    ├── CHARTER.txt             # This master charter
+    ├── SESSION_STATE.txt       # Live batch tracker
+    └── HOW_TO_USE.txt          # Plain-English setup & patching guide
+
+CRITICAL TECHNICAL RULE (WHY .JS MODULES INSTEAD OF .JSON):
+Opening index.html directly via file:// blocks fetch() on local .json files due
+to browser CORS rules. Therefore, ALL local data files MUST be plain .js files
+that register onto window.MUTALAA.registerSurah(n, {...}). Never convert local
+Surah packs to raw .json fetched via XHR/fetch.
+
+--------------------------------------------------------------------------------
+4. AUTHORITATIVE LINGUISTIC & AUDIO SOURCES
+--------------------------------------------------------------------------------
+1. Quranic Uthmani Text (Online Fallback & Verification):
+   - AlQuran Cloud API: https://api.alquran.cloud/v1/surah/{n}/editions/quran-uthmani,ur.jalandhry
+   - Underlying verified text source: Tanzil.net Uthmani Mushaf
+2. Urdu Ayah Translation:
+   - Maulana Fateh Muhammad Jalandhry (ur.jalandhry)
+3. Morphology & Syntax Reference (Grammar Packs):
+   - Quranic Arabic Corpus (University of Leeds) morphological tagging standard
+     mapped into classical South Asian/Arabic Urdu Nahw & Sarf terminology
+     (Ism, Fi'l, Harf, I'rab: Marfu/Mansub/Majrur/Majzum/Mabni, Idafah,
+     Jar-Majrur, Sifah-Mawsuf, Mubtada-Khabar, Bab/Pattern, Root/Maddah).
+4. Urdu Explanation Audio (On-Device OS Neural TTS — Shell v1.3):
+   - Separate Urdu MP3 files & Python generators are PERMANENTLY DROPPED.
+   - `js/urdu_reader.js` calls the device's built-in OS Neural TTS directly
+     (`window.speechSynthesis` — Apple iPadOS 26/27 Urdu voices on iPad,
+     Microsoft Edge built-in neural Urdu voices on Windows).
+   - Speech Sanitizer strips Arabic harakat/diacritics, tatweels, and English
+     parentheses before speaking so Urdu voices read smoothly without stuttering.
+   - Includes an in-Settings Voice Selector + Test button and mutual pause with
+     Sheikh Al-Husary's Quran recitation.
+
+5. Male Qari Audio (Ayah-by-Ayah HTTPS MP3, format SSSAAA.mp3):
+   - Default : Sheikh Mahmoud Khalil Al-Husary -> https://everyayah.com/data/Husary_128kbps/
+   - Option 2: Sheikh Mishary Rashid Alafasy   -> https://everyayah.com/data/Alafasy_128kbps/
+   - Option 3: Sheikh Abdul Basit (Murattal)   -> https://everyayah.com/data/Abdul_Basit_Murattal_192kbps/
+   - Option 4: Sheikh Al-Minshawi (Murattal)   -> https://everyayah.com/data/Minshawy_Murattal_128kbps/
+
+--------------------------------------------------------------------------------
+5. EXACT SURAH PACK SCHEMA (MUST FOLLOW STRICTLY IN ALL FUTURE BATCHES)
+--------------------------------------------------------------------------------
+Filename: data/surahs/surah_XXX.js (zero-padded 3 digits, e.g. surah_112.js)
+
+window.MUTALAA.registerSurah(112, {
+  "surahNumber": 112,
+  "nameAr": "الإخلاص",
+  "nameUr": "سورۃ الاخلاص",
+  "nameEn": "Al-Ikhlas",
+  "meaningEn": "The Sincerity",
+  "revelation": "مکی",
+  "juz": 30,
+  "packVersion": "1.0",
+  "translatorUr": "مولانا فتح محمد جالندھری",
+  "ayahs": [
+    {
+      "number": 1,
+      "translationUr": "...",
+      "translationEn": "...",
+      "words": [
+        {
+          "id": "112:1:1",
+          "ar": "قُلْ",
+          "translit": "qul",
+          "meaningUr": "آپ کہہ دیجیے",
+          "meaningEn": "Say",
+          "pos": "fil",              // MUST be: "ism" | "fil" | "harf" | "pronoun"
+          "root": "ق - و - ل",
+          "irab": "mabni",           // MUST be: "marfu" | "mansub" | "majrur" | "majzum" | "mabni"
+          "numberGender": "واحد مذکر مخاطب",
+          "pattern": "فعلِ امر (اجوف واوی)",
+          "segments": [
+            { "ar": "قُلْ", "roleUr": "...", "roleEn": "...", "type": "fil" }
+          ],
+          "explanationUr": "Clear, calm Urdu Naskh explaining WHY this form/ending is used.",
+          "rules": ["fil_amr_dua"]   // IDs matching window.MUTALAA_RULE_CARDS
+        }
+      ]
+    }
+  ]
+});
+
+--------------------------------------------------------------------------------
+6. ANTI-OVERWHELM BATCHING PROTOCOL & MASTER SCHEDULE
+--------------------------------------------------------------------------------
+To prevent Gemini context degradation, hallucinated Arabic vowels, or truncated
+code, NEVER generate more than 60-90 annotated words in a single batch/turn,
+and NEVER regenerate core app files (index.html / styles.css / app.js) when
+shipping Surah content packs.
+
+Patch ZIP Rule:
+Every content batch (Phase 2+) ships as a tiny "Patch ZIP" containing ONLY:
+  - data/surahs/surah_XXX.js (only the new Surahs in this batch)
+  - data/pack_manifest.js    (updated installedSurahs list)
+  - data/rule_cards.js       (only if new Rule Cards were introduced)
+  - docs/SESSION_STATE.txt   (updated checkpoint)
+The maintainer unzips the Patch ZIP and drags the folders directly into their
+existing Mutalaa_VerKalam/ directory (clicking "Replace").
+
+MASTER ROADMAP:
+- Phase 1 [DONE]   : Core Tablet Shell, Black Kufic Logo, 114-Surah Searchable
+                     Navigator, Male Qari Audio, API Fallback, Surah 001 (Al-Fatihah).
+- Phase 2 [NEXT]   : Last 10 Surahs (Juz Amma Foundation — High Daily Utility)
+    * Batch 2A: Surahs 112 (Al-Ikhlas), 113 (Al-Falaq), 114 (An-Nas)   [~62 words]
+    * Batch 2B: Surahs 108 (Al-Kawthar), 109 (Al-Kafirun), 110 (An-Nasr), 111 (Al-Masad) [~78 words]
+    * Batch 2C: Surahs 105 (Al-Fil), 106 (Quraysh), 107 (Al-Ma'un)     [~65 words]
+- Phase 3          : Beloved Mid-Length Surahs (Juz 30 & Daily Recitation)
+    * Batch 3A: Surahs 103 (Al-Asr), 102 (At-Takathur), 101 (Al-Qari'ah), 97 (Al-Qadr)
+    * Batch 3B: Surahs 93 (Ad-Duhaa), 94 (Ash-Sharh), 95 (At-Tin), 99 (Az-Zalzalah)
+    * Batch 3C: Ayat al-Kursi (2:255) & Last 2 Ayahs of Al-Baqarah (2:285-286)
+- Phase 4          : Full-Quran Automated Baseline + Deep Study Packs
+    * Python pipeline ingesting Quranic Arabic Corpus morphology + Tanzil Uthmani
+      to generate automatic baseline packs for all remaining Surahs, then
+      gradually upgrading priority Surahs (Al-Mulk 67, Ya-Sin 36, Ar-Rahman 55,
+      Al-Kahf 18) with human-grade Urdu explanations.
+- Phase 5          : Tablet Polish (Offline Audio Cache helper, Personal Dad
+                     Bookmarks & "Hard Words" Review List, Custom Rule Glossary Tab).
+
+--------------------------------------------------------------------------------
+7. NEW CHAT HANDOFF PROMPT (COPY-PASTE WHEN STARTING A FRESH GEMINI CHAT)
+--------------------------------------------------------------------------------
+Upload CHARTER.txt and SESSION_STATE.txt to a new Gemini chat, then send:
+
+  "We are continuing Mutala'a (Ver.Kalam). Read the attached CHARTER.txt and
+   SESSION_STATE.txt strictly. Do NOT regenerate index.html, styles.css, or
+   app.js. Build ONLY the next scheduled Patch ZIP batch listed in
+   SESSION_STATE.txt, following the exact JS module schema, Urdu Naskh style,
+   and anti-overwhelm word limits in the charter."
+================================================================================

@@ -1,0 +1,38 @@
+================================================================================
+MUTALA'A (Ver.Kalam) — GITHUB PAGES & iPAD HOME SCREEN DEPLOYMENT GUIDE
+================================================================================
+1. CLEAN YOUR FOLDER FIRST
+   Make sure inside Mutalaa_VerKalam/ you have:
+     - index.html, manifest.json, sw.js
+     - assets/, css/, js/, data/, docs/
+   Delete "_phase4_cache/" and move "build_phase4_baseline.py" out of the folder
+   so you don't upload temporary build files to GitHub.
+
+2. UPLOAD TO GITHUB (No Git CLI Required — Or Use GitHub Desktop)
+   Option A (GitHub Desktop — Easiest for 114 Surah files):
+     a. Create a new repository on github.com named "mutalaa" (Public).
+     b. Clone it with GitHub Desktop, copy the CONTENTS of Mutalaa_VerKalam/
+        (so index.html and sw.js are at the root of the repo), Commit & Push.
+   Option B (Git CLI in PowerShell inside Mutalaa_VerKalam/):
+     git init
+     git add .
+     git commit -m "Mutala'a Ver.Kalam v2.0.0 — Full Quran + Phase 5 PWA"
+     git branch -M main
+     git remote add origin https://github.com/<YOUR_USERNAME>/mutalaa.git
+     git push -u origin main
+
+3. TURN ON GITHUB PAGES
+   a. On GitHub, open your repository -> Settings -> Pages.
+   b. Under "Build and deployment", set Source = "Deploy from a branch".
+   c. Select Branch = "main", Folder = "/ (root)", and click Save.
+   d. Wait ~1-2 minutes; your live HTTPS link will appear:
+      https://<YOUR_USERNAME>.github.io/mutalaa/
+
+4. INSTALL ON DAD'S iPAD (Full-Screen PWA)
+   a. Open that HTTPS link in Safari on the iPad.
+   b. Tap the Share icon (square with upward arrow) -> "Add to Home Screen".
+   c. Keep the name "Mutala'a" -> tap Add.
+   d. Launch Mutala'a from the Home Screen icon (full-screen, no browser bar).
+   e. Optional: Open Settings (⚙) inside Mutala'a and tap "موجودہ سورت محفوظ کریں"
+      on favorite Surahs to save Sheikh Al-Husary's recitation for offline use!
+================================================================================

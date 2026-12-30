@@ -1,0 +1,28 @@
+================================================================================
+MUTALA'A (Ver.Kalam) — CLEAN START GUIDE (v1.3 — NO MP3 FILES NEEDED)
+================================================================================
+
+1. CLEAN START
+--------------------------------------------------------------------------------
+1. Delete any old Mutalaa_VerKalam folder.
+2. Unzip "Mutalaa_VerKalam_Phase1_v1.3_Clean.zip".
+3. Open "Mutalaa_VerKalam" and double-click "index.html" to test locally, or
+   drag the folder onto https://app.netlify.com/drop for your dad's iPad.
+
+2. USING ON-DEVICE NEURAL URDU TTS (0 MB STORAGE)
+--------------------------------------------------------------------------------
+- On your dad's iPad (iPadOS 26 / 27):
+  1. Open Settings -> Accessibility -> Read & Speak -> Voices -> Urdu.
+  2. Download the Enhanced/Premium Urdu voice once.
+  3. Open Mutala'a in Safari -> Settings (⚙) -> pick the Urdu voice if multiple
+     appear -> tap "اردو آواز چیک کریں" to verify.
+- On Windows:
+  Open index.html in Microsoft Edge to use Windows' built-in neural Urdu voices
+  automatically (Chrome on Windows usually lacks Urdu system voices).
+
+3. ADDING FUTURE SURAH BATCHES (LIKE BATCH 2A)
+--------------------------------------------------------------------------------
+1. Unzip the batch zip and open its inner "Mutalaa_VerKalam" folder.
+2. Copy "data" and "docs" directly into your root "Mutalaa_VerKalam" folder
+   (next to index.html) and click Merge / Replace.
+================================================================================

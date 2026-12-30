@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ur" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#F7F4EC" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Mutala'a" />
+  <title>Mutala'a — مطالعۂ قرآن (Ver.Kalam)</title>
+
+  <link rel="icon" type="image/png" href="assets/app-icon-512.png" />
+  <link rel="apple-touch-icon" href="assets/app-icon-512.png" />
+  <link rel="manifest" href="manifest.json" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Inter:wght@500;600;700&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="pos-colors">
+  <div class="app-shell">
+    <!-- Top Header -->
+    <header class="top-bar">
+      <div class="brand-group">
+        <img src="assets/logo-kufic-black.svg" onerror="this.src='assets/logo-kufic-black.png'" alt="القرآن الكريم" class="brand-logo" />
+        <div class="brand-titles">
+          <div class="brand-main">
+            <span class="brand-name-en">Mutala'a</span>
+            <span class="brand-name-ur">مطالعۂ قرآن</span>
+          </div>
+          <span class="brand-sub">Ver.Kalam</span>
+        </div>
+      </div>
+
+      <div class="header-controls">
+        <button id="btnSurahPicker" class="btn btn-surah-picker" title="114 Surahs Navigator">
+          <span id="pickerSurahNum">1.</span>
+          <span id="pickerSurahAr" class="surah-pill-ar">الفاتحة</span>
+          <span class="urdu btn-label-hide-sm" style="font-size:14px;">فہرست ▾</span>
+        </button>
+
+        <button id="btnStudyHub" class="btn btn-study-hub" title="Bookmarks, Hard Words & Rule Glossary">
+          <span>🔖</span>
+          <span class="urdu btn-label-hide-sm" style="font-size:15px;">نوٹس و قواعد</span>
+          <span id="hardWordsBadge" class="hub-badge" style="display:none;">0</span>
+        </button>
+
+        <button id="btnSplitRatio" class="btn btn-icon" title="Adjust Split Ratio">
+          <span>◫</span>
+          <span id="btnRatioLabel" class="urdu btn-label-hide-sm">60/40</span>
+        </button>
+
+        <button id="btnSettings" class="btn btn-icon" title="Display & Audio Settings">
+          <span>⚙</span>
+          <span class="urdu btn-label-hide-sm">تنظیمات</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Split Workspace -->
+    <main id="workspace" class="workspace ratio-study">
+      <!-- Top / Right Pane: Uthmani Mushaf -->
+      <section class="pane-mushaf" aria-label="Quran Mushaf">
+        <div class="mushaf-subbar">
+          <div class="surah-meta-bar">
+            <span id="surahBannerTitle" class="surah-banner-title">سورۃ الفاتحہ</span>
+            <span id="surahMetaCompact" class="surah-meta-compact">• مکی • ۷ آیات</span>
+          </div>
+
+          <div class="mushaf-mode-toggle" role="group" aria-label="Reading View">
+            <button id="btnViewVerse" class="mode-btn urdu active">آیت وار</button>
+            <button id="btnViewContinuous" class="mode-btn urdu">مصحف</button>
+          </div>
+        </div>
+
+        <div id="mushafScroll" class="mushaf-scroll"></div>
+      </section>
+
+      <!-- Bottom / Left Pane: Urdu Grammar Explanation -->
+      <section class="pane-inspector" aria-label="Grammar Inspector">
+        <div class="inspector-topbar">
+          <div class="inspector-nav-group">
+            <button id="btnNextWord" class="btn-word-step" title="Next Word">← اگلا لفظ</button>
+            <button id="btnPrevWord" class="btn-word-step" title="Previous Word">پچھلا لفظ →</button>
+          </div>
+
+          <div class="inspector-font-quick">
+            <span class="inspector-font-label">اردو خط:</span>
+            <button id="btnUrduMinus" class="btn-font-pill" title="Smaller Urdu">A−</button>
+            <button id="btnUrduPlus" class="btn-font-pill" title="Larger Urdu">A+</button>
+          </div>
+        </div>
+
+        <div id="inspectorScroll" class="inspector-scroll"></div>
+      </section>
+    </main>
+
+    <!-- Persistent Male Qari Recitation Bar -->
+    <footer class="audio-bar" aria-label="Recitation Player">
+      <div class="audio-controls">
+        <button id="btnAudioPrev" class="audio-btn" title="Previous Ayah">⏮</button>
+        <button id="btnAudioPlay" class="audio-btn play-main" title="Play / Pause Ayah">▶</button>
+        <button id="btnAudioNext" class="audio-btn" title="Next Ayah">⏭</button>
+        <button id="btnAudioRepeat" class="audio-btn" title="Repeat Current Ayah">↻</button>
+      </div>
+
+      <div class="audio-info">
+        <div id="audioStatusLine" class="audio-status-line">سورۃ الفاتحہ — آیت ۱</div>
+        <div id="audioQariLine" class="audio-qari-line">شیخ محمود خلیل الحصری</div>
+      </div>
+
+      <div class="audio-extras">
+        <button id="btnAudioSpeed" class="audio-btn" title="Recitation Speed">1x</button>
+        <select id="qariSelect" class="qari-select" aria-label="Select Male Qari"></select>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toastBanner" class="toast-banner urdu" role="status" aria-live="polite"></div>
+
+  <!-- Backdrop -->
+  <div id="drawerBackdrop" class="drawer-backdrop"></div>
+
+  <!-- Slide-Out 114-Surah Navigator Drawer -->
+  <aside id="navDrawer" class="drawer" aria-label="Surah Index">
+    <div class="drawer-header">
+      <div class="drawer-title">
+        <span class="drawer-title-ur">فہرستِ سورتیں (۱۱۴)</span>
+        <span class="drawer-title-en">114 Surahs in Mushaf Order</span>
+      </div>
+      <button id="btnCloseNav" class="btn btn-icon">✕</button>
+    </div>
+
+    <div class="drawer-search-box">
+      <input id="surahSearch" type="search" class="search-input" placeholder="Search: 36, Yasin, Mulk, یس, فاتحہ..." autocomplete="off" />
+      <div class="filter-pills">
+        <button class="filter-pill active" data-filter="all">تمام ۱۱۴</button>
+        <button class="filter-pill" data-filter="ready">تجزیہ مکمل</button>
+        <button class="filter-pill" data-filter="juz30">پارہ ۳۰ (عمّ)</button>
+      </div>
+    </div>
+
+    <div id="surahList" class="surah-list"></div>
+  </aside>
+
+  <!-- Slide-Out Study Notebook Drawer (Bookmarks, Hard Words, Rule Glossary) -->
+  <aside id="studyDrawer" class="drawer drawer-right drawer-wide" aria-label="Study Notebook & Rule Glossary">
+    <div class="drawer-header">
+      <div class="drawer-title">
+        <span class="drawer-title-ur">مطالعہ نوٹس و قواعد</span>
+        <span class="drawer-title-en">Bookmarks • Hard Words • 54 Rule Cards</span>
+      </div>
+      <button id="btnCloseStudy" class="btn btn-icon">✕</button>
+    </div>
+
+    <div class="study-tabs-bar" id="studyTabs" role="tablist">
+      <button class="study-tab active" data-study-tab="bookmarks" role="tab">
+        <span class="urdu">🔖 نشانیاں</span>
+        <span id="tabCountBookmarks" class="tab-count">0</span>
+      </button>
+      <button class="study-tab" data-study-tab="hardwords" role="tab">
+        <span class="urdu">★ مشکل الفاظ</span>
+        <span id="tabCountHardwords" class="tab-count">0</span>
+      </button>
+      <button class="study-tab" data-study-tab="glossary" role="tab">
+        <span class="urdu">📘 قواعد</span>
+        <span id="tabCountGlossary" class="tab-count">54</span>
+      </button>
+    </div>
+
+    <div id="studySubControls" class="drawer-search-box" style="display:none;"></div>
+    <div id="studyTabBody" class="study-tab-body"></div>
+  </aside>
+
+  <!-- Slide-Out Display & Audio Settings Drawer -->
+  <aside id="settingsDrawer" class="drawer drawer-right" aria-label="Display Settings">
+    <div class="drawer-header">
+      <div class="drawer-title">
+        <span class="drawer-title-ur">تنظیماتِ مطالعہ</span>
+        <span class="drawer-title-en">iPad Reading & Audio Controls</span>
+      </div>
+      <button id="btnCloseSettings" class="btn btn-icon">✕</button>
+    </div>
+
+    <div class="settings-body">
+      <div class="setting-group">
+        <div class="setting-label-row">
+          <span class="setting-title">عربی متن کا سائز (Arabic)</span>
+          <span id="arabicVal" class="setting-val">36px</span>
+        </div>
+        <input id="arabicSlider" type="range" min="26" max="54" step="2" value="36" class="range-slider" />
+      </div>
+
+      <div class="setting-group">
+        <div class="setting-label-row">
+          <span class="setting-title">اردو وضاحت کا سائز (Urdu)</span>
+          <span id="urduVal" class="setting-val">25px</span>
+        </div>
+        <input id="urduSlider" type="range" min="18" max="36" step="1" value="25" class="range-slider" />
+      </div>
+
+      <div class="setting-group">
+        <div class="setting-label-row">
+          <span class="setting-title">اردو وضاحت کی رفتار (Urdu Reader)</span>
+          <span id="urduSpeedVal" class="setting-val">0.95x</span>
+        </div>
+        <div class="speed-pills-row" id="urduSpeedPills">
+          <button class="speed-pill" data-urdu-rate="0.85">0.85x</button>
+          <button class="speed-pill active" data-urdu-rate="0.95">0.95x</button>
+          <button class="speed-pill" data-urdu-rate="1.0">1.0x</button>
+          <button class="speed-pill" data-urdu-rate="1.1">1.1x</button>
+        </div>
+        <select id="urduVoiceSelect" class="settings-select" aria-label="Select On-Device Urdu Voice"><option value="">Auto (Best On-Device Urdu Voice)</option></select>
+        <div id="urduVoiceDiag" class="voice-diag-box">Checking on-device Urdu voices…</div>
+        <button id="btnTestUrduVoice" class="btn" style="width:100%;margin-top:10px;">
+          <span>🔊</span>
+          <span class="urdu">اردو آواز چیک کریں (Test Urdu Voice)</span>
+        </button>
+      </div>
+
+      <!-- Phase 5: Offline Audio Cache Helper (HTTPS / GitHub Pages PWA) -->
+      <div class="setting-group">
+        <div class="setting-label-row" style="margin-bottom:4px;">
+          <span class="setting-title">آف لائن تلاوت (Offline Audio)</span>
+          <span id="cachedAudioCount" class="setting-val">0 Ayahs</span>
+        </div>
+        <div id="offlineAudioStatus" class="voice-diag-box" style="margin-top:4px;">
+          Checking offline audio cache…
+        </div>
+        <div id="offlineAudioProgress" class="cache-progress-wrap" style="display:none;">
+          <div class="cache-progress-track">
+            <div id="offlineAudioProgressFill" class="cache-progress-fill" style="width:0%;"></div>
+          </div>
+          <div id="offlineAudioProgressText" class="cache-progress-text">0%</div>
+        </div>
+        <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap;">
+          <button id="btnCacheCurrentSurah" class="btn btn-primary" style="flex:1;">
+            <span>⬇</span>
+            <span class="urdu">موجودہ سورت محفوظ کریں</span>
+          </button>
+          <button id="btnClearAudioCache" class="btn" title="Clear Cached Recitation Audio">
+            <span class="urdu">صاف کریں</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="setting-group">
+        <div class="toggle-row">
+          <div>
+            <div class="setting-title">رنگین نحوی نشاندہی</div>
+            <div style="font-size:13px;color:#5A645E;">Underline Ism, Fi'l, Harf, Pronoun</div>
+          </div>
+          <input id="togglePosColors" type="checkbox" class="toggle-switch" checked />
+        </div>
+
+        <div class="toggle-row">
+          <div>
+            <div class="setting-title">انگریزی معاون اصطلاحات</div>
+            <div style="font-size:13px;color:#5A645E;">Show English grammar tags & transliteration</div>
+          </div>
+          <input id="toggleEnglish" type="checkbox" class="toggle-switch" checked />
+        </div>
+
+        <div class="toggle-row">
+          <div>
+            <div class="setting-title">تلاوت مسلسل جاری رکھیں</div>
+            <div style="font-size:13px;color:#5A645E;">Auto-continue to next ayah during recitation</div>
+          </div>
+          <input id="toggleAutoContinue" type="checkbox" class="toggle-switch" checked />
+        </div>
+
+        <div class="toggle-row">
+          <div>
+            <div class="setting-title">ہمیشہ اوپر نیچے تقسیم رکھیں</div>
+            <div style="font-size:13px;color:#5A645E;">Keep Top/Bottom split even in landscape</div>
+          </div>
+          <input id="toggleForceStacked" type="checkbox" class="toggle-switch" />
+        </div>
+      </div>
+
+      <div class="setting-group">
+        <div class="setting-title" style="margin-bottom:6px;">Mutala'a (Ver.Kalam)</div>
+        <div style="font-size:13px;color:#4D5751;line-height:1.6;">
+          <strong>Build:</strong> Phase 5 Tablet Polish (v2.0.0 — Full Quran + Study Notebook)<br />
+          <strong>Offline Grammar Packs:</strong> <span id="installedPacksCount">114 / 114 Surahs</span><br />
+          <strong>Script:</strong> Uthmani • <strong>Notes:</strong> Urdu Naskh<br />
+          <strong>Reciter:</strong> Sheikh Mahmoud Khalil Al-Husary
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Core Scripts & Modular Data Registries -->
+  <script src="js/namespace.js"></script>
+  <script src="data/pack_manifest.js"></script>
+  <script src="data/surah_index.js"></script>
+  <script src="data/grammar_glossary.js"></script>
+  <script src="data/rule_cards.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/urdu_reader.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
